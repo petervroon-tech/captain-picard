@@ -1,0 +1,288 @@
+{
+  "head" : {
+    "vars" : [ "name", "vid" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "vid" : {
+        "type" : "literal",
+        "value" : "JSsGiEabHPY"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Sheep Detectives"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "9_n4GWkvJ9c"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "The Captains (film)"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "daFKP4qASjU"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dune (1984 film)"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "uLmPIh0xfig"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "X-Men Origins: Wolverine"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "oyzgGKjVq5Q"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: First Contact"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "W2uUrVDdQj4"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: First Contact"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "_X39IrqqUUo"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: First Contact"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "xd3S0ofXNnc"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: Nemesis"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "XEcpNfgK5xc"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: Nemesis"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "-1FwYTScQUk"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Conspiracy Theory (film)"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "930EHX8omQ8"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Lifeforce (film)"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "nNx5vCuyzhk"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: Insurrection"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "RGqTLOKmVRI"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: Insurrection"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "zo33T2YIFsw"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: Insurrection"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "jB3stC3AafM"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek Generations"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "LXsRF5lDyMY"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek Generations"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "rffGlFaz47c"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Ted 2"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "iqJTyQkiALA"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Dragonheart: Battle for the Heartfire"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "YMeZ0FcUb6s"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Charlie's Angels (2019 film)"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "aZXBFirj6b4"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Avengers: Doomsday"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "kH1XlwHQv9o"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Avengers: Doomsday"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "399Ez7WHK5s"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Avengers: Doomsday"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "UiMg566PREA"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Avengers: Doomsday"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "1clWprLC5Ak"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Avengers: Doomsday"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "irVNGjRFZGk"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Avengers: Doomsday"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "Wb8Tq_HD4E8"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Avengers: Doomsday"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "6Sq4FGWvHXA"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Doctor Strange in the Multiverse of Madness"
+      }
+    }, {
+      "vid" : {
+        "type" : "literal",
+        "value" : "R_Jyo96d-RA"
+      },
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Coda (2019 film)"
+      }
+    } ]
+  }
+}

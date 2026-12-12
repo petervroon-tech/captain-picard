@@ -1,0 +1,118 @@
+{
+  "head" : {
+    "vars" : [ "name", "vid", "chan" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek"
+      },
+      "chan" : {
+        "type" : "literal",
+        "value" : "UCS2zwsVHBYeUCBCjPHfXn6Q"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: The Next Generation"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Patrick Stewart"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Whoopi Goldberg"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gene Roddenberry"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Marina Sirtis"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Denise Crosby"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Gates McFadden"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Wil Wheaton"
+      },
+      "chan" : {
+        "type" : "literal",
+        "value" : "UCyHgrKI81xnTdzDnYI0mq2Q"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Brent Spiner"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "LeVar Burton"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Michael Dorn"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Jonathan Frakes"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: Discovery"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: Picard"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: Lower Decks"
+      }
+    }, {
+      "name" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Star Trek: Strange New Worlds"
+      }
+    } ]
+  }
+}

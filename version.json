@@ -1,9 +1,10 @@
 {
-  "version": "2.0.1",
-  "build": 7,
-  "git_hash": "6444527d01eb2594f932bb169389719858b05e53",
-  "timestamp": "2026-12-12T21:08:46Z",
+  "version": "2.1.0",
+  "build": 8,
+  "git_hash": "820d984c91dc5ae48732d099aaf86a8296c1fab7",
+  "timestamp": "2026-12-12T21:34:03Z",
   "features": [
+    "Crew-tab: 13 castleden van TNG met foto en interview-links, plus de 15 nieuwste officiële Star Trek-video's op YouTube",
     "Fix: foto's op kaarten laadden niet (lazy-loading van losse afbeelding)",
     "Nieuwe opzet in de stijl van Cultuur in Nederland: hero, tabs, fotokaarten per decennium, detailkaart met swipe en vergroten",
     "Elke titel heeft een foto; 14 titels hebben direct een YouTube-video",

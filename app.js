@@ -1,7 +1,7 @@
 (function(){
 "use strict";
-const D = window.PICARD_DATA;
-const TABS = [["alles","Alles"],["trek","Star Trek"],["serie","Series"],["stem","Stemrollen"],["mini","Miniseries"],["gast","Gastrollen"],["tvfilm","TV-films"],["film","Films"],["yt","▶ YouTube"]];
+const D = window.PICARD_DATA; const X = window.PICARD_EXTRA || {official:[],crew:[]};
+const TABS = [["alles","Alles"],["trek","Star Trek"],["serie","Series"],["stem","Stemrollen"],["mini","Miniseries"],["gast","Gastrollen"],["tvfilm","TV-films"],["film","Films"],["crew","🖖 Crew"],["yt","▶ YouTube"]];
 const LABEL = {trek:"Star Trek",serie:"Serie",stem:"Stemrol",mini:"Miniserie",gast:"Gastrol",tvfilm:"TV-film",film:"Film"};
 const EMOJI = {trek:"🖖",serie:"📺",stem:"🎙️",mini:"🎞️",gast:"⭐",tvfilm:"📼",film:"🎬"};
 const FEATURED = ["Star Trek: The Next Generation","Star Trek: Picard","X-Men","Logan","Star Trek: First Contact","Dune","I, Claudius","American Dad"];
@@ -56,10 +56,10 @@ function applyImages(){
   });
 }
 async function loadImages(){
-  const ts = [...new Set(items.map(i => i.w || i.t).concat(["Patrick Stewart","Jean-Luc Picard","Charles Xavier (film character)"]))];
+  const ts = [...new Set(items.map(i => i.w || i.t).concat(X.crew.map(c => c.w)).concat(["Patrick Stewart","Jean-Luc Picard","Charles Xavier (film character)"]))];
   const chunks = []; for (let n = 0; n < ts.length; n += 40) chunks.push(ts.slice(n, n + 40));
-  await Promise.all(chunks.map(c => thumbBatch(c).then(applyImages)).concat(loadPool()));
-  applyImages();
+  await Promise.all(chunks.map(c => thumbBatch(c).then(() => { applyImages(); if (tab === "crew") applyCrewImages(); })).concat(loadPool()));
+  applyImages(); if (tab === "crew") applyCrewImages();
   if (THUMBS["Patrick Stewart"]) $("heroBg").style.backgroundImage = `url("${THUMBS["Patrick Stewart"].replace(/\/\d+px-/, "/900px-")}")`;
 }
 
@@ -90,6 +90,7 @@ function render(){
   const isYT = tab === "yt";
   document.querySelector(".search-row").classList.toggle("hidden", isYT);
   if (isYT){ $("count").textContent = ""; return renderYT(); }
+  if (tab === "crew"){ document.querySelector(".search-row").classList.add("hidden"); $("count").textContent = ""; return renderCrew(); }
   view = filtered();
   $("count").textContent = view.length + " titels" + (q ? " voor “" + q + "”" : "");
   let html = "", last = "";
@@ -201,6 +202,30 @@ $("detailCard").addEventListener("touchstart", e => { sx = e.touches[0].clientX;
 $("detailCard").addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.6) step(dx < 0 ? 1 : -1); }, {passive:true});
 ["detailModal","infoModal"].forEach(id => $(id).onclick = e => { if (e.target === $(id)) closeModal(id); });
 document.addEventListener("keydown", e => { if (e.key === "Escape"){ closeModal("detailModal"); closeModal("infoModal"); $("lightbox").classList.remove("open"); } if ($("detailModal").classList.contains("open")){ if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); } });
+
+/* ---------- Crew & officiële video's ---------- */
+function renderCrew(){
+  const crew = X.crew.map(c => `<article class="item" data-crew="${esc(c.w)}"><div class="card-media g-trek" data-w="${esc(c.w)}"><span class="card-media-emoji">🖖</span><div class="card-media-overlay"></div><div class="card-badges-top"><span class="st">Star Trek: TNG</span></div></div>
+    <div class="card-body"><h3>${esc(c.n)}</h3><div class="item-desc">🎭 ${esc(c.r)}</div>
+    <div class="card-footer"><a class="btn-info-sm" target="_blank" rel="noopener" href="${YT + encodeURIComponent(c.n + " Star Trek interview")}">▶ Interviews</a><a class="btn-info-sm" target="_blank" rel="noopener" href="${YT + encodeURIComponent(c.n + " Patrick Stewart")}">▶ Met Stewart</a></div></div></article>`).join("");
+  const off = X.official.map(v => `<article class="item" data-id="${esc(v.id)}"><div class="card-media g-film"><img src="https://i.ytimg.com/vi/${esc(v.id)}/mqdefault.jpg" alt=""><div class="card-media-overlay"></div><div class="card-badges-top"><span class="vid-pill">▶ video</span><span class="price-pill">${esc(v.date)}</span></div></div><div class="card-body"><h3>${esc(v.title)}</h3><div class="item-desc">Officieel Star Trek-kanaal</div></div></article>`).join("");
+  $("list").innerHTML = `<h3 class="yr">De crew van de Enterprise-D</h3>${crew}
+    <h3 class="yr">Officiële Star Trek-video's op YouTube (nieuwste)</h3>${off}
+    <div class="hero-card"><p>Meer video's over Patrick Stewart en de crew:</p><div class="quick-pills">
+    <a class="chip" target="_blank" rel="noopener" href="https://www.youtube.com/channel/${esc(X.channel)}/videos">Volledig Star Trek-kanaal</a>
+    <a class="chip" target="_blank" rel="noopener" href="${YT + encodeURIComponent("Star Trek The Next Generation cast reunion")}">Cast reunion</a>
+    <a class="chip" target="_blank" rel="noopener" href="${YT + encodeURIComponent("Patrick Stewart Jonathan Frakes")}">Stewart &amp; Frakes</a>
+    <a class="chip" target="_blank" rel="noopener" href="${YT + encodeURIComponent("Star Trek The Next Generation behind the scenes")}">Achter de schermen</a></div></div>`;
+  $("list").querySelectorAll("[data-id]").forEach(c => c.onclick = () => { $("detailCard").innerHTML = `<div class="modal-head"><h2>${esc(c.querySelector("h3").textContent)}</h2><button class="btn-close" id="dClose" type="button">✕</button></div>${vid(c.dataset.id)}`; openModal("detailModal"); $("dClose").onclick = () => closeModal("detailModal"); });
+  applyCrewImages();
+}
+function applyCrewImages(){
+  document.querySelectorAll(".card-media[data-w]").forEach(m => {
+    if (m.dataset.done) return; const u = THUMBS[m.dataset.w]; if (!u) return; m.dataset.done = 1;
+    const img = document.createElement("img"); img.alt = ""; img.onload = () => { const e = m.querySelector(".card-media-emoji"); if (e) e.style.display = "none"; };
+    img.onerror = () => { img.remove(); delete m.dataset.done; }; img.src = u; m.insertBefore(img, m.firstChild);
+  });
+}
 
 /* ---------- YouTube-tab ---------- */
 async function ytSearch(query){
