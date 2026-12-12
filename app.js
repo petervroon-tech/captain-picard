@@ -140,13 +140,6 @@ function facts(i){
   return f;
 }
 const vid = id => `<div class="vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${esc(id)}" allowfullscreen></iframe></div>`;
-async function ytEmbed(query){
-  const key = localStorage.getItem("yt_key"); if (!key) return "";
-  try {
-    const j = await (await fetch("https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=3&videoEmbeddable=true&q=" + encodeURIComponent(query) + "&key=" + encodeURIComponent(key))).json();
-    return (j.items || []).map(v => vid(v.id.videoId)).join("");
-  } catch(e){ return ""; }
-}
 function openModal(id){ $(id).classList.add("open"); }
 function closeModal(id){ $(id).classList.remove("open"); const f = $(id).querySelector("iframe"); if (f) f.src = ""; }
 function openDetail(n){
@@ -184,10 +177,7 @@ function openDetail(n){
     if (!hero && ph[0]){ dh.innerHTML = `<img src="${esc(ph[0].s)}" alt="">`; dh.onclick = () => lightbox(ph[0].s, i.t); }
   });
   const direct = (i.v || []).map(vid).join("");
-  (direct ? Promise.resolve(direct) : ytEmbed(q2 + (isMovie(i) ? " trailer" : ""))).then(h => {
-    if (current !== n) return;
-    $("wVideo").innerHTML = h || `<p class="help-meta">Voor video's direct in de app: voeg in de ▶ YouTube-tab een gratis API-sleutel toe. Of tik op de knoppen hieronder.</p>`;
-  });
+  $("wVideo").innerHTML = direct || `<p class="help-meta">Gratis te bekijken via de YouTube-knoppen hieronder.</p>`;
 }
 function step(d){
   const pos = view.findIndex(x => x.n === current); if (pos < 0 || !view.length) return;
@@ -227,26 +217,18 @@ function applyCrewImages(){
   });
 }
 
-/* ---------- YouTube-tab ---------- */
-async function ytSearch(query){
-  const key = localStorage.getItem("yt_key"), out = $("ytOut");
-  if (!key){ out.innerHTML = `<div class="empty">Zonder API-sleutel openen de knoppen hierboven YouTube. Voeg een gratis sleutel toe om video's direct in de app te zien.</div>`; return; }
-  out.innerHTML = `<div class="empty">Laden…</div>`;
-  try {
-    const j = await (await fetch("https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=24&videoEmbeddable=true&q=" + encodeURIComponent(query) + "&key=" + encodeURIComponent(key))).json();
-    if (j.error) throw new Error(j.error.message);
-    out.innerHTML = (j.items || []).map(v => `<article class="item" data-id="${esc(v.id.videoId)}"><div class="card-media g-film"><img src="${esc(v.snippet.thumbnails.medium.url)}" alt=""><div class="card-media-overlay"></div><div class="card-badges-top"><span class="vid-pill">▶ video</span></div></div><div class="card-body"><h3>${esc(v.snippet.title)}</h3><div class="item-desc">${esc(v.snippet.channelTitle)}</div></div></article>`).join("") || `<div class="empty">Niets gevonden.</div>`;
-    out.querySelectorAll(".item").forEach(c => c.onclick = () => { $("detailCard").innerHTML = `<div class="modal-head"><h2>Video</h2><button class="btn-close" id="dClose" type="button">✕</button></div>${vid(c.dataset.id)}`; openModal("detailModal"); $("dClose").onclick = () => closeModal("detailModal"); });
-  } catch(e){ out.innerHTML = `<div class="empty">Fout: ${esc(e.message)}</div>`; }
+/* ---------- YouTube-tab (100% gratis, zonder API-sleutel) ---------- */
+function ytCard(id, title, sub){
+  return `<article class="item" data-id="${esc(id)}"><div class="card-media g-film"><img src="https://i.ytimg.com/vi/${esc(id)}/mqdefault.jpg" alt=""><div class="card-media-overlay"></div><div class="card-badges-top"><span class="vid-pill">▶ video</span></div></div><div class="card-body"><h3>${esc(title)}</h3><div class="item-desc">${esc(sub)}</div></div></article>`;
 }
 function renderYT(){
-  $("list").innerHTML = `<div class="hero-card"><h3 class="sect" style="margin:0">▶ Patrick Stewart op YouTube</h3><p>Kies een onderwerp. Met een gratis YouTube Data API-sleutel (blijft alleen op dit apparaat) zie je de video's direct in de app.</p>
-    <div class="quick-pills">${PRESETS.map(p => `<a class="chip" data-p="${esc(p)}" target="_blank" rel="noopener" href="${YT + encodeURIComponent(p)}">${esc(p)}</a>`).join("")}</div>
-    <input id="ytKey" class="api-input" type="password" placeholder="YouTube API-sleutel (optioneel)" value="${esc(localStorage.getItem("yt_key") || "")}">
-    <div><button class="btn-pill" id="ytSave" type="button">Opslaan &amp; zoeken</button></div></div><div id="ytOut" class="list" style="grid-column:1/-1"></div>`;
-  document.querySelectorAll("a[data-p]").forEach(a => a.addEventListener("click", e => { if (localStorage.getItem("yt_key")){ e.preventDefault(); ytSearch(a.dataset.p); } }));
-  $("ytSave").onclick = () => { localStorage.setItem("yt_key", $("ytKey").value.trim()); ytSearch("Patrick Stewart"); };
-  ytSearch("Patrick Stewart");
+  const filmVids = items.flatMap(i => (i.v || []).map((id, idx) => ytCard(id, i.t + (i.v.length > 1 ? ` (${idx + 1})` : ""), `${i.y1} · ${i.role}`))).join("");
+  const offVids = X.official.map(v => ytCard(v.id, v.title, `Officieel Star Trek-kanaal · ${v.date}`)).join("");
+  $("list").innerHTML = `<div class="hero-card"><h3 class="sect" style="margin:0">▶ Gratis video's van Patrick Stewart</h3><p>Alle video's hieronder zijn direct en gratis te bekijken zonder sleutel of account. Kies ook een onderwerp voor meer op YouTube:</p>
+    <div class="quick-pills">${PRESETS.map(p => `<a class="chip" target="_blank" rel="noopener" href="${YT + encodeURIComponent(p)}">${esc(p)}</a>`).join("")}</div></div>
+    <h3 class="yr">Officiële Star Trek-video's</h3>${offVids}
+    <h3 class="yr">Trailers &amp; filmclips</h3>${filmVids}`;
+  $("list").querySelectorAll("[data-id]").forEach(c => c.onclick = () => { $("detailCard").innerHTML = `<div class="modal-head"><h2>${esc(c.querySelector("h3").textContent)}</h2><button class="btn-close" id="dClose" type="button">✕</button></div>${vid(c.dataset.id)}`; openModal("detailModal"); $("dClose").onclick = () => closeModal("detailModal"); });
 }
 
 /* ---------- Info, eerbetoon, versie ---------- */
