@@ -64,7 +64,7 @@ function render(){
   const el = document.getElementById("list");
   el.innerHTML = list.length ? list.map(i => `
     <div class="card" data-i="${items.indexOf(i)}">
-      <div class="thumb g-${i.cat}" data-w="${esc(i.w || i.t)}" data-f="${esc(ROLEPAGE(i))}"><span>${EMOJI[i.cat]}</span></div>
+      <div class="thumb g-${i.cat}" data-w="${esc(i.w || i.t)}" data-f="${esc(ROLEPAGE(i))}"><span>${EMOJI[i.cat]}</span>${i.v ? '<em class="vbadge">\u25b6 video</em>' : ''}</div>
       <h3>${esc(i.t)}</h3>
       <div class="meta"><span class="tag">${LABEL[i.cat]}</span>${yrs(i)}</div>
       <div class="role">🎭 ${esc(i.role)}</div>
@@ -82,11 +82,20 @@ function sheet(html){
 const ROLEPAGE = i => /Picard/.test(i.role) ? "Jean-Luc Picard" : /Xavier/.test(i.role) ? "Charles Xavier (film character)" : "";
 const EMOJI = {trek:"🖖",serie:"📺",stem:"🎙️",mini:"🎞️",gast:"⭐",tvfilm:"📼",film:"🎬"};
 const THUMBS = {};
+let POOL = [];
+const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+async function loadPool(){
+  try {
+    const im = await (await fetch("https://en.wikipedia.org/w/api.php?format=json&origin=*&action=query&redirects=1&generator=images&titles=Patrick%20Stewart&gimlimit=50&prop=imageinfo&iiprop=url|mime&iiurlwidth=500")).json();
+    POOL = Object.values((im.query && im.query.pages) || {}).map(p => p.imageinfo && p.imageinfo[0]).filter(x => x && x.mime === "image/jpeg" && !/logo|icon|flag|commons-|symbol|edit-/i.test(x.url)).map(x => ({s:x.thumburl || x.url, p:x.descriptionurl}));
+  } catch(e){}
+}
+const poolFor = k => POOL.length ? POOL[hash(k) % POOL.length] : null;
 const FEATURED = ["Star Trek: The Next Generation","Star Trek: Picard","X-Men","Logan","Star Trek: First Contact","Dune","I, Claudius","American Dad"];
 function applyThumbs(){
   document.querySelectorAll("[data-w]").forEach(e => {
     const f = e.dataset.f ? THUMBS[e.dataset.f] : null;
-    const u = f || THUMBS[e.dataset.w];
+    const u = f || THUMBS[e.dataset.w] || (poolFor(e.dataset.w) || {}).s;
     if (u && !e.dataset.done){ e.dataset.done = 1; e.style.backgroundImage = `linear-gradient(180deg,transparent 50%,rgba(6,10,20,.85)),url("${u}")`; e.classList.add("has-img"); }
   });
 }
@@ -105,7 +114,8 @@ async function loadThumbs(){
   const ts = [...new Set(items.map(i => i.w || i.t).concat(["Patrick Stewart","Jean-Luc Picard","Charles Xavier (film character)"]))];
   const chunks = [];
   for (let n = 0; n < ts.length; n += 40) chunks.push(ts.slice(n, n + 40));
-  await Promise.all(chunks.map(c => thumbBatch(c).then(applyThumbs)));
+  await Promise.all(chunks.map(c => thumbBatch(c).then(applyThumbs)).concat(loadPool()));
+  applyThumbs();
   const hero = document.getElementById("heroBg");
   if (THUMBS["Patrick Stewart"]) hero.style.backgroundImage = `url("${THUMBS["Patrick Stewart"].replace(/\/\d+px-/, "/900px-")}")`;
 }
@@ -171,10 +181,12 @@ function open(i){
     const set = (id, h) => { const e = document.getElementById(id); if (e) e.innerHTML = h; };
     set("wImg", w.img ? `<img src="${esc(w.img)}" alt="" style="width:100%;border-radius:14px;margin:8px 0" loading="lazy">` : "");
     set("wText", w.text ? `<p>${esc(w.text)}</p><p class="meta">Bron: Wikipedia${w.lang==="en" ? " (Engels)" : ""} \u00b7 <a href="${esc(w.url)}" target="_blank" rel="noopener" style="color:var(--cyan)">Lees meer</a></p>` : `<p class="meta">Geen extra tekst gevonden.</p>`);
-    const ph = (w.img ? [{s:w.img,p:w.url}] : []).concat(w.photos);
+    let ph = (w.img ? [{s:w.img,p:w.url}] : []).concat(w.photos);
+    if (!ph.length) ph = POOL.slice(0, 6);
     set("wPhotos", ph.length ? ph.map(x => `<a href="${esc(x.p)}" target="_blank" rel="noopener"><img src="${esc(x.s)}" alt="" loading="lazy"></a>`).join("") : "Geen foto's gevonden.");
   });
-  ytEmbed(q + (i.cat==='film'||i.cat==='tvfilm' ? " trailer" : "")).then(h => {
+  const direct = (i.v || []).map(id => `<div style="position:relative;padding-top:56.25%;margin:8px 0"><iframe style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:14px" loading="lazy" src="https://www.youtube-nocookie.com/embed/${esc(id)}" allowfullscreen></iframe></div>`).join("");
+  (direct ? Promise.resolve(direct) : ytEmbed(q + (i.cat==='film'||i.cat==='tvfilm' ? " trailer" : ""))).then(h => {
     const e = document.getElementById("wVideo");
     if (e) e.innerHTML = h || `<p class="meta">Voeg in de \u25b6 YouTube-tab een gratis API-sleutel toe om hier video's direct af te spelen.</p>`;
   });

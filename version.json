@@ -1,9 +1,10 @@
 {
-  "version": "1.3.0",
-  "build": 4,
-  "git_hash": "285a26e11bf3d8ee415b5dcf684fde084cc4e698",
-  "timestamp": "2026-12-12T20:56:05Z",
+  "version": "1.4.0",
+  "build": 5,
+  "git_hash": "77482dc3f87967b4ab9f799c704806ca015a3f54",
+  "timestamp": "2026-12-12T21:00:01Z",
   "features": [
+    "Elke titel heeft een foto; 14 titels hebben direct een YouTube-video",
     "Nieuwe startpagina: hero met portret, uitgelichte rollen en fotokaarten",
     "Per titel: foto's, wetenswaardigheden en video's (Wikipedia + YouTube)",
     "Volledige filmografie uit Wikipedia: 34 series/tv-rollen, 15 TV-films, 61 films",

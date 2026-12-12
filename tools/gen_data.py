@@ -84,12 +84,21 @@ DESC = {
     "Blunt Talk": "Hoofdrol als Britse nieuwspresentator Walter Blunt in de VS.",
 }
 
+VID = {}
+_vp = os.path.join(HERE, "videos_raw.json")
+if os.path.exists(_vp):
+    for b in json.load(open(_vp))["results"]["bindings"]:
+        VID.setdefault(b["name"]["value"], [])
+        if b["vid"]["value"] not in VID[b["name"]["value"]]:
+            VID[b["name"]["value"]].append(b["vid"]["value"])
+
 series, tvfilms = [], []
 for t in tv:
     y1, y2 = years(t["year"])
     cat = tv_cat(t)
     item = {"t": t["title"], "w": t["wiki"], "y1": y1, "role": t["role"], "info": t["notes"] or "Gastrol"}
     if t["title"] in DESC: item["d"] = DESC[t["title"]]
+    if t["wiki"] in VID: item["v"] = VID[t["wiki"]][:3]
     if cat == "tvfilm":
         tvfilms.append(item)
     else:
@@ -101,7 +110,9 @@ for t in tv:
 filmlist = []
 for f in films:
     y1, _ = years(f["year"])
-    filmlist.append({"t": f["title"], "w": f["wiki"], "y1": y1, "role": f["role"], "info": f["notes"]})
+    fi = {"t": f["title"], "w": f["wiki"], "y1": y1, "role": f["role"], "info": f["notes"]}
+    if f["wiki"] in VID: fi["v"] = VID[f["wiki"]][:3]
+    filmlist.append(fi)
 
 js = "// Automatisch gegenereerd door tools/gen_data.py uit Wikipedia: Patrick Stewart on stage and screen\n"
 js += "// cat: trek | serie | stem | mini | gast\nwindow.PICARD_DATA = " + json.dumps(
