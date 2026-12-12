@@ -8,9 +8,9 @@ const LABEL = {trek:"Star Trek",serie:"Serie",stem:"Stemrol",mini:"Miniserie",ga
 let cat = "alles", q = "";
 
 const items = [
-  ...D.series.map(s => ({...s, kind:"serie"})),
-  ...D.tvfilms.map(s => ({...s, cat:"tvfilm", y2:s.y1, info:"Televisiefilm", d:"Televisieproductie waarin Patrick Stewart de rol van "+s.role+" speelde."})),
-  ...D.films.map(s => ({...s, cat:"film", y2:s.y1, info:"Bioscoopfilm", d:"Bioscoopfilm waarin Patrick Stewart de rol van "+s.role+" speelde."}))
+  ...D.series.map(s => ({d:"Televisieproductie waarin Patrick Stewart de rol van "+s.role+" speelde.", ...s, kind:"serie"})),
+  ...D.tvfilms.map(s => ({...s, cat:"tvfilm", y2:s.y1, d:"Televisieproductie waarin Patrick Stewart de rol van "+s.role+" speelde."})),
+  ...D.films.map(s => ({...s, cat:"film", y2:s.y1, info:s.info || "Bioscoopfilm", d:"Film waarin Patrick Stewart de rol van "+s.role+" speelde."}))
 ].sort((a,b) => a.y1 - b.y1);
 
 const yrs = i => i.y2 === i.y1 ? ""+i.y1 : i.y1 + "–" + (i.y2 || "heden");
@@ -79,7 +79,7 @@ function sheet(html){
 }
 function open(i){
   sheet(`<h2>${esc(i.t)}</h2><div class="meta"><span class="tag">${LABEL[i.cat]}</span>${yrs(i)}</div>
-    <p><b>Rol:</b> ${esc(i.role)}<br><b>Details:</b> ${esc(i.info)}</p><p>${esc(i.d)}</p>
+    <p><b>Rol:</b> ${esc(i.role)}<br><b>Details:</b> ${esc(i.info || "")}</p><p>${esc(i.d)}</p><p class="meta">Bron: Wikipedia</p>
     <p><a class="pill" target="_blank" rel="noopener" href="${YT + encodeURIComponent("Patrick Stewart " + i.t)}">▶ Bekijk op YouTube</a></p>`);
 }
 async function help(){
