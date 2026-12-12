@@ -1,9 +1,10 @@
 {
-  "version": "2.0.0",
-  "build": 6,
-  "git_hash": "3d0baf61baeb32a85216a5d826e49f3bbaec23d6",
-  "timestamp": "2026-12-12T21:05:35Z",
+  "version": "2.0.1",
+  "build": 7,
+  "git_hash": "6444527d01eb2594f932bb169389719858b05e53",
+  "timestamp": "2026-12-12T21:08:46Z",
   "features": [
+    "Fix: foto's op kaarten laadden niet (lazy-loading van losse afbeelding)",
     "Nieuwe opzet in de stijl van Cultuur in Nederland: hero, tabs, fotokaarten per decennium, detailkaart met swipe en vergroten",
     "Elke titel heeft een foto; 14 titels hebben direct een YouTube-video",
     "Nieuwe startpagina: hero met portret, uitgelichte rollen en fotokaarten",

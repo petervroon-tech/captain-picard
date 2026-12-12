@@ -49,8 +49,10 @@ function applyImages(){
     const i = items[+m.dataset.n]; const u = photoFor(i);
     if (!u) return;
     m.dataset.done = 1;
-    const img = new Image(); img.loading = "lazy"; img.alt = ""; img.src = u;
-    img.onload = () => { m.insertBefore(img, m.firstChild); const e = m.querySelector(".card-media-emoji"); if (e) e.style.display = "none"; };
+    const img = document.createElement("img"); img.alt = ""; img.referrerPolicy = "no-referrer"; img.decoding = "async";
+    img.onload = () => { const e = m.querySelector(".card-media-emoji"); if (e) e.style.display = "none"; };
+    img.onerror = () => { img.remove(); delete m.dataset.done; };
+    img.src = u; m.insertBefore(img, m.firstChild);
   });
 }
 async function loadImages(){
