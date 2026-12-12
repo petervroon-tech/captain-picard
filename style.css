@@ -29,3 +29,4 @@ button:active,.card:active{transform:scale(.96)}
 .sheet h2{margin:0 0 6px}.sheet p{line-height:1.5;color:#c8d6ea}
 .badge{display:inline-block;border-radius:999px;padding:4px 12px;border:1px solid #3ddc84;color:#3ddc84;font-size:12px;margin-top:8px}
 .empty{text-align:center;color:var(--mute);padding:30px}
+a.pill{text-decoration:none;display:inline-block;color:var(--text)}
