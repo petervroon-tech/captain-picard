@@ -36,3 +36,32 @@ a.pill{text-decoration:none;display:inline-block;color:var(--text)}
 .facts{margin:0;padding-left:18px;color:#c8d6ea;line-height:1.6;font-size:14px}
 .gallery{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .gallery img{height:110px;border-radius:12px;display:block}
+/* Startpagina met foto's (Rijksmuseum/Cultuur-stijl) */
+.hero{position:relative;margin:6px 14px 4px;border-radius:22px;overflow:hidden;min-height:300px;display:flex;align-items:flex-end;border:1px solid var(--neon)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(600px 300px at 70% 20%,#1d4ed8 0,#0b1530 70%) center/cover no-repeat;background-position:center 18%}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,10,20,.1) 0%,rgba(6,10,20,.55) 55%,rgba(6,10,20,.95) 100%)}
+.hero-inner{position:relative;padding:22px 20px 20px;max-width:640px}
+.kicker{display:inline-block;font-size:11px;letter-spacing:1.5px;color:var(--cyan);border:1px solid var(--neon);border-radius:999px;padding:4px 12px;background:rgba(9,14,26,.7)}
+.hero h2{margin:10px 0 6px;font-family:Georgia,"Times New Roman",serif;font-size:34px;line-height:1.1}
+.hero p{margin:0 0 14px;color:#c8d6ea;font-size:14px;line-height:1.5}
+.hero-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.cta{background:linear-gradient(90deg,var(--cyan),#4facfe);color:#04101f;font-weight:700;border-radius:999px;padding:10px 18px;text-decoration:none;font-size:14px;touch-action:manipulation}
+.hero .tribute{margin:0;width:auto;padding:9px 14px;background:rgba(9,14,26,.75);backdrop-filter:blur(16px)}
+.sect{margin:16px 18px 6px;font-family:Georgia,serif;font-size:20px}
+.featured{display:flex;gap:12px;overflow-x:auto;padding:4px 18px 10px;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scroll-snap-type:x proximity}
+.fcard{flex:0 0 150px;scroll-snap-align:start;background:var(--glass);border:1px solid var(--neon);border-radius:16px;overflow:hidden;touch-action:manipulation;cursor:pointer;transition:transform .15s}
+.fcard:active{transform:scale(.96)}
+.fthumb{height:200px}
+.fcard b{display:block;padding:8px 10px 0;font-size:14px;line-height:1.25}
+.fcard small{display:block;padding:2px 10px 10px;color:var(--gold);font-size:12px}
+.thumb,.fthumb{background-size:cover;background-position:center top;display:flex;align-items:center;justify-content:center;font-size:42px}
+.thumb{height:150px;margin:-14px -16px 10px;border-radius:16px 16px 0 0}
+.g-trek{background-color:#1e3a8a;background-image:linear-gradient(135deg,#0b1b4d,#2563eb 60%,#00f2fe)}
+.g-serie{background-image:linear-gradient(135deg,#312e81,#4f46e5 60%,#38bdf8)}
+.g-stem{background-image:linear-gradient(135deg,#4c1d95,#a855f7 55%,#ec4899)}
+.g-mini{background-image:linear-gradient(135deg,#78350f,#d97706 60%,#fbbf24)}
+.g-gast{background-image:linear-gradient(135deg,#064e3b,#059669 55%,#06b6d4)}
+.g-tvfilm{background-image:linear-gradient(135deg,#7c2d12,#ea580c 55%,#fbbf24)}
+.g-film{background-image:linear-gradient(135deg,#1e1b4b,#4338ca 55%,#38bdf8)}
+.has-img span{display:none}
+.card{overflow:hidden}

@@ -64,11 +64,13 @@ function render(){
   const el = document.getElementById("list");
   el.innerHTML = list.length ? list.map(i => `
     <div class="card" data-i="${items.indexOf(i)}">
+      <div class="thumb g-${i.cat}" data-w="${esc(i.w || i.t)}" data-f="${esc(ROLEPAGE(i))}"><span>${EMOJI[i.cat]}</span></div>
       <h3>${esc(i.t)}</h3>
       <div class="meta"><span class="tag">${LABEL[i.cat]}</span>${yrs(i)}</div>
       <div class="role">🎭 ${esc(i.role)}</div>
     </div>`).join("") : `<div class="empty">Niets gevonden.</div>`;
   el.querySelectorAll(".card").forEach(c => c.onclick = () => open(items[c.dataset.i]));
+  applyThumbs();
 }
 function sheet(html){
   const m = document.getElementById("modal");
@@ -76,6 +78,42 @@ function sheet(html){
   m.classList.remove("hidden");
   document.getElementById("closeBtn").onclick = () => m.classList.add("hidden");
   m.onclick = e => { if (e.target === m) m.classList.add("hidden"); };
+}
+const ROLEPAGE = i => /Picard/.test(i.role) ? "Jean-Luc Picard" : /Xavier/.test(i.role) ? "Charles Xavier (film character)" : "";
+const EMOJI = {trek:"🖖",serie:"📺",stem:"🎙️",mini:"🎞️",gast:"⭐",tvfilm:"📼",film:"🎬"};
+const THUMBS = {};
+const FEATURED = ["Star Trek: The Next Generation","Star Trek: Picard","X-Men","Logan","Star Trek: First Contact","Dune","I, Claudius","American Dad"];
+function applyThumbs(){
+  document.querySelectorAll("[data-w]").forEach(e => {
+    const f = e.dataset.f ? THUMBS[e.dataset.f] : null;
+    const u = f || THUMBS[e.dataset.w];
+    if (u && !e.dataset.done){ e.dataset.done = 1; e.style.backgroundImage = `linear-gradient(180deg,transparent 50%,rgba(6,10,20,.85)),url("${u}")`; e.classList.add("has-img"); }
+  });
+}
+async function thumbBatch(titles){
+  const url = "https://en.wikipedia.org/w/api.php?format=json&origin=*&action=query&redirects=1&prop=pageimages&piprop=thumbnail&pithumbsize=500&titles=" + encodeURIComponent(titles.join("|"));
+  try {
+    const r = (await (await fetch(url)).json()).query || {};
+    const norm = {}, redir = {}, byTitle = {};
+    (r.normalized || []).forEach(n => norm[n.from] = n.to);
+    (r.redirects || []).forEach(n => redir[n.from] = n.to);
+    Object.values(r.pages || {}).forEach(p => { if (p.thumbnail) byTitle[p.title] = p.thumbnail.source; });
+    titles.forEach(t => { let k = norm[t] || t; k = redir[k] || k; if (byTitle[k] && !/logo|\.svg/i.test(byTitle[k])) THUMBS[t] = byTitle[k]; });
+  } catch(e){}
+}
+async function loadThumbs(){
+  const ts = [...new Set(items.map(i => i.w || i.t).concat(["Patrick Stewart","Jean-Luc Picard","Charles Xavier (film character)"]))];
+  const chunks = [];
+  for (let n = 0; n < ts.length; n += 40) chunks.push(ts.slice(n, n + 40));
+  await Promise.all(chunks.map(c => thumbBatch(c).then(applyThumbs)));
+  const hero = document.getElementById("heroBg");
+  if (THUMBS["Patrick Stewart"]) hero.style.backgroundImage = `url("${THUMBS["Patrick Stewart"].replace(/\/\d+px-/, "/900px-")}")`;
+}
+function featured(){
+  const el = document.getElementById("featured");
+  const list = FEATURED.map(t => items.find(i => i.t.replace(/!$/,"") === t)).filter(Boolean);
+  el.innerHTML = list.map(i => `<div class="fcard" data-i="${items.indexOf(i)}"><div class="fthumb g-${i.cat}" data-w="${esc(i.w || i.t)}" data-f="${esc(ROLEPAGE(i))}"><span>${EMOJI[i.cat]}</span></div><b>${esc(i.t)}</b><small>${esc(i.role.split(",")[0])}</small></div>`).join("");
+  el.querySelectorAll(".fcard").forEach(c => c.onclick = () => open(items[c.dataset.i]));
 }
 const WIKI = {};
 async function wikiInfo(i){
@@ -155,5 +193,6 @@ document.getElementById("tributeBtn").onclick = () => sheet(`<h2>In memoriam</h2
   <p>Van het toneel van de Royal Shakespeare Company tot de brug van de USS Enterprise: Patrick Stewart gaf met zijn stem, zijn waardigheid en zijn warmte vorm aan Captain Jean-Luc Picard, Professor Charles Xavier en tientallen andere rollen.</p>
   <p>Hij werd geboren in Mirfield, Yorkshire, werd in 2010 geridderd en bleef tot het einde een van de grote acteurs van zijn generatie.</p>
   <p class="quote">"Make it so." &nbsp;— Dank voor alles, Captain.</p>`);
-stats(); chips(); render();
+const EMOJI_INIT = 0;
+stats(); chips(); render(); featured(); loadThumbs();
 })();
