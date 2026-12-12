@@ -30,3 +30,5 @@ button:active,.card:active{transform:scale(.96)}
 .badge{display:inline-block;border-radius:999px;padding:4px 12px;border:1px solid #3ddc84;color:#3ddc84;font-size:12px;margin-top:8px}
 .empty{text-align:center;color:var(--mute);padding:30px}
 a.pill{text-decoration:none;display:inline-block;color:var(--text)}
+.tribute{display:block;margin:6px 18px;width:calc(100% - 36px);border-radius:999px;border:1px solid rgba(255,183,77,.45);background:linear-gradient(90deg,rgba(255,183,77,.12),rgba(0,242,254,.08));color:var(--gold);padding:10px 16px;font-size:14px;touch-action:manipulation}
+.quote{color:var(--gold)!important;font-style:italic}

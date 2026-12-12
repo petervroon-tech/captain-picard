@@ -91,5 +91,10 @@ async function help(){
 }
 document.getElementById("search").oninput = e => { q = e.target.value.trim().toLowerCase(); render(); };
 document.getElementById("helpBtn").onclick = help;
+document.getElementById("tributeBtn").onclick = () => sheet(`<h2>In memoriam</h2>
+  <div class="meta">Sir Patrick Stewart · 13 juli 1940 – 29 oktober 2026</div>
+  <p>Van het toneel van de Royal Shakespeare Company tot de brug van de USS Enterprise: Patrick Stewart gaf met zijn stem, zijn waardigheid en zijn warmte vorm aan Captain Jean-Luc Picard, Professor Charles Xavier en tientallen andere rollen.</p>
+  <p>Hij werd geboren in Mirfield, Yorkshire, werd in 2010 geridderd en bleef tot het einde een van de grote acteurs van zijn generatie.</p>
+  <p class="quote">"Make it so." &nbsp;— Dank voor alles, Captain.</p>`);
 stats(); chips(); render();
 })();
