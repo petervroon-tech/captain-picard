@@ -1,9 +1,10 @@
 {
-  "version": "1.4.0",
-  "build": 5,
-  "git_hash": "77482dc3f87967b4ab9f799c704806ca015a3f54",
-  "timestamp": "2026-12-12T21:00:01Z",
+  "version": "2.0.0",
+  "build": 6,
+  "git_hash": "3d0baf61baeb32a85216a5d826e49f3bbaec23d6",
+  "timestamp": "2026-12-12T21:05:35Z",
   "features": [
+    "Nieuwe opzet in de stijl van Cultuur in Nederland: hero, tabs, fotokaarten per decennium, detailkaart met swipe en vergroten",
     "Elke titel heeft een foto; 14 titels hebben direct een YouTube-video",
     "Nieuwe startpagina: hero met portret, uitgelichte rollen en fotokaarten",
     "Per titel: foto's, wetenswaardigheden en video's (Wikipedia + YouTube)",

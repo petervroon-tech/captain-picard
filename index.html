@@ -1,48 +1,72 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#060a14">
-<title>Captain Picard · Patrick Stewart</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#090e1a" />
+  <title>Captain Picard · Patrick Stewart</title>
+  <link rel="stylesheet" href="./style.css?v=3" />
 </head>
-<body>
-<header class="top">
-  <div class="brand">
-    <h1>Captain Picard</h1>
-    <p>Sir Patrick Stewart · 1940 – 2026 · In memoriam</p>
-  </div>
-  <button id="helpBtn" class="pill icon" aria-label="Info">ⓘ</button>
-</header>
-
-<section class="hero">
-  <div class="hero-bg" id="heroBg"></div>
-  <div class="hero-overlay"></div>
-  <div class="hero-inner">
-    <span class="kicker">STAR TREK · X-MEN · SHAKESPEARE</span>
-    <h2>Sir Patrick Stewart</h2>
-    <p>Van Captain Jean-Luc Picard tot Professor X: alle series en films, met foto's, video's en wetenswaardigheden.</p>
-    <div class="hero-actions">
-      <a href="#programma" class="cta">Bekijk alle rollen ↓</a>
-      <button class="tribute" id="tributeBtn">🕯️ In memoriam</button>
+<body data-sector="alles">
+  <header class="topbar">
+    <div class="brand">
+      <span class="badge">STAR TREK</span>
+      <h1>Captain Picard</h1>
     </div>
+    <nav class="tabs top-tabs" id="tabs"></nav>
+    <div class="topbar-actions">
+      <button id="btnTribute" class="btn-pill" type="button">🕯️ In memoriam</button>
+      <button id="btnHelp" class="btn-pill" type="button">💡 Info</button>
+      <button id="btnRefresh" class="version-pill" type="button" title="Tik om nieuwste versie te laden"><span id="versionBadge">v1.0</span> 🔄</button>
+    </div>
+  </header>
+
+  <section class="rijks-hero">
+    <div class="rijks-hero-bg" id="heroBg"></div>
+    <div class="rijks-hero-overlay"></div>
+    <div class="rijks-hero-inner">
+      <span class="rijks-kicker">STAR TREK · X-MEN · SHAKESPEARE</span>
+      <h2 class="rijks-title">Sir Patrick Stewart</h2>
+      <p class="rijks-sub">Van Captain Jean-Luc Picard tot Professor X — alle series en films, met foto's, video's en wetenswaardigheden.</p>
+      <div class="rijks-hero-actions">
+        <a href="#programma" class="rijks-cta">Bekijk alle rollen ↓</a>
+        <span class="pill-tag green">✓ Altijd Actueel</span>
+        <span class="pill-tag cyan" id="heroCount"></span>
+      </div>
+    </div>
+  </section>
+
+  <main id="programma" class="container">
+    <section id="featuredWrap">
+      <h2 class="sect">Beroemdste rollen</h2>
+      <div class="featured" id="featured"></div>
+    </section>
+    <div class="search-row">
+      <input id="q" class="search" type="search" placeholder="Zoek serie, film of rol (bv. Picard, Xavier, Dune)…" autocomplete="off" />
+      <select id="sortSel" class="city-select" aria-label="Sorteren">
+        <option value="nieuw">Nieuwste eerst</option>
+        <option value="oud">Oudste eerst</option>
+        <option value="az">A – Z</option>
+      </select>
+    </div>
+    <p id="count" class="count"></p>
+    <div id="list" class="list"></div>
+    <p class="note">Tip: tik op een kaart voor grote foto's, video's en leuke weetjes. Bron: Wikipedia &amp; Wikidata.</p>
+  </main>
+
+  <div id="detailModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-card detail-card" id="detailCard"></div>
   </div>
-</section>
-<section class="stats" id="stats"></section>
-<h3 class="sect">Beroemdste rollen</h3>
-<div class="featured" id="featured"></div>
-<h3 class="sect" id="programma">Alle series &amp; films</h3>
+  <div id="infoModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-card" id="infoCard"></div>
+  </div>
+  <div id="lightbox" class="lightbox-overlay">
+    <button class="lightbox-close" id="lbClose" type="button">✕</button>
+    <div class="lightbox-stage"><img id="lbImg" alt="" /></div>
+    <div class="lightbox-caption" id="lbCap"></div>
+  </div>
 
-<div class="controls">
-  <input id="search" type="search" placeholder="Zoek serie of rol…" autocomplete="off">
-  <div class="chips" id="chips"></div>
-</div>
-
-<main id="list" class="list"></main>
-
-<div id="modal" class="modal hidden"><div class="sheet" id="sheet"></div></div>
-<script src="data.js"></script>
-<script src="app.js"></script>
+  <script src="./data.js?v=3"></script>
+  <script src="./app.js?v=3"></script>
 </body>
 </html>

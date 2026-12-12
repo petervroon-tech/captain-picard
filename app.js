@@ -1,140 +1,119 @@
 (function(){
+"use strict";
 const D = window.PICARD_DATA;
-const CATS = [
-  ["alles","Alles"],["trek","Star Trek"],["serie","Series"],["stem","Stemrollen"],
-  ["mini","Miniseries"],["gast","Gastrollen"],["tvfilm","TV-films"],["film","Films"],["yt","▶ YouTube"]
-];
+const TABS = [["alles","Alles"],["trek","Star Trek"],["serie","Series"],["stem","Stemrollen"],["mini","Miniseries"],["gast","Gastrollen"],["tvfilm","TV-films"],["film","Films"],["yt","▶ YouTube"]];
 const LABEL = {trek:"Star Trek",serie:"Serie",stem:"Stemrol",mini:"Miniserie",gast:"Gastrol",tvfilm:"TV-film",film:"Film"};
-let cat = "alles", q = "";
+const EMOJI = {trek:"🖖",serie:"📺",stem:"🎙️",mini:"🎞️",gast:"⭐",tvfilm:"📼",film:"🎬"};
+const FEATURED = ["Star Trek: The Next Generation","Star Trek: Picard","X-Men","Logan","Star Trek: First Contact","Dune","I, Claudius","American Dad"];
+const YT = "https://www.youtube.com/results?search_query=";
+const PRESETS = ["Patrick Stewart","Patrick Stewart interview","Captain Picard best moments","Star Trek The Next Generation full episode","Star Trek Picard trailer","Patrick Stewart X-Men Professor X","Patrick Stewart Shakespeare","Patrick Stewart American Dad"];
 
 const items = [
-  ...D.series.map(s => ({d:"Televisieproductie waarin Patrick Stewart de rol van "+s.role+" speelde.", ...s, kind:"serie"})),
-  ...D.tvfilms.map(s => ({...s, cat:"tvfilm", y2:s.y1, d:"Televisieproductie waarin Patrick Stewart de rol van "+s.role+" speelde."})),
-  ...D.films.map(s => ({...s, cat:"film", y2:s.y1, info:s.info || "Bioscoopfilm", d:"Film waarin Patrick Stewart de rol van "+s.role+" speelde."}))
-].sort((a,b) => a.y1 - b.y1);
+  ...D.series.map(s => ({d:"", ...s})),
+  ...D.tvfilms.map(s => ({...s, cat:"tvfilm", y2:s.y1})),
+  ...D.films.map(s => ({...s, cat:"film", y2:s.y1}))
+].sort((a,b) => a.y1 - b.y1 || a.t.localeCompare(b.t)).map((s,n) => ({...s, n}));
 
-const yrs = i => i.y2 === i.y1 ? ""+i.y1 : i.y1 + "–" + (i.y2 || "heden");
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let tab = "alles", q = "", sort = "nieuw", view = [], current = -1;
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const yrs = i => i.y2 === i.y1 || !i.y2 && i.cat === "film" ? "" + i.y1 : i.y1 + "–" + (i.y2 || "heden");
+const hash = s => [...String(s)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
+const isMovie = i => i.cat === "film" || i.cat === "tvfilm";
+const rolePage = i => /Picard/.test(i.role) ? "Jean-Luc Picard" : /Xavier/.test(i.role) ? "Charles Xavier (film character)" : "";
+const roleShort = i => i.role.split(/[;,(]/)[0].trim();
 
-function stats(){
-  const n = c => items.filter(i => i.cat === c).length;
-  const seriesCount = D.series.length;
-  document.getElementById("stats").innerHTML =
-    [[seriesCount,"Series"],[n("film"),"Films"],[n("tvfilm"),"TV-films"]]
-    .map(([a,b]) => `<div class="stat"><b>${a}</b><span>${b}</span></div>`).join("");
-}
-function chips(){
-  const el = document.getElementById("chips");
-  el.innerHTML = CATS.map(([k,l]) => `<button class="pill ${k===cat?"on":""}" data-k="${k}">${l}</button>`).join("");
-  el.querySelectorAll("button").forEach(b => b.onclick = () => { cat = b.dataset.k; chips(); render(); });
-}
-const YT = "https://www.youtube.com/results?search_query=";
-const PRESETS = ["Patrick Stewart","Patrick Stewart interview","Captain Picard best moments","Star Trek The Next Generation full episode","Star Trek Picard trailer","Patrick Stewart X-Men Professor X scenes","Patrick Stewart Shakespeare","Patrick Stewart American Dad","Patrick Stewart Legion","Patrick Stewart Blunt Talk","Patrick Stewart Moby Dick","Patrick Stewart Extras"];
-let ytq = "Patrick Stewart";
-async function ytSearch(query){
-  const key = localStorage.getItem("yt_key");
-  const out = document.getElementById("ytOut");
-  if (!key){ out.innerHTML = `<div class="empty">Voor video's direct in de app: voeg een gratis YouTube API-sleutel toe (hieronder). Zonder sleutel opent een tik de zoekresultaten op YouTube.</div>`; return; }
-  out.innerHTML = `<div class="empty">Laden…</div>`;
+/* ---------- Foto's (Wikipedia) ---------- */
+const THUMBS = {}; let POOL = [];
+async function thumbBatch(titles){
+  const url = "https://en.wikipedia.org/w/api.php?format=json&origin=*&action=query&redirects=1&prop=pageimages&piprop=thumbnail&pithumbsize=600&titles=" + encodeURIComponent(titles.join("|"));
   try {
-    const r = await fetch("https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=25&videoEmbeddable=true&q=" + encodeURIComponent(query) + "&key=" + encodeURIComponent(key));
-    const j = await r.json();
-    if (j.error) throw new Error(j.error.message);
-    out.innerHTML = j.items.map(v => `<div class="card yt" data-id="${esc(v.id.videoId)}"><h3>${esc(v.snippet.title)}</h3><div class="meta">${esc(v.snippet.channelTitle)}</div></div>`).join("") || `<div class="empty">Niets gevonden.</div>`;
-    out.querySelectorAll(".yt").forEach(c => c.onclick = () => sheet(`<div style="position:relative;padding-top:56.25%"><iframe style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:14px" src="https://www.youtube.com/embed/${c.dataset.id}?autoplay=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe></div>`));
-  } catch(e){ out.innerHTML = `<div class="empty">Fout: ${esc(e.message)}</div>`; }
+    const r = (await (await fetch(url)).json()).query || {};
+    const norm = {}, redir = {}, by = {};
+    (r.normalized || []).forEach(n => norm[n.from] = n.to);
+    (r.redirects || []).forEach(n => redir[n.from] = n.to);
+    Object.values(r.pages || {}).forEach(p => { if (p.thumbnail) by[p.title] = p.thumbnail.source; });
+    titles.forEach(t => { let k = norm[t] || t; k = redir[k] || k; if (by[k] && !/logo|\.svg/i.test(by[k])) THUMBS[t] = by[k]; });
+  } catch(e){}
 }
-function renderYT(){
-  const el = document.getElementById("list");
-  el.style.gridTemplateColumns = "1fr";
-  el.innerHTML = `<div class="card"><h3>▶ Patrick Stewart op YouTube</h3><div class="meta">Kies een onderwerp</div><div class="chips" style="flex-wrap:wrap">${PRESETS.map(p => `<a class="pill" target="_blank" rel="noopener" href="${YT + encodeURIComponent(p)}" data-p="${esc(p)}">${esc(p)}</a>`).join("")}</div></div>
-  <div class="card"><h3>Video's in de app</h3><div class="meta">Optioneel met gratis YouTube Data API-sleutel (blijft alleen op dit apparaat)</div>
-  <p><input id="ytKey" type="password" placeholder="API-sleutel" value="${esc(localStorage.getItem("yt_key")||"")}" style="width:100%;border-radius:999px;border:1px solid var(--neon);background:var(--glass);color:var(--text);padding:10px 16px"></p>
-  <button class="pill" id="ytSave">Opslaan &amp; zoeken</button></div><div id="ytOut" class="list"></div>`;
-  el.querySelectorAll("a[data-p]").forEach(a => a.addEventListener("click", e => { if (localStorage.getItem("yt_key")){ e.preventDefault(); ytSearch(a.dataset.p); } }));
-  document.getElementById("ytSave").onclick = () => { localStorage.setItem("yt_key", document.getElementById("ytKey").value.trim()); ytSearch(ytq); };
-  ytSearch(ytq);
-}
-function render(){
-  document.getElementById("list").style.gridTemplateColumns = "";
-  if (cat === "yt") return renderYT();
-  const list = items.filter(i =>
-    (cat === "alles" || i.cat === cat) &&
-    (!q || (i.t + " " + i.role).toLowerCase().includes(q)));
-  const el = document.getElementById("list");
-  el.innerHTML = list.length ? list.map(i => `
-    <div class="card" data-i="${items.indexOf(i)}">
-      <div class="thumb g-${i.cat}" data-w="${esc(i.w || i.t)}" data-f="${esc(ROLEPAGE(i))}"><span>${EMOJI[i.cat]}</span>${i.v ? '<em class="vbadge">\u25b6 video</em>' : ''}</div>
-      <h3>${esc(i.t)}</h3>
-      <div class="meta"><span class="tag">${LABEL[i.cat]}</span>${yrs(i)}</div>
-      <div class="role">🎭 ${esc(i.role)}</div>
-    </div>`).join("") : `<div class="empty">Niets gevonden.</div>`;
-  el.querySelectorAll(".card").forEach(c => c.onclick = () => open(items[c.dataset.i]));
-  applyThumbs();
-}
-function sheet(html){
-  const m = document.getElementById("modal");
-  document.getElementById("sheet").innerHTML = html + `<p><button class="pill" id="closeBtn">Sluiten</button></p>`;
-  m.classList.remove("hidden");
-  document.getElementById("closeBtn").onclick = () => m.classList.add("hidden");
-  m.onclick = e => { if (e.target === m) m.classList.add("hidden"); };
-}
-const ROLEPAGE = i => /Picard/.test(i.role) ? "Jean-Luc Picard" : /Xavier/.test(i.role) ? "Charles Xavier (film character)" : "";
-const EMOJI = {trek:"🖖",serie:"📺",stem:"🎙️",mini:"🎞️",gast:"⭐",tvfilm:"📼",film:"🎬"};
-const THUMBS = {};
-let POOL = [];
-const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 async function loadPool(){
   try {
-    const im = await (await fetch("https://en.wikipedia.org/w/api.php?format=json&origin=*&action=query&redirects=1&generator=images&titles=Patrick%20Stewart&gimlimit=50&prop=imageinfo&iiprop=url|mime&iiurlwidth=500")).json();
+    const im = await (await fetch("https://en.wikipedia.org/w/api.php?format=json&origin=*&action=query&redirects=1&generator=images&titles=Patrick%20Stewart&gimlimit=50&prop=imageinfo&iiprop=url|mime&iiurlwidth=600")).json();
     POOL = Object.values((im.query && im.query.pages) || {}).map(p => p.imageinfo && p.imageinfo[0]).filter(x => x && x.mime === "image/jpeg" && !/logo|icon|flag|commons-|symbol|edit-/i.test(x.url)).map(x => ({s:x.thumburl || x.url, p:x.descriptionurl}));
   } catch(e){}
 }
-const poolFor = k => POOL.length ? POOL[hash(k) % POOL.length] : null;
-const FEATURED = ["Star Trek: The Next Generation","Star Trek: Picard","X-Men","Logan","Star Trek: First Contact","Dune","I, Claudius","American Dad"];
-function applyThumbs(){
-  document.querySelectorAll("[data-w]").forEach(e => {
-    const f = e.dataset.f ? THUMBS[e.dataset.f] : null;
-    const u = f || THUMBS[e.dataset.w] || (poolFor(e.dataset.w) || {}).s;
-    if (u && !e.dataset.done){ e.dataset.done = 1; e.style.backgroundImage = `linear-gradient(180deg,transparent 50%,rgba(6,10,20,.85)),url("${u}")`; e.classList.add("has-img"); }
+const photoFor = i => (rolePage(i) && THUMBS[rolePage(i)]) || THUMBS[i.w || i.t] || (POOL.length ? POOL[hash(i.t) % POOL.length].s : "");
+function applyImages(){
+  document.querySelectorAll(".card-media[data-n]").forEach(m => {
+    if (m.dataset.done) return;
+    const i = items[+m.dataset.n]; const u = photoFor(i);
+    if (!u) return;
+    m.dataset.done = 1;
+    const img = new Image(); img.loading = "lazy"; img.alt = ""; img.src = u;
+    img.onload = () => { m.insertBefore(img, m.firstChild); const e = m.querySelector(".card-media-emoji"); if (e) e.style.display = "none"; };
   });
 }
-async function thumbBatch(titles){
-  const url = "https://en.wikipedia.org/w/api.php?format=json&origin=*&action=query&redirects=1&prop=pageimages&piprop=thumbnail&pithumbsize=500&titles=" + encodeURIComponent(titles.join("|"));
-  try {
-    const r = (await (await fetch(url)).json()).query || {};
-    const norm = {}, redir = {}, byTitle = {};
-    (r.normalized || []).forEach(n => norm[n.from] = n.to);
-    (r.redirects || []).forEach(n => redir[n.from] = n.to);
-    Object.values(r.pages || {}).forEach(p => { if (p.thumbnail) byTitle[p.title] = p.thumbnail.source; });
-    titles.forEach(t => { let k = norm[t] || t; k = redir[k] || k; if (byTitle[k] && !/logo|\.svg/i.test(byTitle[k])) THUMBS[t] = byTitle[k]; });
-  } catch(e){}
-}
-async function loadThumbs(){
+async function loadImages(){
   const ts = [...new Set(items.map(i => i.w || i.t).concat(["Patrick Stewart","Jean-Luc Picard","Charles Xavier (film character)"]))];
-  const chunks = [];
-  for (let n = 0; n < ts.length; n += 40) chunks.push(ts.slice(n, n + 40));
-  await Promise.all(chunks.map(c => thumbBatch(c).then(applyThumbs)).concat(loadPool()));
-  applyThumbs();
-  const hero = document.getElementById("heroBg");
-  if (THUMBS["Patrick Stewart"]) hero.style.backgroundImage = `url("${THUMBS["Patrick Stewart"].replace(/\/\d+px-/, "/900px-")}")`;
+  const chunks = []; for (let n = 0; n < ts.length; n += 40) chunks.push(ts.slice(n, n + 40));
+  await Promise.all(chunks.map(c => thumbBatch(c).then(applyImages)).concat(loadPool()));
+  applyImages();
+  if (THUMBS["Patrick Stewart"]) $("heroBg").style.backgroundImage = `url("${THUMBS["Patrick Stewart"].replace(/\/\d+px-/, "/900px-")}")`;
+}
+
+/* ---------- Kaarten ---------- */
+function card(i){
+  return `<article class="item" data-n="${i.n}">
+    <div class="card-media g-${i.cat}" data-n="${i.n}">
+      <span class="card-media-emoji">${EMOJI[i.cat]}</span><div class="card-media-overlay"></div>
+      <div class="card-badges-top"><span class="st">${LABEL[i.cat]}</span>${i.v ? '<span class="vid-pill">▶ video</span>' : '<span class="price-pill">' + yrs(i) + '</span>'}</div>
+    </div>
+    <div class="card-body"><h3>${esc(i.t)}</h3>
+      <div class="item-desc">🎭 ${esc(roleShort(i))}${i.info ? " · " + esc(i.info) : ""}</div>
+      <div class="card-footer"><span class="price-pill" style="background:transparent">${yrs(i)}</span><span class="btn-info-sm">ℹ️ Info</span></div>
+    </div></article>`;
+}
+function bindCards(root){ root.querySelectorAll(".item").forEach(c => c.onclick = () => openDetail(+c.dataset.n)); }
+function filtered(){
+  let l = items.filter(i => (tab === "alles" || i.cat === tab) && (!q || (i.t + " " + i.role + " " + (i.info||"")).toLowerCase().includes(q)));
+  if (sort === "az") l.sort((a,b) => a.t.localeCompare(b.t));
+  else if (sort === "oud") l.sort((a,b) => a.y1 - b.y1);
+  else l.sort((a,b) => b.y1 - a.y1);
+  return l;
+}
+function render(){
+  document.body.dataset.sector = tab;
+  document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.k === tab));
+  $("featuredWrap").classList.toggle("hidden", !(tab === "alles" && !q));
+  const isYT = tab === "yt";
+  document.querySelector(".search-row").classList.toggle("hidden", isYT);
+  if (isYT){ $("count").textContent = ""; return renderYT(); }
+  view = filtered();
+  $("count").textContent = view.length + " titels" + (q ? " voor “" + q + "”" : "");
+  let html = "", last = "";
+  view.forEach(i => {
+    if (sort !== "az"){ const dec = Math.floor(i.y1 / 10) * 10 + "s"; if (dec !== last){ html += `<h3 class="yr">${dec}</h3>`; last = dec; } }
+    html += card(i);
+  });
+  $("list").innerHTML = html || `<div class="empty">Niets gevonden.</div>`;
+  bindCards($("list")); applyImages();
 }
 function featured(){
-  const el = document.getElementById("featured");
-  const list = FEATURED.map(t => items.find(i => i.t.replace(/!$/,"") === t)).filter(Boolean);
-  el.innerHTML = list.map(i => `<div class="fcard" data-i="${items.indexOf(i)}"><div class="fthumb g-${i.cat}" data-w="${esc(i.w || i.t)}" data-f="${esc(ROLEPAGE(i))}"><span>${EMOJI[i.cat]}</span></div><b>${esc(i.t)}</b><small>${esc(i.role.split(",")[0])}</small></div>`).join("");
-  el.querySelectorAll(".fcard").forEach(c => c.onclick = () => open(items[c.dataset.i]));
+  const l = FEATURED.map(t => items.find(i => i.t.replace(/!$/, "") === t)).filter(Boolean);
+  $("featured").innerHTML = l.map(card).join("");
+  bindCards($("featured")); applyImages();
 }
+
+/* ---------- Detail ---------- */
 const WIKI = {};
 async function wikiInfo(i){
-  const t = i.w || i.t;
-  if (WIKI[t]) return WIKI[t];
+  const t = i.w || i.t; if (WIKI[t]) return WIKI[t];
   const api = lang => "https://" + lang + ".wikipedia.org/w/api.php?format=json&origin=*&action=query&redirects=1&";
-  const out = {text:"", lang:"en", img:null, photos:[], url:"https://en.wikipedia.org/wiki/" + encodeURIComponent(t.replace(/ /g,"_"))};
+  const out = {text:"", lang:"en", photos:[], url:"https://en.wikipedia.org/wiki/" + encodeURIComponent(t.replace(/ /g,"_"))};
   try {
-    const r = await (await fetch(api("en") + "titles=" + encodeURIComponent(t) + "&prop=extracts|pageimages|langlinks&exintro=1&explaintext=1&exchars=1200&piprop=thumbnail&pithumbsize=700&lllang=nl")).json();
+    const r = await (await fetch(api("en") + "titles=" + encodeURIComponent(t) + "&prop=extracts|langlinks&exintro=1&explaintext=1&exchars=1200&lllang=nl")).json();
     const pg = Object.values(r.query.pages)[0] || {};
-    out.text = pg.extract || ""; out.img = pg.thumbnail ? pg.thumbnail.source : null;
+    out.text = pg.extract || "";
     const nl = pg.langlinks && pg.langlinks[0] && pg.langlinks[0]["*"];
     if (nl){
       try {
@@ -143,68 +122,132 @@ async function wikiInfo(i){
         if (np && np.extract){ out.text = np.extract; out.lang = "nl"; out.url = "https://nl.wikipedia.org/wiki/" + encodeURIComponent(nl.replace(/ /g,"_")); }
       } catch(e){}
     }
-    const im = await (await fetch(api("en") + "generator=images&titles=" + encodeURIComponent(t) + "&gimlimit=40&prop=imageinfo&iiprop=url|mime&iiurlwidth=500")).json();
-    out.photos = Object.values((im.query && im.query.pages) || {}).map(p => p.imageinfo && p.imageinfo[0]).filter(x => x && /image\/(jpeg|png)/.test(x.mime) && !/logo|icon|flag|commons-|symbol|edit-/i.test(x.url)).slice(0, 8).map(x => ({s:x.thumburl || x.url, p:x.descriptionurl}));
+    const im = await (await fetch(api("en") + "generator=images&titles=" + encodeURIComponent(t) + "&gimlimit=40&prop=imageinfo&iiprop=url|mime&iiurlwidth=600")).json();
+    out.photos = Object.values((im.query && im.query.pages) || {}).map(p => p.imageinfo && p.imageinfo[0]).filter(x => x && /image\/(jpeg|png)/.test(x.mime) && !/logo|icon|flag|commons-|symbol|edit-/i.test(x.url)).slice(0, 10).map(x => ({s:x.thumburl || x.url, p:x.descriptionurl}));
   } catch(e){}
   return WIKI[t] = out;
 }
 function facts(i){
-  const f = [];
-  f.push(`Rol: ${i.role}`);
+  const f = [`Rol: ${i.role}`];
   if (i.info) f.push(i.info);
-  const y = yrs(i);
-  f.push(i.cat === "film" || i.cat === "tvfilm" ? `Uitgebracht in ${i.y1}` : `Looptijd van Patrick Stewart's rol: ${y}`);
-  if (i.cat === "trek") f.push("Stewart's Picard is een van de bekendste sciencefictionpersonages ooit.");
+  f.push(isMovie(i) ? `Uitgebracht in ${i.y1}` : `Looptijd van zijn rol: ${yrs(i)}`);
+  if (i.cat === "trek") f.push("Stewarts Picard is een van de bekendste sciencefictionpersonages ooit.");
   if (/executive producer|co-producer/i.test(i.info || "")) f.push("Stewart was bij deze productie ook producent.");
   if (/voice/i.test(i.info || "")) f.push("Stewart sprak hier alleen de stem in.");
   return f;
 }
+const vid = id => `<div class="vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${esc(id)}" allowfullscreen></iframe></div>`;
 async function ytEmbed(query){
-  const key = localStorage.getItem("yt_key");
-  if (!key) return "";
+  const key = localStorage.getItem("yt_key"); if (!key) return "";
   try {
     const j = await (await fetch("https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=3&videoEmbeddable=true&q=" + encodeURIComponent(query) + "&key=" + encodeURIComponent(key))).json();
-    return (j.items || []).map(v => `<div style="position:relative;padding-top:56.25%;margin:8px 0"><iframe style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:14px" loading="lazy" src="https://www.youtube.com/embed/${esc(v.id.videoId)}" allowfullscreen></iframe></div>`).join("");
+    return (j.items || []).map(v => vid(v.id.videoId)).join("");
   } catch(e){ return ""; }
 }
-function open(i){
-  const q = "Patrick Stewart " + i.t;
-  sheet(`<h2>${esc(i.t)}</h2><div class="meta"><span class="tag">${LABEL[i.cat]}</span>${yrs(i)}</div>
-    <div id="wImg"></div>
-    <h3>Wetenswaardigheden</h3><ul class="facts">${facts(i).map(x => `<li>${esc(x)}</li>`).join("")}</ul>
-    <div id="wText" class="meta">Meer informatie laden\u2026</div>
-    <h3>Foto's</h3><div id="wPhotos" class="gallery meta">Laden\u2026</div>
-    <h3>Video's</h3><div id="wVideo"></div>
-    <p><a class="pill" target="_blank" rel="noopener" href="${YT + encodeURIComponent(q)}">\u25b6 Alle video's op YouTube</a>
-    <a class="pill" target="_blank" rel="noopener" href="${YT + encodeURIComponent(i.t + (i.cat==='film'||i.cat==='tvfilm'?' trailer':' intro scenes'))}">\ud83c\udfac Trailer &amp; scenes</a></p>`);
+function openModal(id){ $(id).classList.add("open"); }
+function closeModal(id){ $(id).classList.remove("open"); const f = $(id).querySelector("iframe"); if (f) f.src = ""; }
+function openDetail(n){
+  const i = items[n]; current = n;
+  const pos = view.findIndex(x => x.n === n);
+  const q2 = "Patrick Stewart " + i.t;
+  const hero = photoFor(i);
+  $("detailCard").innerHTML = `
+    <div class="modal-head"><div><h2>${esc(i.t)}</h2>
+      <div class="modal-badges"><span class="st">${LABEL[i.cat]}</span><span class="price-pill">${yrs(i)}</span>${i.v ? '<span class="vid-pill">▶ video</span>' : ""}</div></div>
+      <div class="detail-nav-btns"><button class="btn-nav-sm" id="dPrev" type="button">‹</button><button class="btn-nav-sm" id="dNext" type="button">›</button><button class="btn-close" id="dClose" type="button">✕</button></div></div>
+    <div class="info-hero-wrap g-${i.cat}" id="dHero" style="min-height:120px">${hero ? `<img src="${esc(hero)}" alt=""><span class="zoom-hint">🔍 Vergroten</span>` : ""}</div>
+    <div class="info-tiles">
+      <div class="info-tile gold"><div class="info-tile-lbl">Rol</div><div class="info-tile-val">${esc(i.role)}</div></div>
+      <div class="info-tile teal"><div class="info-tile-lbl">${isMovie(i) ? "Jaar" : "Periode"}</div><div class="info-tile-val">${yrs(i) || i.y1}${i.info ? " · " + esc(i.info) : ""}</div></div>
+    </div>
+    <div class="fact-box vivid"><h4>💡 Wetenswaardigheden</h4><ul>${facts(i).map(x => `<li>${esc(x)}</li>`).join("")}</ul><div id="wText" style="margin-top:8px">Meer informatie laden…</div></div>
+    <div class="fact-box"><h4>📸 Foto's</h4><div id="wPhotos" class="gallery">Laden…</div></div>
+    <div class="fact-box"><h4>▶ Video's</h4><div id="wVideo">Laden…</div></div>
+    <div class="detail-actions">
+      <a class="detail-cta" target="_blank" rel="noopener" href="${YT + encodeURIComponent(q2)}">▶ Alle video's op YouTube</a>
+      <a class="detail-cta secondary" target="_blank" rel="noopener" href="${YT + encodeURIComponent(i.t + (isMovie(i) ? " trailer" : " scenes"))}">🎬 Trailer &amp; scenes</a>
+    </div>
+    <p class="help-meta">${pos >= 0 ? (pos + 1) + " / " + view.length + " · " : ""}Swipe of gebruik ‹ › om te bladeren</p>`;
+  openModal("detailModal"); $("detailCard").scrollTop = 0;
+  $("dClose").onclick = () => closeModal("detailModal");
+  $("dPrev").onclick = () => step(-1); $("dNext").onclick = () => step(1);
+  const dh = $("dHero"); if (hero) dh.onclick = () => lightbox(hero, i.t);
   wikiInfo(i).then(w => {
-    const set = (id, h) => { const e = document.getElementById(id); if (e) e.innerHTML = h; };
-    set("wImg", w.img ? `<img src="${esc(w.img)}" alt="" style="width:100%;border-radius:14px;margin:8px 0" loading="lazy">` : "");
-    set("wText", w.text ? `<p>${esc(w.text)}</p><p class="meta">Bron: Wikipedia${w.lang==="en" ? " (Engels)" : ""} \u00b7 <a href="${esc(w.url)}" target="_blank" rel="noopener" style="color:var(--cyan)">Lees meer</a></p>` : `<p class="meta">Geen extra tekst gevonden.</p>`);
-    let ph = (w.img ? [{s:w.img,p:w.url}] : []).concat(w.photos);
-    if (!ph.length) ph = POOL.slice(0, 6);
-    set("wPhotos", ph.length ? ph.map(x => `<a href="${esc(x.p)}" target="_blank" rel="noopener"><img src="${esc(x.s)}" alt="" loading="lazy"></a>`).join("") : "Geen foto's gevonden.");
+    if (current !== n) return;
+    $("wText").innerHTML = w.text ? `<p>${esc(w.text)}</p><p class="help-meta">Bron: Wikipedia${w.lang === "en" ? " (Engels)" : ""} · <a href="${esc(w.url)}" target="_blank" rel="noopener">Lees meer</a></p>` : `<p class="help-meta">Geen extra tekst gevonden.</p>`;
+    let ph = w.photos; if (!ph.length) ph = POOL.slice(0, 8);
+    $("wPhotos").innerHTML = ph.length ? ph.map(x => `<img src="${esc(x.s)}" alt="" loading="lazy" data-full="${esc(x.s)}">`).join("") : "Geen foto's gevonden.";
+    $("wPhotos").querySelectorAll("img").forEach(im => im.onclick = () => lightbox(im.dataset.full, i.t));
+    if (!hero && ph[0]){ dh.innerHTML = `<img src="${esc(ph[0].s)}" alt="">`; dh.onclick = () => lightbox(ph[0].s, i.t); }
   });
-  const direct = (i.v || []).map(id => `<div style="position:relative;padding-top:56.25%;margin:8px 0"><iframe style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:14px" loading="lazy" src="https://www.youtube-nocookie.com/embed/${esc(id)}" allowfullscreen></iframe></div>`).join("");
-  (direct ? Promise.resolve(direct) : ytEmbed(q + (i.cat==='film'||i.cat==='tvfilm' ? " trailer" : ""))).then(h => {
-    const e = document.getElementById("wVideo");
-    if (e) e.innerHTML = h || `<p class="meta">Voeg in de \u25b6 YouTube-tab een gratis API-sleutel toe om hier video's direct af te spelen.</p>`;
+  const direct = (i.v || []).map(vid).join("");
+  (direct ? Promise.resolve(direct) : ytEmbed(q2 + (isMovie(i) ? " trailer" : ""))).then(h => {
+    if (current !== n) return;
+    $("wVideo").innerHTML = h || `<p class="help-meta">Voor video's direct in de app: voeg in de ▶ YouTube-tab een gratis API-sleutel toe. Of tik op de knoppen hieronder.</p>`;
   });
 }
-async function help(){
-  let v = {version:"1.0.0", build:"0", git_hash:"", timestamp:""};
-  try { v = await (await fetch("version.json?nocache=" + Date.now())).json(); } catch(e){}
-  sheet(`<h2>Captain Picard</h2><p>Overzicht van alle series en films met Sir Patrick Stewart – van Jean-Luc Picard tot Professor X.</p>
-    <p>Versie <b>${esc(v.version)}</b> · build <b>${esc(v.build)}</b> ${v.git_hash?`· ${esc(String(v.git_hash).slice(0,7))}`:""}</p>
-    <span class="badge">✓ Altijd Actueel</span>`);
+function step(d){
+  const pos = view.findIndex(x => x.n === current); if (pos < 0 || !view.length) return;
+  openDetail(view[(pos + d + view.length) % view.length].n);
 }
-document.getElementById("search").oninput = e => { q = e.target.value.trim().toLowerCase(); render(); };
-document.getElementById("helpBtn").onclick = help;
-document.getElementById("tributeBtn").onclick = () => sheet(`<h2>In memoriam</h2>
-  <div class="meta">Sir Patrick Stewart · 13 juli 1940 – 29 oktober 2026</div>
+function lightbox(src, cap){ $("lbImg").src = src; $("lbImg").classList.remove("zoomed"); $("lbCap").textContent = cap; $("lightbox").classList.add("open"); }
+$("lbImg").onclick = () => $("lbImg").classList.toggle("zoomed");
+$("lbClose").onclick = () => $("lightbox").classList.remove("open");
+$("lightbox").onclick = e => { if (e.target === $("lightbox")) $("lightbox").classList.remove("open"); };
+let sx = 0, sy = 0;
+$("detailCard").addEventListener("touchstart", e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, {passive:true});
+$("detailCard").addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.6) step(dx < 0 ? 1 : -1); }, {passive:true});
+["detailModal","infoModal"].forEach(id => $(id).onclick = e => { if (e.target === $(id)) closeModal(id); });
+document.addEventListener("keydown", e => { if (e.key === "Escape"){ closeModal("detailModal"); closeModal("infoModal"); $("lightbox").classList.remove("open"); } if ($("detailModal").classList.contains("open")){ if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); } });
+
+/* ---------- YouTube-tab ---------- */
+async function ytSearch(query){
+  const key = localStorage.getItem("yt_key"), out = $("ytOut");
+  if (!key){ out.innerHTML = `<div class="empty">Zonder API-sleutel openen de knoppen hierboven YouTube. Voeg een gratis sleutel toe om video's direct in de app te zien.</div>`; return; }
+  out.innerHTML = `<div class="empty">Laden…</div>`;
+  try {
+    const j = await (await fetch("https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=24&videoEmbeddable=true&q=" + encodeURIComponent(query) + "&key=" + encodeURIComponent(key))).json();
+    if (j.error) throw new Error(j.error.message);
+    out.innerHTML = (j.items || []).map(v => `<article class="item" data-id="${esc(v.id.videoId)}"><div class="card-media g-film"><img src="${esc(v.snippet.thumbnails.medium.url)}" alt=""><div class="card-media-overlay"></div><div class="card-badges-top"><span class="vid-pill">▶ video</span></div></div><div class="card-body"><h3>${esc(v.snippet.title)}</h3><div class="item-desc">${esc(v.snippet.channelTitle)}</div></div></article>`).join("") || `<div class="empty">Niets gevonden.</div>`;
+    out.querySelectorAll(".item").forEach(c => c.onclick = () => { $("detailCard").innerHTML = `<div class="modal-head"><h2>Video</h2><button class="btn-close" id="dClose" type="button">✕</button></div>${vid(c.dataset.id)}`; openModal("detailModal"); $("dClose").onclick = () => closeModal("detailModal"); });
+  } catch(e){ out.innerHTML = `<div class="empty">Fout: ${esc(e.message)}</div>`; }
+}
+function renderYT(){
+  $("list").innerHTML = `<div class="hero-card"><h3 class="sect" style="margin:0">▶ Patrick Stewart op YouTube</h3><p>Kies een onderwerp. Met een gratis YouTube Data API-sleutel (blijft alleen op dit apparaat) zie je de video's direct in de app.</p>
+    <div class="quick-pills">${PRESETS.map(p => `<a class="chip" data-p="${esc(p)}" target="_blank" rel="noopener" href="${YT + encodeURIComponent(p)}">${esc(p)}</a>`).join("")}</div>
+    <input id="ytKey" class="api-input" type="password" placeholder="YouTube API-sleutel (optioneel)" value="${esc(localStorage.getItem("yt_key") || "")}">
+    <div><button class="btn-pill" id="ytSave" type="button">Opslaan &amp; zoeken</button></div></div><div id="ytOut" class="list" style="grid-column:1/-1"></div>`;
+  document.querySelectorAll("a[data-p]").forEach(a => a.addEventListener("click", e => { if (localStorage.getItem("yt_key")){ e.preventDefault(); ytSearch(a.dataset.p); } }));
+  $("ytSave").onclick = () => { localStorage.setItem("yt_key", $("ytKey").value.trim()); ytSearch("Patrick Stewart"); };
+  ytSearch("Patrick Stewart");
+}
+
+/* ---------- Info, eerbetoon, versie ---------- */
+function infoCard(html){
+  $("infoCard").innerHTML = `<div class="modal-head"><div></div><button class="btn-close" id="iClose" type="button">✕</button></div>${html}`;
+  openModal("infoModal"); $("iClose").onclick = () => closeModal("infoModal");
+}
+async function version(){
+  try { return await (await fetch("version.json?nocache=" + Date.now())).json(); } catch(e){ return {version:"1.0.0", build:"", features:[]}; }
+}
+$("btnHelp").onclick = async () => {
+  const v = await version();
+  infoCard(`<h2 style="font-family:Georgia,serif">Captain Picard</h2><p>Overzicht van alle series en films met Sir Patrick Stewart — van Jean-Luc Picard tot Professor X. Bron: Wikipedia en Wikidata.</p>
+    <p class="help-meta">Versie ${esc(v.version)} · build ${esc(v.build)} ${v.git_hash ? "· " + esc(String(v.git_hash).slice(0,7)) : ""}</p><span class="pill-tag green" style="align-self:flex-start">✓ Altijd Actueel</span>
+    <div class="fact-box"><h4>Wat is nieuw</h4><ul>${(v.features || []).map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>`);
+};
+$("btnTribute").onclick = () => infoCard(`<h2 style="font-family:Georgia,serif">In memoriam</h2><p class="help-meta">Sir Patrick Stewart · 13 juli 1940 – 29 oktober 2026</p>
   <p>Van het toneel van de Royal Shakespeare Company tot de brug van de USS Enterprise: Patrick Stewart gaf met zijn stem, zijn waardigheid en zijn warmte vorm aan Captain Jean-Luc Picard, Professor Charles Xavier en tientallen andere rollen.</p>
   <p>Hij werd geboren in Mirfield, Yorkshire, werd in 2010 geridderd en bleef tot het einde een van de grote acteurs van zijn generatie.</p>
-  <p class="quote">"Make it so." &nbsp;— Dank voor alles, Captain.</p>`);
-const EMOJI_INIT = 0;
-stats(); chips(); render(); featured(); loadThumbs();
+  <p class="quote">“Make it so.” — Dank voor alles, Captain.</p>`);
+$("btnRefresh").onclick = () => { location.href = location.pathname + "?v=" + Date.now(); };
+version().then(v => { $("versionBadge").textContent = "v" + v.version + (v.build ? " (#" + v.build + ")" : ""); });
+
+/* ---------- Start ---------- */
+$("tabs").innerHTML = TABS.map(([k,l]) => `<button class="tab" data-k="${k}" type="button">${l}</button>`).join("");
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => { tab = b.dataset.k; render(); window.scrollTo({top:0}); });
+$("q").oninput = e => { q = e.target.value.trim().toLowerCase(); render(); };
+$("sortSel").onchange = e => { sort = e.target.value; render(); };
+$("heroCount").textContent = D.series.length + " tv-rollen · " + D.tvfilms.length + " TV-films · " + D.films.length + " films";
+featured(); render(); loadImages();
 })();
