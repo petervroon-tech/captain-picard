@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "build": 2,
+  "git_hash": "",
+  "timestamp": "2026-12-12T20:19:53Z",
+  "features": [
+    "Alle series, miniseries, stemrollen en gastrollen van Patrick Stewart",
+    "Films en TV-films",
+    "Zoeken en filteren op categorie",
+    "Detailkaart per titel"
+  ]
+}
