@@ -32,3 +32,7 @@ button:active,.card:active{transform:scale(.96)}
 a.pill{text-decoration:none;display:inline-block;color:var(--text)}
 .tribute{display:block;margin:6px 18px;width:calc(100% - 36px);border-radius:999px;border:1px solid rgba(255,183,77,.45);background:linear-gradient(90deg,rgba(255,183,77,.12),rgba(0,242,254,.08));color:var(--gold);padding:10px 16px;font-size:14px;touch-action:manipulation}
 .quote{color:var(--gold)!important;font-style:italic}
+.sheet h3{margin:16px 0 6px;font-size:15px;color:var(--cyan)}
+.facts{margin:0;padding-left:18px;color:#c8d6ea;line-height:1.6;font-size:14px}
+.gallery{display:flex;gap:8px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.gallery img{height:110px;border-radius:12px;display:block}

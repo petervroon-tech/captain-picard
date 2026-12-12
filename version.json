@@ -1,9 +1,10 @@
 {
-  "version": "1.1.0",
-  "build": 2,
-  "git_hash": "823f228333cc354537ae8df9599c5eedc73beedf",
-  "timestamp": "2026-12-12T20:46:11Z",
+  "version": "1.2.0",
+  "build": 3,
+  "git_hash": "3ac5af20ddabc6b49797e252bee37fffbe09faba",
+  "timestamp": "2026-12-12T20:52:30Z",
   "features": [
+    "Per titel: foto's, wetenswaardigheden en video's (Wikipedia + YouTube)",
     "Volledige filmografie uit Wikipedia: 34 series/tv-rollen, 15 TV-films, 61 films",
     "Foutieve items verwijderd (Legion, Prodigy, Gormenghast, Amerikaanse Eleventh Hour)",
     "YouTube-tab met zoeken en video's",

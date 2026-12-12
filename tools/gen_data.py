@@ -48,7 +48,8 @@ def parse(a, b):
         title, role = cells[0], cells[1]
         notes = cells[2] if len(cells) > 2 else ""
         if "†" in year: pass
-        out.append({"year": year, "title": title, "role": role, "notes": notes})
+        m = re.search(r"\[\[([^\]|#]+)", raw[0])
+        out.append({"year": year, "title": title, "role": role, "notes": notes, "wiki": m.group(1) if m else title})
     return out
 
 films = parse(film_a, tv_a)
@@ -87,7 +88,7 @@ series, tvfilms = [], []
 for t in tv:
     y1, y2 = years(t["year"])
     cat = tv_cat(t)
-    item = {"t": t["title"], "y1": y1, "role": t["role"], "info": t["notes"] or "Gastrol"}
+    item = {"t": t["title"], "w": t["wiki"], "y1": y1, "role": t["role"], "info": t["notes"] or "Gastrol"}
     if t["title"] in DESC: item["d"] = DESC[t["title"]]
     if cat == "tvfilm":
         tvfilms.append(item)
@@ -100,7 +101,7 @@ for t in tv:
 filmlist = []
 for f in films:
     y1, _ = years(f["year"])
-    filmlist.append({"t": f["title"], "y1": y1, "role": f["role"], "info": f["notes"]})
+    filmlist.append({"t": f["title"], "w": f["wiki"], "y1": y1, "role": f["role"], "info": f["notes"]})
 
 js = "// Automatisch gegenereerd door tools/gen_data.py uit Wikipedia: Patrick Stewart on stage and screen\n"
 js += "// cat: trek | serie | stem | mini | gast\nwindow.PICARD_DATA = " + json.dumps(
