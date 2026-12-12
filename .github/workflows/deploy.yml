@@ -34,6 +34,8 @@ jobs:
 
       - name: 🌐 GitHub Pages configureren
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: 📦 Upload site artefact
         uses: actions/upload-pages-artifact@v3
