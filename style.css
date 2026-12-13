@@ -121,3 +121,5 @@ h1{font-size:1rem;font-weight:800;white-space:nowrap;overflow:hidden;text-overfl
 .modal-body p,.modal-card p{color:#cbd5e1;font-size:.88rem;line-height:1.55}
 .quote{color:var(--gold)!important;font-style:italic}
 .api-input{width:100%;border-radius:999px;border:1px solid var(--neon);background:var(--card);color:var(--text);padding:10px 14px;font-size:.9rem;outline:none}
+.role-row{display:flex;align-items:center;gap:10px}
+.role-ava{width:46px;height:46px;border-radius:12px;object-fit:cover;object-position:center 20%;flex-shrink:0;border:1px solid rgba(251,191,36,.4)}

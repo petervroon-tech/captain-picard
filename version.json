@@ -1,9 +1,10 @@
 {
-  "version": "2.3.1",
-  "build": 11,
-  "git_hash": "5a1b26edf00ad11cd47c93522f0697b0fcdaaabf",
-  "timestamp": "2026-12-13T07:32:19Z",
+  "version": "2.3.2",
+  "build": 12,
+  "git_hash": "29634c0694351f6be924dd91c585f77a776e7abc",
+  "timestamp": "2026-12-13T07:36:14Z",
   "features": [
+    "Overal foto's: rol-portret in de Rol-tegel, portret in In memoriam & Info, en fallback-foto voor elk crewlid",
     "Foto's op alle 203 Star Trek-afleveringen (eigen Wikipedia-foto per aflevering met Picard/Stewart-fallback)",
     "Alle 203 Star Trek-afleveringen met Picard (TNG S1-S7, Picard S1-S3 en DS9 Emissary) in eigen tabblad en per seizoen te filteren",
     "Alleen gratis content: API-sleutelveld verwijderd, alle 37 vrije YouTube-video's direct zichtbaar in de YouTube-tab",

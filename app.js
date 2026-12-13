@@ -42,7 +42,7 @@ async function loadPool(){
     POOL = Object.values((im.query && im.query.pages) || {}).map(p => p.imageinfo && p.imageinfo[0]).filter(x => x && x.mime === "image/jpeg" && !/logo|icon|flag|commons-|symbol|edit-/i.test(x.url)).map(x => ({s:x.thumburl || x.url, p:x.descriptionurl}));
   } catch(e){}
 }
-const photoFor = i => (rolePage(i) && THUMBS[rolePage(i)]) || THUMBS[i.w || i.t] || (POOL.length ? POOL[hash(i.t) % POOL.length].s : "");
+const photoFor = i => (rolePage(i) && THUMBS[rolePage(i)]) || THUMBS[i.w || i.t] || (POOL.length ? POOL[hash(i.t) % POOL.length].s : "") || THUMBS["Patrick Stewart"] || "";
 function applyImages(){
   document.querySelectorAll(".card-media[data-n]").forEach(m => {
     if (m.dataset.done) return;
@@ -149,13 +149,14 @@ function openDetail(n){
   const pos = view.findIndex(x => x.n === n);
   const q2 = "Patrick Stewart " + i.t;
   const hero = photoFor(i);
+  const rolePic = (rolePage(i) && THUMBS[rolePage(i)]) || THUMBS["Patrick Stewart"] || hero;
   $("detailCard").innerHTML = `
     <div class="modal-head"><div><h2>${esc(i.t)}</h2>
       <div class="modal-badges"><span class="st">${LABEL[i.cat]}</span><span class="price-pill">${yrs(i)}</span>${i.v ? '<span class="vid-pill">▶ video</span>' : ""}</div></div>
       <div class="detail-nav-btns"><button class="btn-nav-sm" id="dPrev" type="button">‹</button><button class="btn-nav-sm" id="dNext" type="button">›</button><button class="btn-close" id="dClose" type="button">✕</button></div></div>
     <div class="info-hero-wrap g-${i.cat}" id="dHero" style="min-height:120px">${hero ? `<img src="${esc(hero)}" alt=""><span class="zoom-hint">🔍 Vergroten</span>` : ""}</div>
     <div class="info-tiles">
-      <div class="info-tile gold"><div class="info-tile-lbl">Rol</div><div class="info-tile-val">${esc(i.role)}</div></div>
+      <div class="info-tile gold"><div class="info-tile-lbl">Rol</div><div class="role-row">${rolePic ? `<img class="role-ava" src="${esc(rolePic)}" alt="">` : ""}<div class="info-tile-val">${esc(i.role)}</div></div></div>
       <div class="info-tile teal"><div class="info-tile-lbl">${isMovie(i) ? "Jaar" : "Periode"}</div><div class="info-tile-val">${yrs(i) || i.y1}${i.info ? " · " + esc(i.info) : ""}</div></div>
     </div>
     <div class="fact-box vivid"><h4>💡 Wetenswaardigheden</h4><ul>${facts(i).map(x => `<li>${esc(x)}</li>`).join("")}</ul><div id="wText" style="margin-top:8px">Meer informatie laden…</div></div>
@@ -275,11 +276,16 @@ function openEpisode(n){
   const fullShow = SHOW_NAME[e.sh] || e.sh;
   const ytQ = fullShow + " " + e.t;
   const pic = epPhotoFor(e);
+  const rolePic = THUMBS["Jean-Luc Picard"] || THUMBS["Patrick Stewart"] || pic;
   $("detailCard").innerHTML = `
     <div class="modal-head"><div><h2>${esc(e.t)}</h2>
       <div class="modal-badges"><span class="st">${esc(fullShow)}</span><span class="price-pill">S${e.s} · Afl. ${esc(e.e)}</span><span class="st">${esc(e.dt)}</span></div></div>
       <div class="detail-nav-btns"><button class="btn-nav-sm" id="dPrev" type="button">‹</button><button class="btn-nav-sm" id="dNext" type="button">›</button><button class="btn-close" id="dClose" type="button">✕</button></div></div>
     <div class="info-hero-wrap g-trek" id="dHero" style="min-height:110px">${pic ? `<img src="${esc(pic)}" alt=""><span class="zoom-hint">🔍 Vergroten</span>` : ""}</div>
+    <div class="info-tiles">
+      <div class="info-tile gold"><div class="info-tile-lbl">Rol</div><div class="role-row">${rolePic ? `<img class="role-ava" src="${esc(rolePic)}" alt="">` : ""}<div class="info-tile-val">Captain Jean-Luc Picard</div></div></div>
+      <div class="info-tile teal"><div class="info-tile-lbl">Uitzenddatum</div><div class="info-tile-val">${esc(e.dt)} · Seizoen ${e.s}</div></div>
+    </div>
     <div class="fact-box vivid"><h4>📖 Verhaal &amp; wetenswaardigheden</h4><p>${esc(e.d || "Geen korte samenvatting beschikbaar.")}</p><div id="wText" style="margin-top:8px">Meer informatie laden…</div></div>
     <div class="fact-box"><h4>📸 Foto's</h4><div id="wPhotos" class="gallery">Laden…</div></div>
     <div class="detail-actions">
@@ -319,8 +325,10 @@ function renderCrew(){
 }
 function applyCrewImages(){
   document.querySelectorAll(".card-media[data-w]").forEach(m => {
-    if (m.dataset.done) return; const u = THUMBS[m.dataset.w]; if (!u) return; m.dataset.done = 1;
-    const img = document.createElement("img"); img.alt = ""; img.onload = () => { const e = m.querySelector(".card-media-emoji"); if (e) e.style.display = "none"; };
+    if (m.dataset.done) return;
+    const u = THUMBS[m.dataset.w] || (POOL.length ? POOL[hash(m.dataset.w) % POOL.length].s : "") || THUMBS["Patrick Stewart"];
+    if (!u) return; m.dataset.done = 1;
+    const img = document.createElement("img"); img.alt = ""; img.referrerPolicy = "no-referrer"; img.onload = () => { const e = m.querySelector(".card-media-emoji"); if (e) e.style.display = "none"; };
     img.onerror = () => { img.remove(); delete m.dataset.done; }; img.src = u; m.insertBefore(img, m.firstChild);
   });
 }
@@ -349,14 +357,18 @@ async function version(){
 }
 $("btnHelp").onclick = async () => {
   const v = await version();
-  infoCard(`<h2 style="font-family:Georgia,serif">Captain Picard</h2><p>Overzicht van alle series en films met Sir Patrick Stewart — van Jean-Luc Picard tot Professor X. Bron: Wikipedia en Wikidata.</p>
+  const p = THUMBS["Patrick Stewart"] || "";
+  infoCard(`${p ? `<div class="info-hero-wrap" style="max-height:180px"><img src="${esc(p)}" alt=""></div>` : ""}<h2 style="font-family:Georgia,serif">Captain Picard</h2><p>Overzicht van alle series, afleveringen en films met Sir Patrick Stewart — van Jean-Luc Picard tot Professor X. Bron: Wikipedia en Wikidata.</p>
     <p class="help-meta">Versie ${esc(v.version)} · build ${esc(v.build)} ${v.git_hash ? "· " + esc(String(v.git_hash).slice(0,7)) : ""}</p><span class="pill-tag green" style="align-self:flex-start">✓ Altijd Actueel</span>
     <div class="fact-box"><h4>Wat is nieuw</h4><ul>${(v.features || []).map(f => `<li>${esc(f)}</li>`).join("")}</ul></div>`);
 };
-$("btnTribute").onclick = () => infoCard(`<h2 style="font-family:Georgia,serif">In memoriam</h2><p class="help-meta">Sir Patrick Stewart · 13 juli 1940 – 29 oktober 2026</p>
+$("btnTribute").onclick = () => {
+  const p = THUMBS["Patrick Stewart"] || "";
+  infoCard(`${p ? `<div class="info-hero-wrap" style="max-height:220px"><img src="${esc(p)}" alt=""></div>` : ""}<h2 style="font-family:Georgia,serif">In memoriam</h2><p class="help-meta">Sir Patrick Stewart · 13 juli 1940 – 29 oktober 2026</p>
   <p>Van het toneel van de Royal Shakespeare Company tot de brug van de USS Enterprise: Patrick Stewart gaf met zijn stem, zijn waardigheid en zijn warmte vorm aan Captain Jean-Luc Picard, Professor Charles Xavier en tientallen andere rollen.</p>
   <p>Hij werd geboren in Mirfield, Yorkshire, werd in 2010 geridderd en bleef tot het einde een van de grote acteurs van zijn generatie.</p>
   <p class="quote">“Make it so.” — Dank voor alles, Captain.</p>`);
+};
 $("btnRefresh").onclick = () => { location.href = location.pathname + "?v=" + Date.now(); };
 version().then(v => { $("versionBadge").textContent = "v" + v.version + (v.build ? " (#" + v.build + ")" : ""); });
 
