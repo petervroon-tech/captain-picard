@@ -58,8 +58,8 @@ function applyImages(){
 async function loadImages(){
   const ts = [...new Set(items.map(i => i.w || i.t).concat(X.crew.map(c => c.w)).concat(["Patrick Stewart","Jean-Luc Picard","Charles Xavier (film character)"]))];
   const chunks = []; for (let n = 0; n < ts.length; n += 40) chunks.push(ts.slice(n, n + 40));
-  await Promise.all(chunks.map(c => thumbBatch(c).then(() => { applyImages(); if (tab === "crew") applyCrewImages(); })).concat(loadPool()));
-  applyImages(); if (tab === "crew") applyCrewImages();
+  await Promise.all(chunks.map(c => thumbBatch(c).then(() => { applyImages(); if (tab === "crew") applyCrewImages(); if (tab === "eps") applyEpisodeImages(); })).concat(loadPool()));
+  applyImages(); if (tab === "crew") applyCrewImages(); if (tab === "eps") applyEpisodeImages();
   if (THUMBS["Patrick Stewart"]) $("heroBg").style.backgroundImage = `url("${THUMBS["Patrick Stewart"].replace(/\/\d+px-/, "/900px-")}")`;
 }
 
@@ -207,6 +207,32 @@ document.addEventListener("keydown", e => { if (e.key === "Escape"){ closeModal(
 
 /* ---------- Star Trek Afleveringen ---------- */
 const SHOW_NAME = {TNG:"Star Trek: The Next Generation", Picard:"Star Trek: Picard", DS9:"Star Trek: Deep Space Nine"};
+const epPhotoFor = e => THUMBS[e.w] || (POOL.length ? POOL[hash(e.t) % POOL.length].s : "") || THUMBS["Jean-Luc Picard"] || THUMBS["Patrick Stewart"] || "";
+const epThumbDone = {};
+function applyEpisodeImages(){
+  document.querySelectorAll(".card-media[data-ew]").forEach(m => {
+    const w = m.dataset.ew, t = m.dataset.et;
+    const u = THUMBS[w] || (POOL.length ? POOL[hash(t) % POOL.length].s : "") || THUMBS["Jean-Luc Picard"] || THUMBS["Patrick Stewart"] || "";
+    if (!u || m.dataset.u === u) return;
+    m.dataset.u = u;
+    let img = m.querySelector("img");
+    if (!img){
+      img = document.createElement("img"); img.alt = ""; img.referrerPolicy = "no-referrer"; img.decoding = "async";
+      img.onload = () => { const em = m.querySelector(".card-media-emoji"); if (em) em.style.display = "none"; };
+      img.onerror = () => { img.remove(); delete m.dataset.u; };
+      m.insertBefore(img, m.firstChild);
+    }
+    img.src = u;
+  });
+}
+async function loadEpisodeThumbs(){
+  const todo = [...new Set(epView.map(e => e.w).filter(w => !epThumbDone[w]))];
+  todo.forEach(w => epThumbDone[w] = 1);
+  for (let n = 0; n < todo.length; n += 40){
+    await thumbBatch(todo.slice(n, n + 40));
+    if (tab === "eps") applyEpisodeImages();
+  }
+}
 function renderEpisodes(){
   const maxS = epShow === "TNG" ? 7 : epShow === "Picard" ? 3 : 0;
   if (epSeason > maxS) epSeason = 0;
@@ -226,7 +252,7 @@ function renderEpisodes(){
     Array.from({length:maxS}, (_,k) => k + 1).map(s => `<button class="chip" data-sn="${s}" type="button" style="${epSeason===s?"background:rgba(56,189,248,.28);color:#fff":""}">Seizoen ${s}</button>`).join("") + `</div>` : "";
 
   const cards = epView.map(e => `<article class="item" data-ep="${e.n}">
-    <div class="card-media g-trek" style="height:125px">
+    <div class="card-media g-trek" data-ew="${esc(e.w)}" data-et="${esc(e.t)}" style="height:150px">
       <span class="card-media-emoji" style="font-size:2.2rem">🖖</span><div class="card-media-overlay"></div>
       <div class="card-badges-top"><span class="st">${esc(e.sh)} · S${e.s}E${esc(e.e)}</span><span class="price-pill">${esc(e.dt.slice(0,4))}</span></div>
     </div>
@@ -239,6 +265,8 @@ function renderEpisodes(){
   $("list").querySelectorAll("[data-sh]").forEach(b => b.onclick = () => { epShow = b.dataset.sh; epSeason = 0; renderEpisodes(); });
   $("list").querySelectorAll("[data-sn]").forEach(b => b.onclick = () => { epSeason = +b.dataset.sn; renderEpisodes(); });
   $("list").querySelectorAll("[data-ep]").forEach(c => c.onclick = () => openEpisode(+c.dataset.ep));
+  applyEpisodeImages();
+  loadEpisodeThumbs();
 }
 function openEpisode(n){
   epMode = true;
@@ -246,7 +274,7 @@ function openEpisode(n){
   const pos = epView.findIndex(x => x.n === n);
   const fullShow = SHOW_NAME[e.sh] || e.sh;
   const ytQ = fullShow + " " + e.t;
-  const pic = THUMBS["Jean-Luc Picard"] || THUMBS["Patrick Stewart"] || "";
+  const pic = epPhotoFor(e);
   $("detailCard").innerHTML = `
     <div class="modal-head"><div><h2>${esc(e.t)}</h2>
       <div class="modal-badges"><span class="st">${esc(fullShow)}</span><span class="price-pill">S${e.s} · Afl. ${esc(e.e)}</span><span class="st">${esc(e.dt)}</span></div></div>
