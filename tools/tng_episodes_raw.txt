@@ -1,0 +1,210 @@
+{{Short description|None}}
+{{Italic title|string=Star Trek: The Next Generation}}
+{{Use American English|date=March 2026}}
+{{Use mdy dates|date=July 2013}}
+[[File:Star Trek The Next Generation official logo.svg|right|300px]]
+''[[Star Trek: The Next Generation]]'' is an American [[List of science fiction television programs|science fiction television series]] which aired in [[Broadcast syndication|syndication]] from September 1987 through to May 1994. It is the second live-action series of the ''[[Star Trek]]'' franchise and comprises a total of 176 (DVD and original broadcast) or 178 (syndicated) episodes over 7 seasons. The series picks up about 95 years after [[Star Trek: The Original Series|the original series]] is said to have taken place. The television episodes are listed here in chronological order by original air date, which match the episode order in each season's DVD set.
+
+The main cast consisted of [[Patrick Stewart]] as captain [[Jean-Luc Picard]], [[Jonathan Frakes]] as his first officer [[William Riker]], [[Brent Spiner]] as chief of operations [[Data (Star Trek)|Data]], [[LeVar Burton]] as chief engineer [[Geordi La Forge]], [[Marina Sirtis]] as counselor [[Deanna Troi]], [[Michael Dorn]] as chief of security [[Worf]], and [[Gates McFadden]] as Dr. [[Beverly Crusher]]. McFadden left the show after the first season and was replaced for the second season with [[Diana Muldaur]] as Dr. [[Katherine Pulaski]], but returned for the third season and remained with the cast thereafter. [[Wil Wheaton]] starred as [[Wesley Crusher]] in seasons 1–4, returning for guest appearances in seasons 5 and 7. [[Denise Crosby]] played chief security officer [[Tasha Yar]] in the first season but her character was killed in the episode "[[Skin of Evil]]", returning for a guest appearance in season 3 and the two-hour series finale "[[All Good Things... (Star Trek: The Next Generation)|All Good Things...]]". 
+
+The ''Next Generation'' cast also appears in four feature films: ''[[Star Trek Generations|Generations]]'', ''[[Star Trek: First Contact|First Contact]]'', ''[[Star Trek: Insurrection|Insurrection]]'', and ''[[Star Trek: Nemesis|Nemesis]]''.
+
+==Series overview==
+<onlyinclude>{{Series overview
+| color1     = #610E1E
+| link1      = <includeonly>List of Star Trek: The Next Generation episodes</includeonly>#Season 1 (1987–1988)
+| episodes1  = 26
+| start1     = {{Start date|1987|9|28}}
+| end1       = {{End date|1988|5|16}}
+
+| color2     = #C38E40
+| link2      = <includeonly>List of Star Trek: The Next Generation episodes</includeonly>#Season 2 (1988–1989)
+| episodes2  = 22
+| start2     = {{Start date|1988|11|21}}
+| end2       = {{End date|1989|7|17}}
+
+| color3     = #486103
+| link3      = <includeonly>List of Star Trek: The Next Generation episodes</includeonly>#Season 3 (1989–1990)
+| episodes3  = 26
+| start3     = {{Start date|1989|9|25}}
+| end3       = {{End date|1990|6|18}}
+
+| color4     = #33A98D
+| link4      = <includeonly>List of Star Trek: The Next Generation episodes</includeonly>#Season 4 (1990–1991)
+| episodes4  = 26
+| start4     = {{Start date|1990|9|24}}
+| end4       = {{End date|1991|6|17}}
+
+| color5     = #045980
+| link5      = <includeonly>List of Star Trek: The Next Generation episodes</includeonly>#Season 5 (1991–1992)
+| episodes5  = 26
+| start5     = {{Start date|1991|9|23}}
+| end5       = {{End date|1992|6|15}}
+
+| color6     = #484C83
+| link6      = <includeonly>List of Star Trek: The Next Generation episodes</includeonly>#Season 6 (1992–1993)
+| episodes6  = 26
+| start6     = {{Start date|1992|9|21}}
+| end6       = {{End date|1993|6|21}}
+
+| color7     = #66467D
+| link7      = <includeonly>List of Star Trek: The Next Generation episodes</includeonly>#Season 7 (1993–1994)
+| episodes7  = 26
+| start7     = {{Start date|1993|9|20}}
+| end7       = {{End date|1994|5|23}}
+}}</onlyinclude>
+
+==Episodes==
+Both the series' premiere ("[[Encounter at Farpoint]]") and finale ("[[All Good Things... (Star Trek: The Next Generation)|All Good Things...]]") originally aired as single two-hour presentations, but have since aired as two one-hour episodes. 
+
+===Season 1 (1987–1988)===<!-- To edit ANY of the episode entries, edit the article referenced in the {{main list}} template. -->
+{{main|Star Trek: The Next Generation season 1|l1=''Star Trek: The Next Generation'' season 1}}
+{{:Star Trek: The Next Generation season 1}}
+
+===Season 2 (1988–1989)===
+{{main|Star Trek: The Next Generation season 2|l1=''Star Trek: The Next Generation'' season 2}}
+{{:Star Trek: The Next Generation season 2}}
+
+===Season 3 (1989–1990)===
+{{main|Star Trek: The Next Generation season 3|l1=''Star Trek: The Next Generation'' season 3}}
+{{:Star Trek: The Next Generation season 3}}
+
+===Season 4 (1990–1991)===
+{{main|Star Trek: The Next Generation season 4|l1=''Star Trek: The Next Generation'' season 4}}
+{{:Star Trek: The Next Generation season 4}}
+
+===Season 5 (1991–1992)===
+{{main|Star Trek: The Next Generation season 5|l1=''Star Trek: The Next Generation'' season 5}}
+{{:Star Trek: The Next Generation season 5}}
+
+===Season 6 (1992–1993)===
+{{main|Star Trek: The Next Generation season 6|l1=''Star Trek: The Next Generation'' season 6}}
+{{:Star Trek: The Next Generation season 6}}
+
+===Season 7 (1993–1994)===
+{{main|Star Trek: The Next Generation season 7|l1=''Star Trek: The Next Generation'' season 7}}
+{{:Star Trek: The Next Generation season 7}}
+
+==Home media==
+The series was released on VHS cassette tapes, usually with two episodes or a two-part episode on one tape.<ref name="Hero Collector">{{cite web|url=https://www.herocollector.com/Article/star-trek-tng-on-vhs|title=Star Trek: TNG on VHS|publisher=Hero Collector|access-date=May 2, 2018|archive-date=February 17, 2021|archive-url=https://web.archive.org/web/20210217200957/https://www.herocollector.com/Article/star-trek-tng-on-vhs|url-status=dead}}</ref> For some releases the credits of both shows on the tape were combined at the end rather than shown separately.<ref name="Hero Collector" />
+
+===DVD and Blu-ray===
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|-
+! scope="col" rowspan="2" | Season
+! scope="col" rowspan="2" | Episodes
+! scope="col" colspan="3" | DVD releases
+! scope="col" colspan="2" | Blu-ray releases
+|-
+! scope="col" | [[DVD region code#1|Region 1]]
+! scope="col" | [[DVD Region code#2|Region 2]]
+! scope="col" style="padding: 0 40px;" | [[DVD Region code#4|Region 4]]
+! scope="col" | [[Blu-ray#A|Region A]]
+! scope="col" | [[Blu-ray#B|Region B]]
+|-
+| scope="row" | [[#Season 1 (1987–88)|1]]
+| 26
+| March 26, 2002<ref name="dvd">[http://www.tvshowsondvd.com/releaselist.cfm?ShowID=3974 Release information for ''Star Trek: The Next Generation''] {{webarchive|url=https://web.archive.org/web/20160502205736/http://www.tvshowsondvd.com/releaselist.cfm?ShowID=3974 |date=May 2, 2016 }}, tvshowsondvd.com. Retrieved November 09, 2014.</ref>
+| April 1, 2002<ref name="amazoncouk">[https://www.amazon.co.uk/dp/B00005UO5M/ ''Star Trek: The Next Generation'' - Season 1] [https://www.amazon.co.uk/dp/B00005UO67/ 2] [https://www.amazon.co.uk/dp/B000067NQS 3] [https://www.amazon.co.uk/dp/B00005UPOE/ 4] [https://www.amazon.co.uk/dp/B00006J9U6 5] [https://www.amazon.co.uk/dp/B00006J9U7 6] [https://www.amazon.co.uk/dp/B00006J9U8 7] [https://www.amazon.co.uk/dp/B004OBZLQ4 Complete] [https://www.amazon.co.uk/dp/B007Q1GK0A Remastered Season 1] [https://www.amazon.co.uk/dp/B0095H9F8M 2] [https://www.amazon.co.uk/dp/B00B5A202K 3] [https://www.amazon.co.uk/dp/B00CCE6VPK 4] [https://www.amazon.co.uk/dp/B00DW6CQEC 5] [https://www.amazon.co.uk/dp/B00IGRO42O 6] [https://www.amazon.co.uk/dp/B00M821UQG 7] [https://www.amazon.co.uk/dp/B00NQXC2YU Complete]. [[Amazon.co.uk]]. Retrieved November 09, 2014.</ref>
+| May 10, 2002<ref>http://www.dvdwarehouse.com.au/star-trek-next-generation-dvd-box-set-season-01-9324915051652.html{{dead link|date=May 2018 |bot=SheriffIsInTown |fix-attempted=yes }}</ref>
+| July 24, 2012<ref name="dvd"/>
+| July 23, 2012<ref name="amazoncouk"/>
+|-
+| scope="row" | [[#Season 2 (1988–89)|2]]
+| 22
+| May 7, 2002<ref name="dvd"/>
+| June 10, 2002<ref name="amazoncouk"/>
+| July 5, 2002<ref>{{cite web|url=http://www.fishpond.com.au/Movies/Star-Trek-Next-Generation-Armin-Shimerman/9324915051669|title=Star Trek The Next Generation Season 2 (Original Grey Box) by Paramount Pictures - Shop Online for Movies, DVDs in Australia|website=www.fishpond.com.au|access-date=May 2, 2018}}</ref>
+| December 4, 2012<ref name="dvd"/>
+| December 10, 2012<ref name="amazoncouk"/>
+|-
+| scope="row" | [[#Season 3 (1989–90)|3]]
+| 26
+| July 2, 2002<ref name="dvd"/>
+| July 22, 2002<ref name="amazoncouk"/>
+| September 4, 2002<ref>{{cite web|url=http://www.fishpond.com.au/Movies/Star-Trek-Next-Generation-Goldberg-Whoopi/9324915051676|title=Star Trek The Next Generation Season 3 (Original Grey Box) by Paramount Pictures - Shop Online for Movies, DVDs in Australia|website=www.fishpond.com.au|access-date=May 2, 2018|url-status=dead|archive-url=https://web.archive.org/web/20180502013113/https://www.fishpond.com.au/Movies/Star-Trek-Next-Generation-Goldberg-Whoopi/9324915051676|archive-date=May 2, 2018|df=mdy-all}}</ref>
+| April 30, 2013<ref name="dvd"/>
+| April 29, 2013<ref name="amazoncouk"/>
+|-
+| scope="row" | [[#Season 4 (1990–91)|4]]
+| 26
+| September 3, 2002<ref name="dvd"/>
+| October 7, 2002<ref name="amazoncouk"/>
+| November 12, 2002<ref>{{cite web|url=http://www.michaeldvd.com.au/Reviews/Reviews.asp?ReviewID=2228|title=Star Trek: The Next Generation-Season 4 (1992)|website=www.michaeldvd.com.au|access-date=May 2, 2018|url-status=live|archive-url=https://web.archive.org/web/20131007060850/http://www.michaeldvd.com.au/Reviews/Reviews.asp?ReviewID=2228|archive-date=October 7, 2013|df=mdy-all}}</ref>
+| July 30, 2013<ref name="dvd"/>
+| July 29, 2013<ref name="amazoncouk"/>
+|-
+| scope="row" | [[#Season 5 (1991–92)|5]]
+| 26
+| November 5, 2002<ref name="dvd"/>
+| November 18, 2002<ref name="amazoncouk"/>
+| December 6, 2002<ref>[https://web.archive.org/web/20241130225559/http://www.dvdwarehouse.com.au/star-trek-next-generation-dvd-box-set-season-05-9324915052185.html]</ref>
+| November 19, 2013<ref name="dvd"/>
+| November 18, 2013<ref name="amazoncouk"/>
+|-
+| scope="row" | [[#Season 6 (1992–93)|6]]
+| 26
+| December 3, 2002<ref name="dvd"/>
+| December 2, 2002<ref name="amazoncouk"/>
+| February 7, 2003<ref>[https://web.archive.org/web/20241130222811/http://www.dvdwarehouse.com.au/star-trek-next-generation-dvd-box-set-season-06.html]</ref>
+| June 24, 2014<ref name="dvd"/>
+| July 21, 2014<ref name="amazoncouk"/>
+|-
+| scope="row" | [[#Season 7 (1993–94)|7]]
+| 26
+| December 31, 2002<ref name="dvd"/>
+| December 23, 2002<ref name="amazoncouk"/>
+| April 11, 2003<ref>{{Cite web |url=http://www.dvdwarehouse.com.au/star-trek-next-generation-dvd-box-set-season-07-9324915052239.html |title=Archived copy |access-date=June 24, 2016 |archive-date=January 26, 2025 |archive-url=https://web.archive.org/web/20250126224126/http://www.dvdwarehouse.com.au/star-trek-next-generation-dvd-box-set-season-07-9324915052239.html |url-status=dead }}</ref>
+| December 2, 2014<ref name="dvd"/>
+| December 15, 2014<ref name="amazoncouk"/>
+|-
+| scope="row" | Complete series
+| 178
+| October 2, 2007<ref name="dvd"/>
+| June 6, 2011<ref name="amazoncouk"/>
+| August 6, 2009<ref>{{cite web |url=http://www.dvdwarehouse.com.au/star-trek-tng-the-complete-series.html |title=Star Trek TNG - the Complete Series - DVD Warehouse |website=www.dvdwarehouse.com.au |access-date=22 May 2022 |archive-url=https://web.archive.org/web/20180508131143/http://www.dvdwarehouse.com.au/star-trek-tng-the-complete-series.html |archive-date=8 May 2018 |url-status=dead}}</ref>
+| June 14, 2016<ref name="dvd"/>
+| December 15, 2014<ref name="amazoncouk"/>
+|}
+Certain episodes of the series have also been released on eight "best of" collections.<ref name="dvd"/>
+
+The four ''Next Generation'' movies were released together on a Blu-ray set in 2009.<ref>[https://www.amazon.com/exec/obidos/ASIN/B002I9Z8GW/ Star Trek: The Next Generation Motion Picture Collection listing] - region A, Amazon.com. Retrieved March 10, 2012.</ref><ref>[https://www.amazon.co.uk/exec/obidos/ASIN/B002HRE2US/ Star Trek: The Next Generation Motion Picture Collection listing] - region B, Amazon.com. Retrieved March 10, 2012.</ref> They have subsequently been re-released individually.
+
+Three episodes were released on region-free [[Blu-ray Disc]] in January 2012.<ref name="dvd"/> The complete series was rescanned and rebuilt in 1080p high definition and 24 progressive frames per second to be available for Blu-ray releases, syndication on television, and distribution digitally.<ref name="startrek.com">{{cite news | url=http://www.startrek.com/article/the-next-generation-blu-rays-launch-in-2012 | title=Star Trek The Next Generation Blu-rays Launch in 2012 | work=Startrek.com | date=September 28, 2011 | access-date=September 29, 2011 | url-status=dead | archive-url=https://web.archive.org/web/20110930150208/http://www.startrek.com/article/the-next-generation-blu-rays-launch-in-2012 | archive-date=September 30, 2011 | df=mdy-all }}</ref> This was not a ''remaster'', wherein a new master copy is struck from the same original cut negative as previous master copies, nor is a remaster possible because the show was edited on tape and no such original cut negatives exist. Instead, it was a completely new edit of the show remade from raw film clips, with many shots needing to be replaced due to being natively interlaced, the wrong frame rate (unlike DVD, Blu-ray cannot handle mixed frame rates), or otherwise not convertible to the new format.
+
+Five "Fan Collective" DVD collections were released, each including episodes with a particular theme – Borg, Klingon, Q, Time Travel, and Captain's Log – from the first five live-action Star Trek series, including ''The Next Generation''.<ref name="shop.startrek.com">{{cite web |url=http://shop.startrek.com/star-trek-fan-collective-5-pack-dvd/detail.php?p=353330 |title=Star Trek: Fan Collective 5-Pack DVD |publisher=Star Trek Shop |access-date=2017-05-05 |url-status=dead |archive-url=https://web.archive.org/web/20150911222514/http://shop.startrek.com/star-trek-fan-collective-5-pack-dvd/detail.php?p=353330 |archive-date=September 11, 2015 |df=mdy-all }}</ref>
+
+===Streaming===
+The digital distribution of the remastered series has been through services such as iTunes and Amazon Video. Seasons 1 and 2 were released on the US, Canadian and UK iTunes stores in early 2013, in both high and standard definition. Seasons 3 and 4 were released on the US and Canadian iTunes stores in the second half of 2013, and on the UK store in March 2014 - again in both high and standard definition. In early 2014, the first four seasons were added to the Australian iTunes Store in both high and standard definition. Both high and standard definition versions of Season 5 were released digitally in the US via Amazon Video and iTunes in early May 2014, and later in the UK, Canadian and Australian iTunes stores. In December 2014, Season 6 was added in both high and standard definition to the US iTunes Store.
+
+The complete series was added to the [[Netflix]] streaming service in the US in 2011. In 2015, the series was updated to the high-definition re-edited version of the show. Although the series was available to subscribers on Netflix, [[Hulu]], and [[Amazon Prime]] for a number of years, after Paramount launched its own streaming service, it stopped renewing streaming rights to the Star Trek series, and by late 2025, ''The Next Generation'' was available for streaming only from [[Paramount+]].<ref>{{Cite web|last=Pascale|first=Anthony|title=All Five Classic Star Trek Shows Leaving Hulu In January Too|url=https://trekmovie.com/2021/12/23/all-five-classic-star-trek-shows-leaving-hulu-in-january-too/|access-date=2022-01-03|website=TrekMovie.com|language=en-US}}</ref>
+
+==See also==
+{{Portal|Speculative fiction|Television}}
+* [[Lists of Star Trek episodes|Lists of ''Star Trek'' episodes]]
+
+==Notes==
+{{Reflist|group="nb"}}
+
+==References==
+{{Reflist|refs=
+<ref name=ratings3>{{cite web|title=Star Trek: The Next Generation Nielsen Ratings&nbsp;– Seasons 3–4|url=http://treknation.com/nielsens/tng/season34.shtml|archive-url=https://web.archive.org/web/20001005205752/http://treknation.com/nielsens/tng/season34.shtml |publisher=[[TrekNation]]|archive-date=October 5, 2000|access-date=September 6, 2013}}</ref>
+}}
+
+== Bibliography ==
+*{{cite book|last=Nemecek|first=Larry|title=Star Trek: The Next Generation Companion|year=2003|edition=3rd|publisher=Pocket Books|location=New York|isbn= 0-7434-5798-6|ref=Nemecek1995}}
+
+==External links==
+{{wikiquote|Star Trek: The Next Generation}}
+* [[MemoryAlpha:Main Page|Memory Alpha]] – a ''Star Trek'' wiki containing detailed episode guides
+* [http://www.startrek.com/database_article_navigator/star-trek-the-next-generation#Episode Episode guide] {{Webarchive|url=https://web.archive.org/web/20120309113629/http://www.startrek.com/database_article_navigator/star-trek-the-next-generation#Episode |date=March 9, 2012 }} at startrek.com
+* {{IMDb episodes|0092455|Star Trek: The Next Generation}}
+
+{{Star Trek: The Next Generation episodes}}
+{{Star Trek}}
+{{Star Trek: The Next Generation}}
+
+{{DEFAULTSORT:Star Trek: The Next Generation episodes}}
+[[Category:Star Trek episode lists|Next Generation, The]]
+[[Category:Star Trek: The Next Generation episodes| ]]
+[[Category:Lists of American science fiction television series episodes]]

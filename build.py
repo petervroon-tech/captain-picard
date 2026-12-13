@@ -3,7 +3,7 @@
 import argparse, json, os, subprocess, datetime, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-REQUIRED = ["index.html", "app.js", "style.css", "data.js", "extra.js", "README.md", "version.json"]
+REQUIRED = ["index.html", "app.js", "style.css", "data.js", "extra.js", "episodes.js", "README.md", "version.json"]
 
 p = argparse.ArgumentParser()
 p.add_argument("--ci", action="store_true")

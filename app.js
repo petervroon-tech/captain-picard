@@ -1,7 +1,7 @@
 (function(){
 "use strict";
-const D = window.PICARD_DATA; const X = window.PICARD_EXTRA || {official:[],crew:[]};
-const TABS = [["alles","Alles"],["trek","Star Trek"],["serie","Series"],["stem","Stemrollen"],["mini","Miniseries"],["gast","Gastrollen"],["tvfilm","TV-films"],["film","Films"],["crew","🖖 Crew"],["yt","▶ YouTube"]];
+const D = window.PICARD_DATA; const X = window.PICARD_EXTRA || {official:[],crew:[]}; const EPS = (window.PICARD_EPISODES || []).map((e, n) => ({...e, n}));
+const TABS = [["alles","Alles"],["trek","Star Trek"],["eps","📺 Afleveringen"],["serie","Series"],["stem","Stemrollen"],["mini","Miniseries"],["gast","Gastrollen"],["tvfilm","TV-films"],["film","Films"],["crew","🖖 Crew"],["yt","▶ YouTube"]];
 const LABEL = {trek:"Star Trek",serie:"Serie",stem:"Stemrol",mini:"Miniserie",gast:"Gastrol",tvfilm:"TV-film",film:"Film"};
 const EMOJI = {trek:"🖖",serie:"📺",stem:"🎙️",mini:"🎞️",gast:"⭐",tvfilm:"📼",film:"🎬"};
 const FEATURED = ["Star Trek: The Next Generation","Star Trek: Picard","X-Men","Logan","Star Trek: First Contact","Dune","I, Claudius","American Dad"];
@@ -14,7 +14,7 @@ const items = [
   ...D.films.map(s => ({...s, cat:"film", y2:s.y1}))
 ].sort((a,b) => a.y1 - b.y1 || a.t.localeCompare(b.t)).map((s,n) => ({...s, n}));
 
-let tab = "alles", q = "", sort = "nieuw", view = [], current = -1;
+let tab = "alles", q = "", sort = "nieuw", view = [], current = -1, epShow = "alles", epSeason = 0, epView = [], epMode = false;
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const yrs = i => i.y2 === i.y1 || !i.y2 && i.cat === "film" ? "" + i.y1 : i.y1 + "–" + (i.y2 || "heden");
@@ -91,6 +91,7 @@ function render(){
   document.querySelector(".search-row").classList.toggle("hidden", isYT);
   if (isYT){ $("count").textContent = ""; return renderYT(); }
   if (tab === "crew"){ document.querySelector(".search-row").classList.add("hidden"); $("count").textContent = ""; return renderCrew(); }
+  if (tab === "eps"){ return renderEpisodes(); }
   view = filtered();
   $("count").textContent = view.length + " titels" + (q ? " voor “" + q + "”" : "");
   let html = "", last = "";
@@ -143,6 +144,7 @@ const vid = id => `<div class="vid"><iframe loading="lazy" src="https://www.yout
 function openModal(id){ $(id).classList.add("open"); }
 function closeModal(id){ $(id).classList.remove("open"); const f = $(id).querySelector("iframe"); if (f) f.src = ""; }
 function openDetail(n){
+  epMode = false;
   const i = items[n]; current = n;
   const pos = view.findIndex(x => x.n === n);
   const q2 = "Patrick Stewart " + i.t;
@@ -160,6 +162,7 @@ function openDetail(n){
     <div class="fact-box"><h4>📸 Foto's</h4><div id="wPhotos" class="gallery">Laden…</div></div>
     <div class="fact-box"><h4>▶ Video's</h4><div id="wVideo">Laden…</div></div>
     <div class="detail-actions">
+      ${i.cat === "trek" ? `<button class="detail-cta" id="btnShowEps" type="button" style="border:0;cursor:pointer">📺 Bekijk afleveringen</button>` : ""}
       <a class="detail-cta" target="_blank" rel="noopener" href="${YT + encodeURIComponent(q2)}">▶ Alle video's op YouTube</a>
       <a class="detail-cta secondary" target="_blank" rel="noopener" href="${YT + encodeURIComponent(i.t + (isMovie(i) ? " trailer" : " scenes"))}">🎬 Trailer &amp; scenes</a>
     </div>
@@ -167,6 +170,11 @@ function openDetail(n){
   openModal("detailModal"); $("detailCard").scrollTop = 0;
   $("dClose").onclick = () => closeModal("detailModal");
   $("dPrev").onclick = () => step(-1); $("dNext").onclick = () => step(1);
+  if ($("btnShowEps")) $("btnShowEps").onclick = () => {
+    closeModal("detailModal");
+    epShow = /Next Generation/.test(i.t) ? "TNG" : /Picard/.test(i.t) ? "Picard" : "DS9";
+    epSeason = 0; tab = "eps"; render(); window.scrollTo({top:0});
+  };
   const dh = $("dHero"); if (hero) dh.onclick = () => lightbox(hero, i.t);
   wikiInfo(i).then(w => {
     if (current !== n) return;
@@ -180,6 +188,10 @@ function openDetail(n){
   $("wVideo").innerHTML = direct || `<p class="help-meta">Gratis te bekijken via de YouTube-knoppen hieronder.</p>`;
 }
 function step(d){
+  if (epMode){
+    const pos = epView.findIndex(x => x.n === current); if (pos < 0 || !epView.length) return;
+    return openEpisode(epView[(pos + d + epView.length) % epView.length].n);
+  }
   const pos = view.findIndex(x => x.n === current); if (pos < 0 || !view.length) return;
   openDetail(view[(pos + d + view.length) % view.length].n);
 }
@@ -192,6 +204,74 @@ $("detailCard").addEventListener("touchstart", e => { sx = e.touches[0].clientX;
 $("detailCard").addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 1.6) step(dx < 0 ? 1 : -1); }, {passive:true});
 ["detailModal","infoModal"].forEach(id => $(id).onclick = e => { if (e.target === $(id)) closeModal(id); });
 document.addEventListener("keydown", e => { if (e.key === "Escape"){ closeModal("detailModal"); closeModal("infoModal"); $("lightbox").classList.remove("open"); } if ($("detailModal").classList.contains("open")){ if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); } });
+
+/* ---------- Star Trek Afleveringen ---------- */
+const SHOW_NAME = {TNG:"Star Trek: The Next Generation", Picard:"Star Trek: Picard", DS9:"Star Trek: Deep Space Nine"};
+function renderEpisodes(){
+  const maxS = epShow === "TNG" ? 7 : epShow === "Picard" ? 3 : 0;
+  if (epSeason > maxS) epSeason = 0;
+  epView = EPS.filter(e =>
+    (epShow === "alles" || e.sh === epShow) &&
+    (!epSeason || e.s === epSeason) &&
+    (!q || (e.t + " " + e.d + " " + e.sh).toLowerCase().includes(q))
+  );
+  if (sort === "az") epView.sort((a,b) => a.t.localeCompare(b.t));
+  else if (sort === "oud") epView.sort((a,b) => a.dt.localeCompare(b.dt) || a.n - b.n);
+  else epView.sort((a,b) => b.dt.localeCompare(a.dt) || b.n - a.n);
+
+  $("count").textContent = epView.length + " Star Trek-afleveringen" + (q ? " voor “" + q + "”" : "");
+  const showChips = [["alles","Alles (" + EPS.length + ")"],["TNG","The Next Generation"],["Picard","Picard"],["DS9","DS9"]]
+    .map(([k,l]) => `<button class="chip ${epShow===k?"active":""}" data-sh="${k}" type="button" style="${epShow===k?"background:var(--yellow);color:#001438;border-color:var(--yellow)":""}">${l}</button>`).join("");
+  const seasonChips = maxS ? `<div class="quick-pills" style="margin-top:6px"><button class="chip" data-sn="0" type="button" style="${!epSeason?"background:rgba(56,189,248,.28);color:#fff":""}">Alle seizoenen</button>` +
+    Array.from({length:maxS}, (_,k) => k + 1).map(s => `<button class="chip" data-sn="${s}" type="button" style="${epSeason===s?"background:rgba(56,189,248,.28);color:#fff":""}">Seizoen ${s}</button>`).join("") + `</div>` : "";
+
+  const cards = epView.map(e => `<article class="item" data-ep="${e.n}">
+    <div class="card-media g-trek" style="height:125px">
+      <span class="card-media-emoji" style="font-size:2.2rem">🖖</span><div class="card-media-overlay"></div>
+      <div class="card-badges-top"><span class="st">${esc(e.sh)} · S${e.s}E${esc(e.e)}</span><span class="price-pill">${esc(e.dt.slice(0,4))}</span></div>
+    </div>
+    <div class="card-body"><h3>${esc(e.t)}</h3>
+      <div class="item-desc">${esc(e.d || SHOW_NAME[e.sh])}</div>
+      <div class="card-footer"><span class="price-pill" style="background:transparent">${esc(e.dt)}</span><span class="btn-info-sm">ℹ️ Info</span></div>
+    </div></article>`).join("");
+
+  $("list").innerHTML = `<div class="hero-card"><div class="quick-pills">${showChips}</div>${seasonChips}</div>` + (cards || `<div class="empty">Geen afleveringen gevonden.</div>`);
+  $("list").querySelectorAll("[data-sh]").forEach(b => b.onclick = () => { epShow = b.dataset.sh; epSeason = 0; renderEpisodes(); });
+  $("list").querySelectorAll("[data-sn]").forEach(b => b.onclick = () => { epSeason = +b.dataset.sn; renderEpisodes(); });
+  $("list").querySelectorAll("[data-ep]").forEach(c => c.onclick = () => openEpisode(+c.dataset.ep));
+}
+function openEpisode(n){
+  epMode = true;
+  const e = EPS[n]; current = n;
+  const pos = epView.findIndex(x => x.n === n);
+  const fullShow = SHOW_NAME[e.sh] || e.sh;
+  const ytQ = fullShow + " " + e.t;
+  const pic = THUMBS["Jean-Luc Picard"] || THUMBS["Patrick Stewart"] || "";
+  $("detailCard").innerHTML = `
+    <div class="modal-head"><div><h2>${esc(e.t)}</h2>
+      <div class="modal-badges"><span class="st">${esc(fullShow)}</span><span class="price-pill">S${e.s} · Afl. ${esc(e.e)}</span><span class="st">${esc(e.dt)}</span></div></div>
+      <div class="detail-nav-btns"><button class="btn-nav-sm" id="dPrev" type="button">‹</button><button class="btn-nav-sm" id="dNext" type="button">›</button><button class="btn-close" id="dClose" type="button">✕</button></div></div>
+    <div class="info-hero-wrap g-trek" id="dHero" style="min-height:110px">${pic ? `<img src="${esc(pic)}" alt=""><span class="zoom-hint">🔍 Vergroten</span>` : ""}</div>
+    <div class="fact-box vivid"><h4>📖 Verhaal &amp; wetenswaardigheden</h4><p>${esc(e.d || "Geen korte samenvatting beschikbaar.")}</p><div id="wText" style="margin-top:8px">Meer informatie laden…</div></div>
+    <div class="fact-box"><h4>📸 Foto's</h4><div id="wPhotos" class="gallery">Laden…</div></div>
+    <div class="detail-actions">
+      <a class="detail-cta" target="_blank" rel="noopener" href="${YT + encodeURIComponent(ytQ)}">▶ Zoek op YouTube</a>
+      <a class="detail-cta secondary" target="_blank" rel="noopener" href="${YT + encodeURIComponent(ytQ + " scene clip")}">🎬 Scènes &amp; clips</a>
+    </div>
+    <p class="help-meta">${pos >= 0 ? (pos + 1) + " / " + epView.length + " · " : ""}Swipe of gebruik ‹ › om te bladeren</p>`;
+  openModal("detailModal"); $("detailCard").scrollTop = 0;
+  $("dClose").onclick = () => closeModal("detailModal");
+  $("dPrev").onclick = () => step(-1); $("dNext").onclick = () => step(1);
+  const dh = $("dHero"); if (pic) dh.onclick = () => lightbox(pic, e.t);
+  wikiInfo({w: e.w, t: e.t}).then(w => {
+    if (current !== n || !epMode) return;
+    $("wText").innerHTML = w.text ? `<p>${esc(w.text)}</p><p class="help-meta">Bron: Wikipedia${w.lang === "en" ? " (Engels)" : ""} · <a href="${esc(w.url)}" target="_blank" rel="noopener">Lees meer</a></p>` : `<p class="help-meta">Bron: Wikipedia · <a href="${esc(w.url)}" target="_blank" rel="noopener">Artikel openen</a></p>`;
+    let ph = w.photos; if (!ph.length) ph = POOL.slice(0, 6);
+    $("wPhotos").innerHTML = ph.length ? ph.map(x => `<img src="${esc(x.s)}" alt="" loading="lazy" data-full="${esc(x.s)}">`).join("") : "Geen foto's gevonden.";
+    $("wPhotos").querySelectorAll("img").forEach(im => im.onclick = () => lightbox(im.dataset.full, e.t));
+    if (w.photos[0]){ dh.innerHTML = `<img src="${esc(w.photos[0].s)}" alt=""><span class="zoom-hint">🔍 Vergroten</span>`; dh.onclick = () => lightbox(w.photos[0].s, e.t); }
+  });
+}
 
 /* ---------- Crew & officiële video's ---------- */
 function renderCrew(){
@@ -257,6 +337,6 @@ $("tabs").innerHTML = TABS.map(([k,l]) => `<button class="tab" data-k="${k}" typ
 document.querySelectorAll(".tab").forEach(b => b.onclick = () => { tab = b.dataset.k; render(); window.scrollTo({top:0}); });
 $("q").oninput = e => { q = e.target.value.trim().toLowerCase(); render(); };
 $("sortSel").onchange = e => { sort = e.target.value; render(); };
-$("heroCount").textContent = D.series.length + " tv-rollen · " + D.tvfilms.length + " TV-films · " + D.films.length + " films";
+$("heroCount").textContent = D.series.length + " tv-rollen · " + EPS.length + " Star Trek-afl. · " + D.films.length + " films";
 featured(); render(); loadImages();
 })();

@@ -1,0 +1,951 @@
+{{short description|American television series}}
+{{about|the 2020 television series|the title character|Jean-Luc Picard|other ''Star Trek'' characters named Picard|List of Star Trek characters (N–S){{!}}List of ''Star Trek'' characters (N–S)}}
+{{Use mdy dates|date=October 2026}}
+{{Infobox television
+| image                = Star Trek Picard logo.svg
+| image_alt            = Over a white background the words "Star Trek" are written in yellow letters above the word "Picard" in black, with the 'A' in "Picard" replaced by the Starfleet logo.
+| caption              = Logo for the first and second seasons
+| genre                = {{Plainlist|
+* [[Drama (film and television)|Drama]]
+* [[Science fiction on television|Science fiction]]
+}}
+| creator              = {{Plainlist|
+* [[Akiva Goldsman]]
+* [[Michael Chabon]]
+* [[Kirsten Beyer]]
+* [[Alex Kurtzman]]
+}}
+| based_on            = {{Based on|{{nowrap|''[[Star Trek: The Next Generation]]''}}|[[Gene Roddenberry]]}}
+| showrunner           = {{Plainlist|
+* Michael Chabon
+* Akiva Goldsman
+* [[Terry Matalas]]
+}}
+| starring             = {{Plainlist|
+* [[Patrick Stewart]]
+* [[Alison Pill]]
+* [[Isa Briones]]
+* [[Harry Treadaway]]
+* [[Michelle Hurd]]
+* [[Santiago Cabrera]]
+* [[Evan Evagora]]
+* [[Jeri Ryan]]
+* [[Orla Brady]]
+* [[Brent Spiner]]
+* [[Ed Speleers]]
+}}
+| theme_music_composer = {{Plainlist|
+* [[Jeff Russo]]
+* [[Jerry Goldsmith]]
+}}
+| composer             = {{Plainlist|
+* Jeff Russo
+* [[Stephen Barton]]
+* [[Frederik Wiedmann]]
+}}
+| country              = United States
+| language             = English
+| num_seasons          = 3
+| num_episodes         = 30
+| list_episodes        = 
+| executive_producer   = {{Plainlist|
+* [[Rod Roddenberry|Eugene Roddenberry]]
+* Trevor Roth
+* [[James Duff (writer)|James Duff]]
+* Patrick Stewart
+* [[Heather Kadin]]
+* Akiva Goldsman
+* Michael Chabon
+* Alex Kurtzman
+* Terry Matalas
+* [[Doug Aarniokoski]]
+* Dylan Massin
+}}
+| producer             = 
+| cinematography       = 
+| editor               = 
+| location             = [[Santa Clarita, California]]
+| camera               = 
+| runtime              = 39–62 minutes
+| company              = {{Plainlist|
+* [[Secret Hideout]]
+* [[Weed Road Pictures]]
+* Escapist Fare
+* {{nowrap|[[Roddenberry Entertainment]]}}
+* [[CBS Studios]]
+}}
+| budget               = $8–9 million per episode
+| network              = [[CBS All Access]]
+| first_aired          = {{Start date|2020|01|23}}
+| last_aired           = {{End date|2020|03|26}}
+| network2             = [[Paramount+]]
+| first_aired2         = {{Start date|2022|03|03}}
+| last_aired2          = {{End date|2023|04|20}}
+| related              = {{Plainlist|
+* [[List of Star Trek television series|''Star Trek'' TV series]]
+* ''[[Star Trek: The Next Generation]]''
+* ''[[Star Trek: Short Treks]]''
+}} 
+}}
+
+'''''Star Trek: Picard''''' is an American [[Science fiction on television|science fiction]] television series created by [[Akiva Goldsman]], [[Michael Chabon]], [[Kirsten Beyer]], and [[Alex Kurtzman]] for the streaming service [[CBS All Access]] (later rebranded as [[Paramount+]]). It is the eighth ''[[Star Trek]]'' series and was released from 2020 to 2023 as part of Kurtzman's expanded [[Star Trek Universe|''Star Trek'' Universe]]. The series focuses on retired [[Starfleet]] Admiral [[Jean-Luc Picard]]. It begins at the end of the 24th century, 20 years after the character's last appearance in ''[[Star Trek: Nemesis]]'' (2002).
+
+[[Patrick Stewart]] stars as Picard, reprising his role from the series ''[[Star Trek: The Next Generation]]'' as well as other ''Star Trek'' media. [[Alison Pill]], [[Isa Briones]], [[Harry Treadaway]], [[Michelle Hurd]], [[Santiago Cabrera]], and [[Evan Evagora]] also star in the [[Star Trek: Picard season 1|first season]], with [[Jeri Ryan]], [[Orla Brady]], and [[Brent Spiner]] joining for the [[Star Trek: Picard season 2|second]]. The [[Star Trek: Picard season 3|third season]] stars Stewart, Ryan, Hurd, and [[Ed Speleers]], with ''Next Generation'' cast members [[LeVar Burton]], [[Michael Dorn]], [[Jonathan Frakes]], [[Gates McFadden]], [[Marina Sirtis]], and Spiner as special guest stars.
+
+A new series starring Stewart as Picard was first rumored in June 2018 and officially announced that August. It was produced by [[CBS Studios]] in association with [[Secret Hideout]], [[Weed Road Pictures]], and [[Roddenberry Entertainment]]. The series was designed to be slower and more character-focused than previous franchise installments, with each season exploring different aspects of Picard in his advanced age. Filming took place in [[California]], which granted the series large tax credits, and production on the second and third seasons took place [[Back-to-back film production|back-to-back]]. Chabon served as [[showrunner]] for the first season, Goldsman and [[Terry Matalas]] took over for the second, and Matalas was the sole showrunner for the third.
+
+''Star Trek: Picard'' premiered on CBS All Access on January 23, 2020, and the rest of its 10-episode first season was released weekly until March. The second season was released on Paramount+ from March to May 2022, and the third and final season was released from February to April 2023. The series was met with generally positive reviews from critics and has received numerous accolades, including one [[Primetime Creative Arts Emmy Award]] from ten nominations and five [[Saturn Awards]] from eleven nominations.
+
+Several tie-in projects have been created based on the series, including an episode of the companion series ''[[Star Trek: Short Treks]]''. Cast, crew, and fans have expressed interest in the story continuing through a potential spin-off series commonly referred to as ''Star Trek: Legacy'', while Stewart expressed interest in a film continuation before his death.
+
+{{TOC limit|3}}
+
+==Premise==
+The series begins in 2399, 20 years after [[Jean-Luc Picard]]'s last appearance in ''[[Star Trek: Nemesis]]'' (2002),<ref name="20YearsLater" /><ref name="Frakes" /> and finds the character still deeply affected by the death of [[Data (Star Trek)|Data]] in that film as well as the destruction of the planet [[Romulus (Star Trek)|Romulus]] in the film ''[[Star Trek (2009 film)|Star Trek]]'' (2009).<ref name="AfterRomulus" /><ref name="StewartVariety" /> Retired from [[Starfleet]] and living on his family's vineyard, Picard is drawn into a new adventure when he is visited by a synthetic "daughter" of Data, one of several new synthetic beings or "synths".<ref name="ReadyRoomEp2" /> Picard fights for their right to exist and gives his life to save them.<ref name="ChabonGoldsmanTHR110" />
+
+After Picard's consciousness is transferred into a synthetic body,<ref name="ChabonGoldsmanTHR110" /> the second season moves forward to 2401.<ref name="201DoGEasterEggs" /> Picard and his companions are living new lives when his old adversary [[Q (Star Trek)|Q]], an extra-dimensional being, traps them in an alternate reality. They travel back in time to the 21st century to save the future of the galaxy.<ref name="Season2Synopsis" /><ref name="201TrekCoreSynopsis" /> In the third season, Picard learns that he has a son who is being hunted by mysterious enemies. He reunites with the former crew of the [[USS Enterprise (NCC-1701-D)|USS ''Enterprise'']] to protect his son and face a new invasion by the [[Borg]].<ref name="SpeleersSon" /><ref name="310PopverseSummary" />
+
+==Episodes==
+{{Series overview 
+| id         = y
+| caption    = Seasons of ''Star Trek: Picard''
+
+| color1     = #715326
+| link1      = #Season 1 (2020)
+| episodes1  = 10
+| start1     = {{Start date|2020|01|23}}
+| end1       = {{End date|2020|03|26}}
+| network1   = [[CBS All Access]]
+
+| color2     = #313130
+| link2      = #Season 2 (2022)
+| episodes2  = 10
+| start2     = {{Start date|2022|03|03}}
+| end2       = {{End date|2022|05|05}}
+| network2   = [[Paramount+]]
+
+| color3     = #544050
+| link3      = #Season 3 (2023)
+| episodes3  = 10
+| start3     = {{Start date|2023|02|16}}
+| end3       = {{End date|2023|04|20}}
+}}
+
+===Season 1 (2020)===
+{{Main|Star Trek: Picard season 1{{!}}''Star Trek: Picard'' season 1}}
+{{:Star Trek: Picard season 1}}
+<!-- To edit the episodes in this section, you need to edit the article listed above. -->
+
+===Season 2 (2022)===
+{{Main|Star Trek: Picard season 2{{!}}''Star Trek: Picard'' season 2}}
+{{:Star Trek: Picard season 2}}
+<!-- To edit the episodes in this section, you need to edit the article listed above. -->
+
+===Season 3 (2023)===
+{{Main|Star Trek: Picard season 3{{!}}''Star Trek: Picard'' season 3}}
+{{:Star Trek: Picard season 3}}
+<!-- To edit the episodes in this section, you need to edit the article listed above. -->
+
+==Cast and characters==
+{{Main|List of Star Trek: Picard characters{{!}}List of ''Star Trek: Picard'' characters}}
+* [[Patrick Stewart]] as [[Jean-Luc Picard]]:<br />A retired [[Starfleet]] admiral who previously commanded the [[Starship Enterprise|USS ''Enterprise'']].<ref name="Announcement" /> Picard retired from Starfleet in protest when the [[United Federation of Planets]] chose not to aid the [[Romulans]] when their planet was destroyed.<ref name="DeadlinePodcastEp4" /> He is diagnosed with a terminal illness in the first season, as the writers wanted to discuss relatable issues that people face at the end of their lives,<ref name="ReadyRoomEp2" /> and he dies at the end of the season. Picard's consciousness is transferred to a synthetic body, which led to widespread discussion by fans and critics regarding whether the synthetic version was still the same person. Co-creators [[Michael Chabon]] and [[Akiva Goldsman]] both felt he was the same character, but other commentators disagreed. More than a week of debates on the ''Star Trek'' [[wiki]] encyclopaedia [[Memory Alpha]] regarding whether or not a new wiki page should be created for the synthetic version of Picard ended with the information being kept on the same page.<ref name="PicardSynthDebate" /> Picard is appointed Chancellor of Starfleet Academy by the second season,<ref name="201DoGEasterEggs" /> which explores the character's trauma from his mother's death by suicide when he was a child. This was inspired by Stewart's own experience of childhood domestic violence.<ref name="StewartFilmingMay2022" /> In the third season, Picard is reunited with the former command crew of the ''Enterprise''.<ref name="TNGCast" />
+* [[Alison Pill]] as Agnes Jurati (seasons 1–2):<br />A former Starfleet doctor and expert on synthetic life who joins Picard.<ref name="SDCC2019" /> During the second season, Agnes is assimilated into the [[Borg]] Collective and becomes the new Borg Queen.<ref name="NoPillS3" />
+* [[Isa Briones]] as Dahj and Soji Asha, Sutra, and Kore Soong (seasons 1–2):<br />Dahj and Soji are twin androids with organic bodies that were created to be the daughters of [[Data (Star Trek)|Data]].<ref name="TVLinePremiere" /> Sutra is an earlier android model,<ref name="SutraSoong" /> and Kore is the daughter of Dr. Adam Soong from 2024.<ref name="Soongs" /> This helps explain by whom Data was inspired for the appearance of Dahj and Soji.<ref name="Soongs" />
+* [[Harry Treadaway]] as Narek (season 1):<br />A Romulan agent sent to seduce and spy on Soji Asha.<ref name="SDCC2019" />
+* [[Michelle Hurd]] as Rafaella "Raffi" Musiker:<br />Picard's former Starfleet first officer who struggles with [[substance abuse]].<ref name="RaffiFirstOfficer" />
+* [[Santiago Cabrera]] as Cristobal "Chris" Rios (seasons 1–2):<br />A former Starfleet officer and the pilot of ''La Sirena''.<ref name="SDCC2019" /> Cabrera also portrays the emergency holograms aboard ''La Sirena''.<ref name="DeadlinePodcastEp3" /> During the second season, Rios falls in love with a 21st century woman and opts not to return to the future.<ref name="NotReturningS3" />
+* [[Evan Evagora]] as Elnor (seasons 1–2):<br />A Romulan refugee whom Picard abandoned as a boy and was raised by the Qowat Milat, a sect of all-female warrior nuns.<ref name="SDCC2019" /><ref name="DeadlinePodcastEp4" /><ref name="ElnorAbandoned" />
+* [[Jeri Ryan]] as [[Seven of Nine]]:<br />A former Borg drone and crew member aboard the [[USS Voyager (Star Trek)|USS ''Voyager'']] who became a member of the Fenris Rangers vigilante group.<ref name="S2Teaser2022" /><ref name="RyanS2" />
+* [[Orla Brady]] as Laris and Tallinn:<br />Laris is Picard's Romulan housekeeper who develops romantic feelings for him.<ref name="201DoGEasterEggs" /><ref name="201SRRetcon" /> Tallinn is a Supervisor like the ''[[Star Trek: The Original Series]]'' character [[Gary Seven]].<ref name="205TrekMovieReview" />
+* [[Brent Spiner]] as [[Data (Star Trek)|Data]], [[Altan Inigo Soong]], Adam Soong, and [[Lore (Star Trek)|Lore]]:<br />Data is Picard's android former second officer, created by cyberneticist Dr. Noonian Soong.<ref name="SDCC2019" /> Altan Inigo Soong is the latter's descendent<ref name="SpinerNewCharacter" /> and Dr. Adam Soong his ancestor from 2024,<ref name="Soongs" /> continuing the franchise's tradition of having Spiner play every male member of the Soong family.<ref name="SpinerAllSoongs" /> The android Lore is Data's evil older brother.<ref name="NYCC2022Collider" />
+* [[Ed Speleers]] as Jack Crusher (season 3):<br />The son of [[Beverly Crusher]] and Jean-Luc Picard.<ref name="SpeleersSon" />
+
+==Production==
+{{See also|1=Star Trek: Picard season 1#Production|label 1=Production of season 1|2=Star Trek: Picard season 2#Production|label 2=season 2|3=Star Trek: Picard season 3#Production|label 3=season 3}}
+
+===Development===
+In June 2018, after becoming sole [[showrunner]] of the series ''[[Star Trek: Discovery]]'', [[Alex Kurtzman]] signed a five-year overall deal with [[CBS Television Studios]] to expand the ''[[Star Trek]]'' franchise beyond ''Discovery'' to several new series, miniseries, and animated series.<ref name="KurtzmanDeal" /> One of these new series was reported to star [[Patrick Stewart]], reprising his role of [[Jean-Luc Picard]] from the series ''[[Star Trek: The Next Generation]]''.<ref name="KurtzmanDeal2" /><ref name="KurtzmanDeal3" /> Kurtzman and [[Akiva Goldsman]] (who worked on the first season of ''Discovery'') were attached to the project.<ref name="KurtzmanDeal3" /> When CBS had first approached him about making more ''Star Trek'' series, Kurtzman included a series featuring Picard on his wish list as he believed the character was the greatest ''Star Trek'' captain.<ref name="AfterRomulus" /> This was despite Stewart having previously said that he did not want to return to the franchise.<ref name="Announcement" />
+
+While developing ideas for the short form companion series ''[[Star Trek: Short Treks]]'', Kurtzman and his team developed a story that would have featured [[Nichelle Nichols]] reprising her role from ''[[Star Trek: The Original Series]]'' as [[Uhura]]. The short would have seen a young Picard visit Uhura in hospital and receive a mission related to the [[Borg]]. The short did not move forward, but it led to discussions of a short starring Stewart as an older version of Picard.<ref name="UhuraShortTrek" /><ref name="NYCCShortTrek" /> The team soon decided that they had enough material to pitch to Stewart a full series focused on Picard.<ref name="NYCCShortTrek" /> Kurtzman and Goldsman contacted the actor before January 2018 to discuss this idea, and met with him along with ''Discovery'' writer [[Kirsten Beyer]] at the [[Beverly Wilshire Hotel]].<ref name="AfterRomulus" /><ref name="NYCCShortTrek" /> Stewart took the meeting with the intention of turning the project down, but after Beyer convinced him to reconsider he agreed to read a four-page document outlining their ideas.<ref name="AfterRomulus" /><ref name="NYCCShortTrek" /> At that time, Goldsman invited novelist [[Michael Chabon]], a friend, to work on the project as well and the four ultimately produced a 35-page document that they sent to Stewart.<ref name="AfterRomulus" /><ref name="NYCCShortTrek" /> Stewart asked to meet with the group again in March 2018, where he expressed his approval of their pitch.<ref name="AfterRomulus" /> Stewart said the pitch felt like "something very unusual, and I was intrigued".<ref name="Stewart10" /> While deciding whether to join the project, Stewart asked Kurtzman that the series be "so different" from previous ''Star Trek'' stories, "both what people remember but also not what they're expecting at all, otherwise why do it?"<ref name="AfterRomulus" />
+
+On August 4, 2018, Stewart made a surprise appearance at the annual Las Vegas ''Star Trek'' Convention to officially announce the series and confirm that he would star in it. He explained that after last portraying the character in the 2002 film ''[[Star Trek: Nemesis]]'', he felt his role in the franchise "had run its natural course", but in the years since he was humbled by stories of the impact the character had on the lives of fans. He was now happy to bring back Picard's "comforting and reforming light [to] shine on these often very dark times". In addition to starring, Stewart was also set to executive produce the series alongside Kurtzman, Goldsman, Chabon, ''Discovery''{{'}}s [[James Duff (writer)|James Duff]], [[Heather Kadin]] of Kurtzman's production company [[Secret Hideout]], and [[Rod Roddenberry]] (the son of ''Star Trek'' creator [[Gene Roddenberry]]) and Trevor Roth of [[Roddenberry Entertainment]], with Beyer as supervising producer.<ref name="Announcement" />
+
+{{Quote box|width=33%|align=left|quote="It is a show with a nearly 80-year-old actor playing a 94-year-old man who is if not in the final stages of his career, in the latter stages of his career, who has a period of great dismay and disillusionment in his immediate rear view, who has allowed himself to let ties that were formerly very important to him slip or fade away, and who has now re-engaged with the greatly changed world in which he finds himself... It was not ever going to be ''The Next Generation Part Two''."|source=—Series co-creator and first season showrunner Michael Chabon on the story the writers and star Patrick Stewart wanted to tell<ref name="ChabonVarietyS1" />}}
+
+The series was initially expected to premiere in 2019.<ref name="WritersBegun" /> Kadin revealed in October that it was intended to be ongoing rather than a limited miniseries and said that its release dates would not overlap with ''Discovery'' or any other new ''Star Trek'' series. Kurtzman added that the Picard series would be "its own thing",<ref name="KurtzmanKadinOct2018" /> later elaborating that where ''Discovery'' is "a bullet", the Picard series is "a very contemplative show" with its own rhythm and more of a real-world feeling.<ref name="KurtzmanDec2018" /> [[CBS]] CCO [[David Nevins (television producer)|David Nevins]] confirmed in December 2018 that the series was intended to debut on [[CBS All Access]] at the end of 2019, after the full release of ''Discovery''{{'s}} second season and several ''Star Trek: Short Treks'' shorts.<ref name="NevinsDec2018" /> Stewart revealed a month later that the series would consist of 10 episodes, and reiterated that the intention was for it to continue for multiple seasons,<ref name="Stewart10" /> adding in February that "we are set up for possibly three years of this show".<ref name="Stewart3Years" /> A production listing in March gave the series' title as ''Star Trek: Destiny'', which CBS had trademarked in 2018.<ref name="FilmingDetails" /> However, the official title was announced to be ''Star Trek: Picard'' at CBS's [[upfront presentation]] that May.<ref name="Title" /> At that time, Kurtzman said the series was being "shepherded" by a larger creative team rather than having a traditional showrunner.<ref name="LATimesMay2019" />
+
+Chabon was named sole showrunner in June, working on the day-to-day production with Kurtzman and Goldsman.<ref name="ChabonShowrunner" /> A month later, the series was scheduled to premiere in January 2020.<ref name="SDCC2019" /> It was reported to have a budget of $8–9 million per episode.<ref name="Prodigy" /> In October, Kurtzman said a second season was "already in the works".<ref name="EPsTCOct2019" /> Chabon signed an overall deal with [[CBS Television Studios]] in early December to create several new series for the studio, which meant he would be exiting as showrunner of ''Picard'' in 2020. He remained an executive producer and writer for the series.<ref name="ChabonDeal" /> CBS officially announced the second season a month later and revealed that [[Terry Matalas]] had joined the series as an executive producer to fill the void that would be created by Chabon's departure.<ref name="OfficialS2Order" /> Goldsman and Matalas took over as co-showrunners once Chabon left.<ref name="S2Teaser2022" /> The series was also reported to have an informal green-light for a third season that would be developed at the same time as, and filmed [[Back-to-back film production|back-to-back]] with, the second. This was to save costs and simplify scheduling,<ref name="OfficialS2Order" /> and was officially confirmed in September 2021.<ref name="Season3Official" /> By then, CBS All Access had been expanded and rebranded as Paramount+.<ref name="ParamountPlus" /> Goldsman said the producers had discussed a three-season plan and a five-season plan for the series, but would ultimately keep making it as long as Stewart was happy to do so.<ref name="GoldsmanColliderMay2020" /> In February 2022, Goldsman confirmed that the third season would be the last.<ref name="GoldsmanEndingFeb2022" /> Matalas served as sole showrunner for the third season.<ref name="TNGCast" />
+
+===Writing===
+Kurtzman's mandate for the series was that it be a psychological character study about Picard in his "emeritus years". He noted that it was rare for a television series to star an actor of Stewart's age.<ref name="LATimesMay2019" /> Goldsman said the series would not be a direct sequel to ''The Next Generation'' and would be more character-focused than that series, describing ''Picard'' as "slower, more gentle, more lyrical" than previous ''Star Trek'' stories.<ref name="SDCC2019" /> He contrasted ''Picard'' with ''Discovery'' by describing the latter as a sci-fi action-adventure series while ''Picard'' is a sci-fi drama series that tells dramatic stories within an otherworldly setting.<ref name="ReadyRoomEp2" /> Stewart was assured by the creative team that the series would not be "jokey",<ref name="Stewart10" /> and compared ''Picard'' to when he reprised his ''[[X-Men (film series)|X-Men]]'' role of [[Charles Xavier (film character)|Professor X]] in the film ''[[Logan (film)|Logan]]'' (2017), where he was the same character but the franchise's world and tone was "blown apart".<ref name="StewartVariety" />
+
+Goldsman said each season tells a separate story, but he saw the three seasons as being "of a piece".<ref name="GoldsmanStarTrekDay" /> Matalas elaborated that the series was a three-part story about Picard, with each season exploring different aspects of the character. In addition to having different stories and themes, each season also has a different tone and visual approach,<ref name="MatalasPreviewsS2S3" /> making the series "a kind of an anthology" with each season following the respective visions of Chabon, Goldsman, and Matalas.<ref name="MatalasJun2022TM" /> The first season finds Picard deeply affected by the death of his android colleague [[Data (Star Trek)|Data]] in ''Nemesis'',<ref name="StewartVariety" /> and Kurtzman saw it as a redemption story for the character, who must face the consequences of his choice to abandon Starfleet and the Romulans following the destruction of the planet [[Romulus (Star Trek)|Romulus]] in the film ''[[Star Trek (2009 film)|Star Trek]]'' (2009).<ref name="DeadlinePodcastEp4" /> The second season continues to explore issues that come up in the last stage of a person's life, especially Picard's past relationships,<ref name="GoldsmanApr2021" /> and other elements of his life that have been preventing him from moving forward.<ref name="MatalasPreviewsS2S3" /> Goldsman felt that the first season was about resurrection and the second season was about redemption,<ref name="StewartEPsRSMar2022" /> while Matalas said the third season was designed to be a "send off" for Picard and the rest of ''Next Generation''{{'s}} main cast.<ref name="MatalasJun2022TM" />
+
+===Casting===
+[[File:Patrick Stewart Photo Call Logan Berlinale 2017 (cropped).jpg|thumb|upright|Patrick Stewart reprises the series' title role from previous ''Star Trek'' media.]]
+With the series announcement in August 2018 came confirmation that Stewart would star as Picard.<ref name="Announcement" /> At the start of March 2019, [[Santiago Cabrera]] and [[Michelle Hurd]] were both set to co-star in the series, with Cabrera being one of the most sought-after actors during the 2019 television pilot season and choosing this series over other offers.<ref name="CabreraHurd" /> Later that month, newcomer [[Evan Evagora]] was cast in another series regular role.<ref name="Evagora" /> In April, [[Alison Pill]], [[Harry Treadaway]], and [[Isa Briones]] joined the cast.<ref name="Apr2019Trio" /> Characters for the new cast members were announced in July, with Pill as Agnes Jurati, Cabrera as Cristobal "Chris" Rios, Hurd as Raffi Musiker, Treadaway as Narek, and Evagora as Elnor.<ref name="SDCC2019" /> Briones portrays several androids, including Dahj and Soji Asha.<ref name="TVLinePremiere" />
+
+While developing the series, the creative team discussed not bringing back any other characters from ''The Next Generation'' to allow ''Picard'' to stand alone and not become reliant on nostalgia. Part of this was to allow newcomers who had not seen the previous series to enjoy ''Picard''. However, the writers wanted to be respectful to longtime fans of ''Star Trek'' and felt they were missing opportunities by not including certain characters, so they decided to add some returning guests who organically served the new story.<ref name="AlmostNoReturners" /> Several actors from previous ''Star Trek'' series were announced as guest stars for ''Picard'' in July 2019, including ''The Next Generation''{{'}}s [[Brent Spiner]] as [[Data (Star Trek)|Data]], [[Jonathan Del Arco]] as [[List of Star Trek characters (G–M)#H|Hugh]], [[Jonathan Frakes]] as [[William Riker]], and [[Marina Sirtis]] as [[Deanna Troi]], as well as ''[[Star Trek: Voyager]]''{{'s}} [[Jeri Ryan]] as [[Seven of Nine]].<ref name="SDCC2019" /> In January 2020, Stewart said it was his hope that all of the main cast of ''The Next Generation'' would appear on ''Picard'' before the end of the series,<ref name="TCAJan2020" /> while Kurtzman said if [[Michael Dorn]] reprised his [[Klingon]] role [[Worf]] in ''Picard'' he would appear as he did in ''The Next Generation'' and not be changed to match the new Klingon designs in ''Discovery''.<ref name="WorfDesign" /> At that time, [[Whoopi Goldberg]] agreed to appear in the second season of the series as her ''The Next Generation'' character [[Guinan (Star Trek)|Guinan]].<ref name="Goldberg" />
+
+In June 2020, the main cast was confirmed to be returning for the second season, except for Treadaway.<ref name="Season2Cast" /> In April 2021, Ryan, Spiner, and first season guest star [[Orla Brady]] were revealed to also be main cast members for the second season, with [[John de Lancie]] appearing as his ''Star Trek'' character [[Q (Star Trek)|Q]].<ref name="S2Teaser2022" /> That July, ''Voyager''{{'s}} [[Robert Duncan McNeill]] said he had been in discussions to reprise his role as [[Tom Paris]] for both seasons of the series, but scheduling conflicts had prevented this.<ref name="NoMcNeill" /> In April 2022, the main cast of ''The Next Generation'' were confirmed to be starring in the third season with Stewart: [[LeVar Burton]] as [[Geordi La Forge]], Dorn, Frakes, [[Gates McFadden]] as [[Beverly Crusher]], Sirtis, and Spiner.<ref name="TNGCast" /> Another ''Next Generation'' cast member, [[Wil Wheaton]], appeared in the second-season finale, reprising his role as [[Wesley Crusher]],<ref name="Wheaton" /> but did not return for the third season. After the second-season finale's release in May 2022, Ryan and Hurd confirmed that they had returned for the third season, but Cabrera, Pill, Evagora, and Briones did not.<ref name="NotReturningS3" /> In January 2023, [[Ed Speleers]] was announced as a new series regular for the third season.<ref name="SpeleersStashwick" /> He portrays Jack Crusher, the son of Picard and Beverly Crusher.<ref name="SpeleersSon" />
+
+===Design===
+Several members of the design team from ''Star Trek: Discovery'' returned for ''Picard'', including production designer Todd Cherniawsky and creature designer Neville Page of Alchemy Studios.<ref name="Cherniawsky" /><ref name="ReadyRoomEp2" /> [[Christine Bieselin Clark]] served as costume designer.<ref name="ClarkCostumes" /> Acknowledging that the series would be set further in the future than any previous ''Star Trek'' film or series, Kurtzman explained that the production was aiming for a "grounded" approach rather than having things like "crazy floating skyscrapers and all the cliches of science fiction".<ref name="KurtzmanIWJan2019" /> The opening title sequence was created by [[Prologue (creative agency)|Prologue]], the company that created the ''Discovery'' opening sequence.<ref name="PrologueIW" />
+
+===Filming===
+The series was filmed at Santa Clarita Studios, [[California]], under the working title ''Drawing Room''.<ref name="FilmingDetails" /> It received large tax credits from the [[California Film Commission]] for the production to take place in California, rather than in [[Toronto, Canada]], where ''Star Trek: Discovery'' is filmed.<ref name="TaxCredits" /> Filming for the first season took place from April to September 2019,<ref name="S1FilmingStart" /><ref name="ChabonS1FilmingDone" /> with location shooting around California, including at Sunstone Winery in [[Santa Ynez Valley]] to depict Picard's French vineyard,<ref name="SunstoneWinery" /> at long-time ''Star Trek'' filming location [[Vasquez Rocks]] in the [[Sierra Pelona Mountains]] in [[Los Angeles County]] for Raffi's home,<ref name="VasquezRocks" /> and in the [[Malibu, California|Malibu]] area for the planet Coppelius.<ref name="ChabonGoldsmanTHR110" />
+
+Despite reports that the second and third seasons were intended to be filmed back-to-back,<ref name="OfficialS2Order" /> the producers were just planning to film the second season on its own when the [[COVID-19 pandemic]] began to impact film and television productions in early 2020. Due to the scheduling requirements for the series, the subsequent pandemic-induced delays meant the second and third seasons did need to be filmed back-to-back.<ref name="StewartFilmingMay2022" /> Filming for the second season began in February 2021,<ref name="FilmingS2Begins" /> with some third-season scenes being filmed at the same time.<ref name="FilmingS2&3" /> Location filming took place around Los Angeles for the second season, which is mostly set in that city during the year 2024.<ref name="VisitStarfleet" /> Filming for the season ended in September, with the production then segueing fully into filming the third.<ref name="FilmingS2Ends" /> The two seasons had one of the largest television series crews at the time with more than 450 crewmembers.<ref name="ShutdownJan2022" /> Filming for the series [[Wrap (filmmaking)|wrapped]] in March 2022;<ref name="FilmingS3Ends" /> Stewart stated that continually filming the series for nearly 14 months was "thrilling and exciting much of the time", but also difficult for the actor who was in his 80s.<ref name="StewartFilmingMay2022" />
+
+===Visual effects===
+Visual effects for the series are provided by [[Pixomondo]],<ref name="Pixomondo" /> [[DNEG]],<ref name="DNEG" /> [[Crafty Apes]],<ref name="CraftyApes" /> Ghost VFX,<ref name="PixomondoFXGuide" /> Gentle Giant Studios, Technicolor VFX, and Filmworks/FX.<ref name="ZimmermanVFXVoice" /> with Jason Zimmerman returning from ''Discovery'' as visual effects supervisor.<ref name="PicardBoldVFX" /> Pixomondo worked with the series' production design department to help flesh out their designs into 3D assets, and then shared those assets with the other vendors. For the first season, these digital models included the Borg Cube, ''La Sirena'', and the Romulan ships.<ref name="PixomondoFXGuide" />
+
+===Music===
+''Star Trek: Discovery'' composer [[Jeff Russo]] was revealed to be composing the score for ''Picard'' in July 2019.<ref name="RussoPicard" /> Russo's relationship with ''Star Trek'' began as a fan of ''The Next Generation'', and he asked Kurtzman if he could work on ''Picard'' after seeing Stewart's announcement of the series at the Las Vegas ''Star Trek'' Convention. Russo wanted his music to remain truthful to previous ''Star Trek'' scores without repeating them, and especially wanted to avoid his music for ''Discovery''. Russo felt that ''Picard'' was a more intimate story and wanted to take a more personalized approach by featuring more solo instrument performances than he did for ''Discovery''.<ref name="RussoJan2020" />
+
+Russo wrote several iterations of the main theme for the series before settling on a more emotional and stirring version.<ref name="RussoJan2020" /> It is bookended with a piccolo, which Russo felt sounded similar to the fictional Ressikan flute that Picard plays in the ''Next Generation'' episode "[[The Inner Light (Star Trek: The Next Generation)|The Inner Light]]".<ref name="RussoMainTitle" /><ref name="RussoJan2020" /> The second season features an "up-tempo rearrangement" of the main theme.<ref name="201DoGEasterEggs" /> Additionally, Russo used [[Jerry Goldsmith]]'s theme from ''[[Star Trek: The Motion Picture]]'' (1979) to connect to ''The Next Generation'', as that series used Goldsmith's theme for its main title, and he also referenced [[Alexander Courage]]'s [[Theme from Star Trek|original ''Star Trek'' theme]] to "evoke the idea of ''Star Trek'' in general".<ref name="RussoJan2020" /> A soundtrack album for the first half of [[Star Trek: Picard season 1#Music|the first season]] was released on February 7, 2020,<ref name="PicardSoundtrack1" /> followed by an album for the full season on April 3.<ref name="PicardSoundtrackS1Complete" /><ref name="PicardSoundtrackS1Complete2" /> An album for [[Star Trek: Picard season 2#Music|the second season]] was released on April 29, 2022.<ref name="SoundtrackS2" />
+
+[[Stephen Barton]] replaced Russo as composer for the third season, after working with Matalas on the series ''[[12 Monkeys (TV series)|12 Monkeys]]''.<ref name="BartonAug2022TM" /> They took inspiration from the work of Goldsmith and [[James Horner]] for the ''Star Trek'' films.<ref name="MatalasJun2022TM" /> [[Craig Huxley]] contributed performances on the [[blaster beam]], an instrument that he invented and previously played on the soundtrack of ''The Motion Picture''.<ref name="HuxleyApr2022" />
+
+==Release==
+===Streaming and broadcast===
+''Star Trek: Picard'' premiered on the streaming service CBS All Access in the United States on January 23, 2020.<ref name="SDCC2019" /> Like ''Discovery'', each episode was broadcast in Canada by [[Bell Media]] on the same day as the U.S. release, on the specialty channels [[CTV Sci-Fi Channel]] (English) and [[Z (TV channel)|Z]] (French) before streaming on [[Crave (streaming service)|Crave]].<ref name="BellMedia" /> [[Amazon Prime Video]] released each episode within 24 hours of its U.S. debut in over 200 other countries and territories around the world; this was separate from ''Discovery'', which was released internationally by [[Netflix]] at that time.<ref name="Amazon" /> The deals with Amazon and Bell were made by international distributor arm [[CBS Studios International]].<ref name="Amazon" /><ref name="BellMedia" />
+
+After CBS All Access was rebranded as Paramount+, the first season remained on the service and the other two seasons were confirmed to be released on it as well.<ref name="ParamountPlus2" /> In February 2023, Paramount made a new deal with Prime Video for the series' international streaming rights. This allowed the third season to be streamed on Paramount+ in some other countries, within 24 hours of each episode's U.S. debut, alongside its Prime Video release. The first two seasons were also added to Paramount+ internationally in addition to remaining on Prime Video.<ref name="S3InternationalRelease" /> The series finale was released on Paramount+ in the U.S. on April 20, 2023.<ref name="StarTrekDay" /> In August 2023, ''Star Trek'' content was removed from Crave and all three seasons of ''Picard'' began streaming in Canada on Paramount+ instead. The series would continue to be broadcast on CTV Sci-Fi and be available on CTV.ca and the CTV app.<ref name="NoCrave" /><ref name="NoCrave2" />
+
+===Home media===
+{| class="wikitable plainrowheaders" style="float:right; text-align:center; margin:10px;"
+|-
+! scope="col" style="padding:0 8px;" rowspan="2" |Season
+! scope="col" colspan="3" | Home media release dates
+|-
+! scope="col" style="padding: 0 8px" | [[DVD region code#1|Region 1]]
+! scope="col" style="padding: 0 8px" | [[DVD region code#2|Region 2]]
+! scope="col" style="padding: 0 8px" | [[DVD region code#4|Region 4]]
+|-
+! {{nobold|[[Star Trek: Picard season 1#Home media|1]]}}
+| October 6, 2020<ref name="HomeMediaS1">{{Cite web |last=Lovett |first=Jamie |date=July 24, 2020 |title=Star Trek: Picard Season 1 Blu-ray, DVD Release Date Revealed |url=https://comicbook.com/startrek/news/star-trek-picard-dvd-release-date-blu-ray-steelbook/ |url-status=live |archive-url=https://web.archive.org/web/20200725004806/https://comicbook.com/startrek/news/star-trek-picard-dvd-release-date-blu-ray-steelbook/ |archive-date=July 25, 2020 |access-date=July 25, 2020 |website=[[ComicBook.com]]}}</ref>
+| January 25, 2021<ref>{{Cite web |date=January 25, 2021 |title=Star Trek Picard Season 1 |url=https://www.amazon.co.uk/Star-Picard-Season-Blu-ray-Region/dp/B08MWB5G4L/ |url-status=live |archive-url=https://web.archive.org/web/20210415165128/https://www.amazon.co.uk/Star-Picard-Season-Blu-ray-Region/dp/B08MWB5G4L |archive-date=April 15, 2021 |access-date=March 5, 2022 |website=[[Amazon (company)|Amazon]]}}</ref>
+| January 13, 2021<ref>{{Cite web |title=Star Trek: Picard – Season 1 |url=https://www.jbhifi.com.au/products/star-trek-picard-season-1-2020-blu-ray |url-status=live |archive-url=https://web.archive.org/web/20210127164655/https://www.jbhifi.com.au/products/star-trek-picard-season-1-2020-blu-ray-1 |archive-date=January 27, 2021 |access-date=March 5, 2022 |website=[[JB Hi-Fi]]}}</ref>
+|-
+! {{nobold|[[Star Trek: Picard season 2#Home media|2]]}}
+| October 4, 2022<ref name="HomeMediaS2">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=June 16, 2022 |title='Star Trek: Picard' Season 2 Coming To Blu-ray, DVD And Steelbook In October |url=https://trekmovie.com/2022/06/16/star-trek-picard-season-2-coming-to-blu-ray-dvd-and-steelbook-in-october/ |url-status=live |archive-url=https://web.archive.org/web/20220616160300/https://trekmovie.com/2022/06/16/star-trek-picard-season-2-coming-to-blu-ray-dvd-and-steelbook-in-october/ |archive-date=June 16, 2022 |access-date=June 25, 2022 |website=[[TrekMovie.com]]}}</ref>
+| November 14, 2022<ref>{{Cite web |date=November 14, 2022 |title=Star Trek Picard Season 2 |url=https://www.amazon.co.uk/gp/product/B0BCQQBQSY/ |url-status=live |archive-url=https://web.archive.org/web/20230109024501/https://www.amazon.co.uk/gp/product/B0BCQQBQSY/ |archive-date=January 9, 2023 |access-date=November 14, 2022 |website=[[Amazon (company)|Amazon]]}}</ref>
+| December 7, 2022<ref>{{Cite web |date=December 7, 2022 |title=Star Trek: Picard – Season 2 |url=https://www.jbhifi.com.au/products/star-trek-picard-season-2-2022-blu-ray |url-status=live |archive-url=https://web.archive.org/web/20221212041443/https://www.jbhifi.com.au/products/star-trek-picard-season-2-2022-blu-ray |archive-date=December 12, 2022 |access-date=December 7, 2022 |website=[[JB Hi-Fi]]}}</ref>
+|-
+! {{nobold|[[Star Trek: Picard season 3#Home media|3]]}}
+| September 5, 2023<ref name="HomeMediaS3">{{Cite web |last=<!-- StarTrek.com staff --> |date=July 24, 2023 |title=Star Trek: Picard – The Final Season Sets Course for Blu-ray, DVD & Limited-Edition Blu-ray Steelbook Release |url=https://www.startrek.com/news/star-trek-picard-final-season-complete-series-legacy-collection |url-status=live |archive-url=https://web.archive.org/web/20240402104255/https://www.startrek.com/news/star-trek-picard-final-season-complete-series-legacy-collection |archive-date=April 2, 2024 |access-date=April 2, 2024 |website=[[StarTrek.com]]}}</ref>
+| November 20, 2023<ref name="HomeMediaS3" />
+| November 22, 2023<ref name="HomeMediaS3" />
+|}
+Each season received an individual release on DVD, Blu-ray, and Limited Edition Steelbook formats, featuring all of the seasons' episodes and relevant special features.<ref name="HomeMediaS1" /><ref name="HomeMediaS2" /><ref name="HomeMediaS3" /> On September 5, 2023, the same day that the third season was released on home media, a box set collecting all three seasons and more than seven hours of special features was released on DVD and Blu-ray in the U.S. This was followed by the "Picard Legacy Collection" on November 7, a 54-Disc Blu-ray box set that includes all three seasons of ''Picard'', all seven seasons of ''The Next Generation'', the four ''Next Generation'' films, the ''Wisdom of Picard'' novel, and other merchandise.<ref name="HomeMediaS3" />
+
+==Reception==
+===Viewership===
+A week after the series premiere, CBS said that ''Picard'' had set a new record for the total streams of a CBS All Access original series by its subscribers, with 115 percent more total streams than the previous record set by ''Star Trek: Discovery''. CBS also partly attributed the premiere of the series for the month of January 2020 breaking the service's record for the most new subscribers in a month, helped by the week of ''Picard''{{'}}s premiere being the second-most new subscribers in a single week for the service.<ref name="CBSViewershipJan2020" />
+
+===Critical response===
+<section begin=Response />{{Television critical response
+<includeonly>| series            = ''[[Star Trek: Picard#Critical response|Star Trek: Picard]]''</includeonly>
+
+| link1             = Star Trek: Picard season 1#Critical response
+| rotten_tomatoes1  = 86% (252 reviews)<ref name="PicardRTS1">{{Cite Rotten Tomatoes |id=star_trek_picard |type=tv |title=Star Trek: Picard |season=1 |access-date=January 7, 2026}}{{cbignore}}</ref>
+| metacritic1       = 76 (27 reviews)<ref name="PicardMCS1">{{Cite Metacritic |title=Star Trek: Picard |id=star-trek-picard |type=tv |season=1 |access-date=January 7, 2026}}{{cbignore}}</ref>
+
+| link2             = Star Trek: Picard season 2#Critical response
+| rotten_tomatoes2  = 85% (95 reviews)<ref name="PicardRTS2">{{Cite Rotten Tomatoes |id=star_trek_picard |type=tv |title=Star Trek: Picard |season=2 |access-date=January 7, 2026}}{{cbignore}}</ref>
+| metacritic2       = 69 (7 reviews)<ref name="PicardMCS2">{{Cite Metacritic |title=Star Trek: Picard |id=star-trek-picard |type=tv |season=2 |access-date=January 7, 2026}}{{cbignore}}</ref>
+
+| link3             = Star Trek: Picard season 3#Critical response
+| rotten_tomatoes3  = 97% (103 reviews)<ref name="PicardRTS3">{{Cite Rotten Tomatoes |id=star_trek_picard |type=tv |title=Star Trek: Picard |season=3 |access-date=January 7, 2026}}{{cbignore}}</ref>
+| metacritic3       = 83 (16 reviews)<ref name="PicardMCS3">{{Cite Metacritic |title=Star Trek: Picard |id=star-trek-picard |type=tv |season=3 |access-date=January 7, 2026}}{{cbignore}}</ref>
+}}<section end=Response />
+''Star Trek: Picard'' has an 89% approval rating on the [[review aggregator]] website [[Rotten Tomatoes]],<ref name="RT">{{Cite Rotten Tomatoes |id=star_trek_picard |type=tv |title=Star Trek: Picard |access-date=January 7, 2026}}{{cbignore}}</ref> while [[Metacritic]], which uses a weighted average, has assigned a score of 77 out of 100 based on reviews from 50 critics, indicating "generally favorable" reviews.<ref name="MC">{{Cite Metacritic |title=Star Trek: Picard |id=star-trek-picard |type=tv |access-date=January 7, 2026}}{{cbignore}}</ref><!-- Please don't include Rotten Tomatoes' audience scores per [[WP:USERGENERATED]].-->
+
+For the first season, Rotten Tomatoes reported 86% approval with an average rating of 7.55/10 based on 252 reviews. The website's critical consensus reads, "Anchored by the incomparable Patrick Stewart, ''Picard'' departs from standard Starfleet protocol with a slower, serialized story, but like all great ''Star Trek'' it tackles timely themes with grace and makes for an exciting push further into the final frontier."<ref name="PicardRTS1" /> Metacritic assigned a score of 76 out of 100 based on reviews from 27 critics, indicating "generally favorable" reviews.<ref name="PicardMCS1" /> 
+
+Rotten Tomatoes reported 85% approval for the second season, with an average rating of 7.95/10 based on 95 reviews. The website's critical consensus reads, "''Picard'' gets some backup from franchise fan favorites in a sophomore season that charts a course towards recapturing more of the classical ''Star Trek'' spirit and makes it so."<ref name="PicardRTS2" /> Metacritic assigned a score of 69 out of 100 based on reviews from 7 critics, indicating "generally favorable" reviews.<ref name="PicardMCS2" /> 
+
+For the third season, Rotten Tomatoes reported 97% approval with an average rating of 8.50/10 based on 103 reviews. The website's critical consensus reads, "Finally getting the band back together, ''Picard''{{'s}} final season boldly goes where the previous generation had gone before—and is all the better for it."<ref name="PicardRTS3" /> Metacritic assigned a score of 83 out of 100 based on reviews from 16 critics, indicating "universal acclaim".<ref name="PicardMCS3" />
+
+===Accolades===
+{| class="wikitable sortable" style="width:99%"
+|-
+! scope="col"| Year
+! scope="col"| Award
+! scope="col"| Category
+! scope="col"| Nominee(s)
+! scope="col"| Result
+! scope="col" class="unsortable"| {{Abbr|Ref.|References}}
+|-
+| rowspan="6" style="text-align:center;" | 2020
+| [[Dragon Awards]]
+| Best Science Fiction or Fantasy TV Series
+| ''Star Trek: Picard''
+| {{nom}}
+| style="text-align:center" | <ref>{{Cite web |date=September 8, 2020 |title=2020 Dragon Awards Winners |url=https://locusmag.com/2020/09/2020-dragon-awards-winners/ |url-status=live |archive-url=https://web.archive.org/web/20200911072446/https://locusmag.com/2020/09/2020-dragon-awards-winners/ |archive-date=September 11, 2020 |access-date=January 22, 2022 |website=[[Locus Online]]}}</ref>
+|-
+| rowspan="5" | [[72nd Primetime Creative Arts Emmy Awards|Primetime Creative Arts Emmy Awards]]
+| [[Primetime Emmy Award for Outstanding Hairstyling|Outstanding Period and/or Character Hairstyling]]
+| Maxine Morris, Maria Sandoval, Wendy Southard, Sallie Nicole Ciganovich, Ashleigh Childers, and Yesim Osman (for "[[Stardust City Rag]]")
+| {{nom}}
+| style="text-align:center" rowspan="5" | <ref>{{Cite web |last=<!-- Variety Staff --> |date=July 28, 2020 |title=Emmys 2020: List of Nominations |url=https://variety.com/2020/tv/news/emmys-2020-nominations-complete-list-1234715939/ |url-status=live |archive-url=https://web.archive.org/web/20200728153254/https://variety.com/2020/tv/news/emmys-2020-nominations-complete-list-1234715939/ |archive-date=July 28, 2020 |access-date=August 1, 2020 |website=[[Variety (magazine)|Variety]]}}</ref><ref>{{Cite web |last=Turchiano |first=Danielle |date=September 16, 2020 |title=Disney Plus and 'The Mandalorian' Win First Emmys on Night Three of Creative Arts Ceremonies (Full Winners List) |url=https://variety.com/2020/tv/awards/creative-arts-emmys-night-3-winners-1234769917/ |url-status=live |archive-url=https://web.archive.org/web/20200917013929/https://variety.com/2020/tv/awards/creative-arts-emmys-night-3-winners-1234769917/ |archive-date=September 17, 2020 |access-date=September 17, 2020 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+| [[Primetime Emmy Award for Outstanding Makeup (Non-Prosthetic)|Outstanding Period and/or Character Makeup (Non-Prosthetic)]]
+| Silvina Knight, Robin Beauchesne, David Williams, Peter De Oliveira, and Natalie Thimm (for "[[Stardust City Rag]]")
+| {{nom}}
+|-
+| [[Primetime Emmy Award for Outstanding Prosthetic Makeup for a Series, Limited Series, Movie or Special|Outstanding Prosthetic Makeup for a Series, Limited Series, Movie or Special]]
+| James Robert Mackinnon, Vincent Van Dyke, Richard Redlefsen, Alexei Dmit Riew, Neville Page, and Michael Ornelaz (for "[[Absolute Candor]]")
+| {{won}}
+|-
+| [[Primetime Emmy Award for Outstanding Sound Editing for a Comedy or Drama Series (One-Hour)|Outstanding Sound Editing for a Comedy or Drama Series (One Hour)]]
+| Matthew E. Taylor, Tim Farrell, Henry Cohen, Michael Schapiro, Sean Heissinger, Clay Weber, Moira Marquis, Stan Jones, Alyson Dee Moore, and Chris Moriana (for "[[Et in Arcadia Ego, Part 2]]")
+| {{nom}}
+|-
+| [[Primetime Emmy Award for Outstanding Sound Mixing for a Comedy or Drama Series (One-Hour)|Outstanding Sound Mixing for a Comedy or Drama Series (One Hour)]]
+| Peter J. Devlin, Todd M. Grace, Edward C. Carr III, and Michael Perfitt (for "[[Et in Arcadia Ego, Part 2]]")
+| {{nom}}
+|-
+| rowspan="11" style="text-align:center;" | 2021
+| [[23rd Costume Designers Guild Awards|Costume Designers Guild Awards]]
+| [[Costume Designers Guild Award for Excellence in Sci-Fi/Fantasy Television|Excellence in Sci-Fi/Fantasy Television]]
+| [[Christine Bieselin Clark]] (for "[[Absolute Candor]]")
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |title=Costume Designers Guild Awards Nominations |url=https://deadline.com/2021/03/costume-designers-guild-awards-nominations-2021-bridgerton-wonder-woman-1984-1234706288/ |url-status=live |archive-url=https://web.archive.org/web/20210304160136/https://deadline.com/2021/03/costume-designers-guild-awards-nominations-2021-bridgerton-wonder-woman-1984-1234706288/ |archive-date=March 4, 2021 |access-date=March 4, 2021 |website=[[Deadline Hollywood]]|date=March 4, 2021 }}</ref>
+|-
+| rowspan="2" | [[1st Critics' Choice Super Awards|Critics' Choice Super Awards]]
+| [[Critics' Choice Super Award for Best Science Fiction/Fantasy Series|Best Science Fiction/Fantasy Series, Limited Series or Made-For-TV Movie]]
+| ''Star Trek: Picard''
+| {{nom}}
+| style="text-align:center" rowspan="2" | <ref>{{Cite web |last=<!-- Critcs' Choice Super Awards Staff --> |date=November 19, 2020 |title=Critics' Choice Super Awards |url=http://criticschoice.com/critics-choice-super-awards/ |url-status=live |archive-url=https://web.archive.org/web/20201119232529/https://criticschoice.com/critics-choice-super-awards/ |archive-date=November 19, 2020 |access-date=November 19, 2020 |website=[[Critics' Choice Super Awards]]}}</ref>
+|-
+| [[Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series|Best Actor in a Science Fiction/Fantasy Series, Limited Series or Made-For-TV Movie]]
+| [[Patrick Stewart]]
+| {{won}}
+|-
+| [[Make-Up Artists and Hair Stylists Guild Awards 2020|Make-Up Artists and Hair Stylists Guild Awards]]
+| [[Make-Up Artists and Hair Stylists Guild Award for Best Special Make-Up Effects in Television and New Media Series|Best Special Make-Up Effects in a Television Series, Limited or Miniseries or New Media Series]]
+| James MacKinnon, Richard Redlefsen, Alexei Dmitriew and Vincent Van Dyke
+| {{nom}}
+| style="text-align:center" | <ref>{{Cite web |last=Giardina |first=Carolyn |date=February 18, 2021 |title='Bill & Ted Face the Music' Leads Make-Up Artists and Hair Stylists Guild Awards Nominations |url=https://www.hollywoodreporter.com/behind-screen/make-up-artists-and-hair-stylists-guild-awards-nominations-announced |url-status=live |archive-url=https://web.archive.org/web/20210218144748/https://www.hollywoodreporter.com/behind-screen/make-up-artists-and-hair-stylists-guild-awards-nominations-announced |archive-date=February 18, 2021 |access-date=February 25, 2021 |website=[[The Hollywood Reporter]]}}</ref>
+|-
+| rowspan="2" | [[Motion Picture Sound Editors|Motion Picture Sound Editors Awards]]
+| [[Golden Reel Award for Outstanding Achievement in Sound Editing – Dialogue and ADR for Episodic Long Form Broadcast Media|Outstanding Achievement in Sound Editing – Dialogue and ADR for Episodic Long Form Broadcast Media]]
+| Matthew E. Taylor and Sean Heissinger (for "[[The Impossible Box]]")
+| {{nom}}
+| style="text-align:center" rowspan="2"| <ref>{{Cite web |date=April 17, 2021 |title=2021 Golden Reel Award Winners |url=https://www.mpse.org/68thGRAWinners |url-status=live |archive-url=https://web.archive.org/web/20210418070426/https://www.mpse.org/68thGRAWinners |archive-date=April 18, 2021 |access-date=April 18, 2021 |website=[[Motion Picture Sound Editors]]}}</ref>
+|-
+| [[Golden Reel Award for Outstanding Achievement in Sound Editing – Sound Effects and Foley for Episodic Long Form Broadcast Media|Outstanding Achievement in Sound Editing – Sound Effects and Foley for Episodic Long Form Broadcast Media]]
+| Matthew E. Taylor, Tim Farrell, Harry Cohen, Michael Schapiro, Clay Weber, Darrin Mann, Alyson Dee Moore and Chris Moriana (for "[[Et in Arcadia Ego, Part 2]]")
+| {{won}}{{efn|Tied with ''[[The Queen's Gambit (miniseries)|The Queen's Gambit]]''.}}
+|-
+| [[52nd NAACP Image Awards|NAACP Image Awards]]
+| [[NAACP Image Award for Outstanding Directing in a Drama Series|Outstanding Directing in a Drama Series]]
+| [[Hanelle Culpepper]] (for "[[Remembrance (Star Trek: Picard)|Remembrance]]")
+| {{won}}
+| style="text-align:center" | <ref>{{Cite web |last=Del Rosario |first=Alexandra |date=February 2, 2021 |title=NAACP Image Awards Nominations: Netflix Tops List With 'Bridgerton', 'Ma Rainey's Black Bottom' & 'Da 5 Bloods' |url=https://deadline.com/2021/02/naacp-image-awards-nominations-2021-1234685220/ |url-status=live |archive-url=https://web.archive.org/web/20210202190038/https://deadline.com/2021/02/naacp-image-awards-nominations-2021-1234685220/ |archive-date=February 2, 2021 |access-date=February 3, 2021 |website=[[Deadline Hollywood]]}}</ref>
+|-
+| rowspan="4" | [[46th Saturn Awards|Saturn Awards]]
+| [[Saturn Award for Best Science Fiction Television Series|Best Science Fiction Television Series]]
+| ''Star Trek: Picard''
+| {{nom}}
+| rowspan="4" style="text-align:center" | <ref>{{Cite web |last=Hipes |first=Patrick |date=March 4, 2021 |title=Saturn Awards Nominations: 'Star Wars: Rise Of Skywalker', 'Tenet', 'Walking Dead', 'Outlander' Lead List |url=https://deadline.com/2021/03/saturn-awards-nominations-2021-nominees-list-1234706492/ |url-status=live |archive-url=https://web.archive.org/web/20210304182742/https://deadline.com/2021/03/saturn-awards-nominations-2021-nominees-list-1234706492/ |archive-date=March 4, 2021 |access-date=January 22, 2022 |website=[[Deadline Hollywood]]}}</ref><ref>{{Cite web |last=Tartaglione |first=Nancy |date=October 27, 2021 |title=Saturn Awards Winners: 'Star Wars: The Rise Of Skywalker' Leads With Five Prizes – Full List |url=https://deadline.com/2021/10/saturn-awards-winners-2021-full-list-star-wars-the-rise-of-skywalker-once-upon-a-time-in-hollywood-knives-out-star-trek-1234863222/ |url-status=live |archive-url=https://web.archive.org/web/20211027080530/https://deadline.com/2021/10/saturn-awards-winners-2021-full-list-star-wars-the-rise-of-skywalker-once-upon-a-time-in-hollywood-knives-out-star-trek-1234863222/ |archive-date=October 27, 2021 |access-date=January 22, 2022 |website=[[Deadline Hollywood]]}}</ref>
+|-
+| [[Saturn Award for Best Actor on Television|Best Actor on Television]]
+| [[Patrick Stewart]]
+| {{won}}
+|-
+| [[Saturn Award for Best Performance by a Younger Actor in a Television Series|Best Performance by a Younger Actor in a Television Series]]
+| [[Isa Briones]]
+| {{nom}}
+|-
+| [[Saturn Award for Best Guest Starring Role on Television|Best Guest Starring Role on Television]]
+| [[Jeri Ryan]]
+| {{nom}}
+|-
+| rowspan="7" style="text-align:center;" | 2022
+| [[Black Reel Awards of 2022|Black Reel Awards]]
+| [[Black Reel Award for Outstanding Guest Actress, Drama Series|Outstanding Guest Actress, Drama Series]]
+| [[Whoopi Goldberg]]
+| {{nom}}
+| style="text-align:center" | <ref>{{Cite web |last=Complex |first=Valerie |date=June 16, 2022 |title=6th Annual Black Reel Television Awards Nominations Announced |url=https://deadline.com/2022/06/6th-annual-black-reel-television-awards-1235047279/ |url-status=live |archive-url=https://web.archive.org/web/20220616232939/https://deadline.com/2022/06/6th-annual-black-reel-television-awards-1235047279/ |archive-date=June 16, 2022 |access-date=July 12, 2022 |website=[[Deadline Hollywood]]}}</ref><ref>{{Cite web |last=Tinoco |first=Armando |date=August 15, 2022 |title=Black Reel TV Awards: Quinta Brunson & 'Abbott Elementary' Lead Winners List |url=https://deadline.com/2022/08/black-reel-tv-awards-winners-list-1235091895/ |url-status=live |archive-url=https://web.archive.org/web/20220815021927/https://deadline.com/2022/08/black-reel-tv-awards-winners-list-1235091895/ |archive-date=August 15, 2022 |access-date=December 14, 2022 |website=[[Deadline Hollywood]]}}</ref>
+|-
+| [[Imagen Awards]]
+| Best Supporting Actor – Drama (Television)
+| [[Santiago Cabrera]]
+| {{nom}}
+| style="text-align:center" | <ref>{{Cite web |last=Nordyke |first=Kimberly |date=October 3, 2022 |title=Imagen Awards: 'Encanto,' 'Love, Victor' Top Winners List |url=https://www.hollywoodreporter.com/movies/movie-news/imagen-awards-encanto-love-victor-full-winners-list-1235231576/ |url-status=live |archive-url=https://web.archive.org/web/20221003020237/https://www.hollywoodreporter.com/movies/movie-news/imagen-awards-encanto-love-victor-full-winners-list-1235231576/ |archive-date=October 3, 2022 |access-date=December 14, 2022 |website=[[The Hollywood Reporter]]}}</ref>
+|-
+| rowspan="4" | [[74th Primetime Creative Arts Emmy Awards|Primetime Creative Arts Emmy Awards]]
+| [[Primetime Emmy Award for Outstanding Fantasy/Sci-Fi Costumes|Outstanding Fantasy/Sci-Fi Costumes]]
+| Christine Bieselin Clark, Michell Ray Kenney, and Allison Agler (for "[[Penance (Star Trek: Picard)|Penance]]")
+| {{nom}}
+| rowspan="4" style="text-align:center" | <ref>{{Cite web |last1=Andreeva |first1=Nellie |last2=Hipes |first2=Patrick |date=July 12, 2022 |title=Emmy Nominations: The Complete List |url=https://deadline.com/2022/07/2022-emmy-nominations-list-1235062260/ |url-status=live |archive-url=https://web.archive.org/web/20220712154823/https://deadline.com/2022/07/2022-emmy-nominations-list-1235062260/ |archive-date=July 12, 2022 |access-date=July 12, 2022 |website=[[Deadline Hollywood]]}}</ref>
+|-
+| [[Primetime Emmy Award for Outstanding Makeup (Non-Prosthetic)|Outstanding Period And/Or Character Makeup (Non-Prosthetic)]]
+| Silvina Knight, Tanya Cookingham, Peter De Oliveira, Allyson Carey, and Hanny Eisen (for "[[Hide and Seek (Star Trek: Picard)|Hide and Seek]]")
+| {{nom}}
+|-
+| [[Primetime Emmy Award for Outstanding Prosthetic Makeup|Outstanding Prosthetic Makeup]]
+| James Mackinnon, Vincent Van Dyke, Kevin Kirkpatrick, Hugo Villasenor, Bianca Appice, Neville Page, Toryn Reed, and Ralis Kahn (for "[[Hide and Seek (Star Trek: Picard)|Hide and Seek]]")
+| {{nom}}
+|-
+| [[Primetime Emmy Award for Outstanding Sound Editing for a Comedy or Drama Series (One-Hour)|Outstanding Sound Editing for a Comedy or Drama Series (One Hour)]]
+| Matthew E. Taylor, Michael Schapiro, Sean Hessinger, Alex Pugh, Clay Weber, John Sanacore, Ben Schorr, Katherine Harper, and Ginger Geary (for "[[Penance (Star Trek: Picard)|Penance]]")
+| {{nom}}
+|-
+| [[Set Decorators Society of America Awards 2021|Set Decorators Society of America Awards]]
+| Best Achievement in Décor/Design of a One Hour Fantasy or Science Fiction Series
+| Timothy Stepeck and David Blass
+| {{nom}}
+| style="text-align:center" | <ref>{{Cite web |last=<!-- Staff --> |date=June 15, 2022 |title=Set Decorators Announce Television Nominees for SDSA Awards, Where Lizzo Will Take on Harry Potter |url=https://www.btlnews.com/news/sdsa-tv-nominations-2021-lizzo-harry-potter/ |url-status=live |archive-url=https://web.archive.org/web/20220615214922/https://www.btlnews.com/news/sdsa-tv-nominations-2021-lizzo-harry-potter/ |archive-date=June 15, 2022 |access-date=June 19, 2022 |website=Below the Line}}</ref>
+|-
+| rowspan="10" style="text-align:center;" | 2023
+| rowspan="7" | [[3rd Astra TV Awards|Astra TV Awards]]
+| Best Streaming Drama Series
+| ''Star Trek: Picard''
+| {{nom}}
+| rowspan="7" style="text-align:center;" | <ref>{{Cite web |last=Moye |first=Clarence |date=July 11, 2023 |title=2023 Hollywood Critics Association TV Awards: 'Yellowjackets,' 'The Boys' Lead All Nominees with 14 Nominations |url=https://www.awardsdaily.com/2023/07/11/2023-hollywood-critics-association-tv-awards-yellowjackets-the-boys-lead-all-nominees-with-14-nominations/ |url-status=live |archive-url=https://web.archive.org/web/20230711204251/https://www.awardsdaily.com/2023/07/11/2023-hollywood-critics-association-tv-awards-yellowjackets-the-boys-lead-all-nominees-with-14-nominations/ |archive-date=July 11, 2023 |access-date=July 11, 2023 |website=Awards Daily}}</ref><ref>{{Cite web |last=Schneider |first=Michael |date=January 8, 2024 |title='The Boys,' 'Succession' Land Most Honors at Astra TV Awards (Full Winners List) |url=https://variety.com/2024/tv/news/the-boys-succession-astra-tv-awards-winners-1235865738/ |url-status=live |archive-url=https://web.archive.org/web/20240109041536/https://variety.com/2024/tv/news/the-boys-succession-astra-tv-awards-winners-1235865738/ |archive-date=January 9, 2024 |access-date=January 9, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+| Best Actor in a Streaming Drama Series
+| [[Patrick Stewart]]
+| {{nom}}
+|-
+| Best Supporting Actor in a Streaming Drama Series
+| [[Brent Spiner]]
+| {{nom}}
+|-
+| Best Supporting Actress in a Streaming Drama Series
+| [[Jeri Ryan]]
+| {{won}}
+|-
+| Best Writing in a Streaming Drama Series
+| [[Terry Matalas]] (for "[[The Last Generation (Star Trek: Picard)|The Last Generation]]")
+| {{won}}
+|-
+| Best Directing in a Streaming Drama Series
+| [[Terry Matalas]] (for "[[The Last Generation (Star Trek: Picard)|The Last Generation]]")
+| {{nom}}
+|-
+| Best Guest Actress in a Drama Series
+| [[Michelle Forbes]]
+| {{nom}}
+|-
+| [[Hollywood Professional Association Awards]]
+| [[HPA Award for Outstanding Sound – Television|Outstanding Sound — Episode or Non-Theatrical Feature]]
+| Matthew E. Taylor, Michael Schapiro, Todd Grace, Ed Carr III, and Ian Shedd (for "[[The Last Generation (Star Trek: Picard)|The Last Generation]]")
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |last=Giardina |first=Carolyn |date=November 29, 2023 |title='Oppenheimer' Tops HPA Awards |url=https://www.hollywoodreporter.com/movies/movie-news/oppenheimer-sphere-hpa-awards-winners-list-1235679634/ |url-status=live |archive-url=https://web.archive.org/web/20231129063434/https://www.hollywoodreporter.com/movies/movie-news/oppenheimer-sphere-hpa-awards-winners-list-1235679634/ |archive-date=November 29, 2023 |access-date=December 1, 2023 |website=[[The Hollywood Reporter]]}}</ref>
+|-
+| rowspan="2" | [[75th Primetime Creative Arts Emmy Awards|Primetime Creative Arts Emmy Awards]]
+| [[Primetime Emmy Award for Outstanding Makeup (Non-Prosthetic)|Outstanding Contemporary Makeup (Non-Prosthetic)]]
+| Silvina Knight, Tanya Cookingham, Allyson Carey, Peter De Oliveira, Hanny Eisen, and Kim Ayers (for "[[Võx]]")
+| {{nom}}
+| rowspan="2" style="text-align:center;"| <ref>{{Cite web |last1=Rice |first1=Lynette |last2=Hipes |first2=Patrick |date=July 12, 2023 |title=Emmy Nominations: The Complete List |url=https://deadline.com/2023/07/2023-emmy-nominations-list-1235434253/ |url-status=live |archive-url=https://web.archive.org/web/20230712194950/https://deadline.com/2023/07/2023-emmy-nominations-list-1235434253/ |archive-date=July 12, 2023 |access-date=July 12, 2023 |website=[[Deadline Hollywood]]}}</ref>
+|-
+| [[Primetime Emmy Award for Outstanding Prosthetic Makeup|Outstanding Prosthetic Makeup]]
+| James Mackinnon, Hugo Villasenor, Bianca Appice, Kevin Wasner, Afton Storton, Kevin Haney, Neville Page, and Vincent Van Dyke (for "[[The Last Generation (Star Trek: Picard)|The Last Generation]]")
+| {{nom}}
+|-
+| rowspan="19" style="text-align:center;" | 2024
+| rowspan="5" | [[4th Critics' Choice Super Awards|Critics' Choice Super Awards]]
+| [[Critics' Choice Super Award for Best Science Fiction/Fantasy Series|Best Science Fiction/Fantasy Series, Limited Series or Made-For-TV Movie]]
+| ''Star Trek: Picard''
+| {{nom}}
+| style="text-align:center" rowspan="5" | <ref>{{Cite web |last=Vincent |first=Maxance |date=March 7, 2024 |title=Nominations for the 4th Annual Critics Choice Super Awards Are Announced! |url=https://awardsradar.com/2024/03/07/critics-choice-super-awards-nominees/ |url-status=live |archive-url=https://web.archive.org/web/20240308075546/https://awardsradar.com/2024/03/07/critics-choice-super-awards-nominees/ |archive-date=March 8, 2024 |access-date=March 8, 2024 |website=Awards Radar}}</ref>
+|-
+| rowspan="2" | [[Critics' Choice Super Award for Best Actor in a Science Fiction/Fantasy Series|Best Actor in a Science Fiction/Fantasy Series, Limited Series or Made-For-TV Movie]]
+| [[Todd Stashwick]]
+| {{nom}}
+|-
+| [[Patrick Stewart]]
+| {{nom}}
+|-
+| [[Critics' Choice Super Award for Best Actress in a Science Fiction/Fantasy Series|Best Actress in a Science Fiction/Fantasy Series, Limited Series or Made-For-TV Movie]]
+| [[Jeri Ryan]]
+| {{nom}}
+|-
+| [[Critics' Choice Super Award for Best Villain in a Series|Best Villain in a Series, Limited Series or Made-For-TV Movie]]
+| [[Amanda Plummer]]
+| {{nom}}
+|-
+| [[Golden Reel Awards 2023|Golden Reel Awards]]
+| [[Golden Reel Award for Outstanding Achievement in Sound Editing – Series 1 Hour – Effects / Foley|Outstanding Achievement in Sound Editing – Broadcast Long Form Effects and Foley]]
+| Matthew E. Taylor, Michael Schapiro, Harry Cohen, Alex Pugh, Deron Street, John Sanacore, Clay Weber, and Rick Owens (for "[[The Last Generation (Star Trek: Picard)|The Last Generation]]")
+| {{nom}}
+| style="text-align:center" | <ref>{{Cite web |last=Giardina |first=Carolyn |date=March 3, 2024 |title='Oppenheimer' Wins Big at Sound Editors' Golden Reel Awards |url=https://variety.com/2024/artisans/awards/mpse-sound-editors-golden-reel-awards-2024-winners-list-1235924741/ |url-status=live |archive-url=https://web.archive.org/web/20240304051126/https://variety.com/2024/artisans/awards/mpse-sound-editors-golden-reel-awards-2024-winners-list-1235924741/ |archive-date=March 4, 2024 |access-date=March 4, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+| rowspan="2" | [[ICG Publicists Awards]]
+| Maxwell Weinberg Award for Television Publicity Campaign
+| ''Star Trek: Picard''
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |last1=Tangcay |first1=Jazz |last2=Giardina |first2=Carolyn |date=March 8, 2024 |title='Barbie' and 'Ahsoka' Take Home Top Honors at ICG Publicists Awards |url=https://variety.com/2024/artisans/news/icg-publicist-awards-2024-full-winners-list-1235934993/ |url-status=live |archive-url=https://web.archive.org/web/20240308215938/https://variety.com/2024/artisans/news/icg-publicist-awards-2024-full-winners-list-1235934993/ |archive-date=March 8, 2024 |access-date=March 11, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+| Television Showperson of the Year
+| [[Patrick Stewart]]
+| {{won}}
+| style="text-align:center;" | <ref>{{Cite web |last=Rice |first=Lynette |date=February 20, 2024 |title=Patrick Stewart To Receive Television Showperson Of Year Award From ICG Publicists |url=https://deadline.com/2024/02/patrick-stewart-2024-television-showperson-of-year-award-icg-publicists-1235831799/ |url-status=live |archive-url=https://web.archive.org/web/20240220203444/https://deadline.com/2024/02/patrick-stewart-2024-television-showperson-of-year-award-icg-publicists-1235831799/ |archive-date=February 20, 2024 |access-date=February 20, 2024 |website=[[Deadline Hollywood]]}}</ref>
+|-
+| rowspan="2" | [[International Film Music Critics Association Awards]]
+| Composition of the Year
+| "Leaving Spacedock" (music by [[Stephen Barton]] and [[Frederik Wiedmann]])
+| {{nom}}
+| rowspan="2" style="text-align:center" | <ref>{{Cite web |date=February 8, 2024 |title=IFMCA Nominations 2023 |url=https://moviemusicuk.us/2024/02/08/ifmca-nominations-2023/ |url-status=live |archive-url=https://web.archive.org/web/20240209001441/https://moviemusicuk.us/2024/02/08/ifmca-nominations-2023/ |archive-date=February 9, 2024 |access-date=February 9, 2024 |website=Movie Music UK}}</ref>
+|-
+| Best Original Score for Television
+| ''Star Trek: Picard'' (music by [[Stephen Barton]] and [[Frederik Wiedmann]])
+| {{nom}}
+|-
+| [[Make-Up Artists and Hair Stylists Guild Awards 2023|Make-Up Artists and Hair Stylists Guild Awards]]
+| [[Make-Up Artists and Hair Stylists Guild Award for Best Special Make-Up Effects in Television and New Media Series|Best Special Make-Up Effects in a Television Series, Limited or Miniseries or New Media Series]]
+| James MacKinnon, Hugo Villasenor, Bianca Appice, and Vincent Van Dyke
+| {{nom}}
+| style="text-align:center" | <ref>{{Cite web |last=Tangcay |first=Jazz |date=February 18, 2024 |title='Maestro' and 'Saltburn' Lead 2024 Make-Up Artists and Hair Stylists Awards |url=https://variety.com/2024/awards/awards/make-up-artists-hair-stylists-awards-2024-full-winners-list-1235914423/ |url-status=live |archive-url=https://web.archive.org/web/20240219063604/https://variety.com/2024/awards/awards/make-up-artists-hair-stylists-awards-2024-full-winners-list-1235914423/ |archive-date=February 19, 2024 |access-date=February 18, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+|-
+| rowspan="7" | [[51st Saturn Awards|Saturn Awards]]
+| [[Saturn Award for Best Science Fiction Television Series|Best Science Fiction Television Series]]
+| ''Star Trek: Picard''
+| {{won}}
+| rowspan="7" style="text-align:center;" | <ref>{{Cite web |last=Hipes |first=Patrick |date=December 6, 2023 |title='Avatar: The Way Of Water', 'Oppenheimer', 'Star Trek' Series Lead Nominations For Genre-Focused Saturn Awards |url=https://deadline.com/2023/12/saturn-awards-nominations-list-movies-tv-1235654052/ |url-status=live |archive-url=https://web.archive.org/web/20231206185605/https://deadline.com/2023/12/saturn-awards-nominations-list-movies-tv-1235654052/ |archive-date=December 6, 2023 |access-date=December 6, 2023 |website=[[Deadline Hollywood]]}}</ref><ref>{{Cite web |last=Hipes |first=Patrick |date=February 5, 2024 |title='Avatar: The Way Of Water', 'Oppenheimer', 'Star Trek: Picard' Among Winners At Saturn Awards |url=https://deadline.com/2024/02/2024-saturn-awards-winners-list-1235815080/ |url-status=live |archive-url=https://web.archive.org/web/20240205173200/https://deadline.com/2024/02/2024-saturn-awards-winners-list-1235815080/ |archive-date=February 5, 2024 |access-date=February 6, 2024 |website=[[Deadline Hollywood]]}}</ref>
+|-
+| [[Saturn Award for Best Actor on Television|Best Actor in a Television Series]]
+| [[Patrick Stewart]]
+| {{won}}
+|-
+| rowspan="3" | [[Saturn Award for Best Supporting Actor on Television|Best Supporting Actor in a Television Series]]
+| [[Jonathan Frakes]]
+| {{won}}
+|-
+| [[Ed Speleers]]
+| {{nom}}
+|-
+| [[Todd Stashwick]]
+| {{nom}}
+|-
+| [[Saturn Award for Best Supporting Actress on Television|Best Supporting Actress in a Television Series]]
+| [[Jeri Ryan]]
+| {{won}}
+|-
+| [[Saturn Award for Best Guest-Starring Performance in a Network or Cable Television Series|Best Guest Star in a Television Series]]
+| [[Amanda Plummer]]
+| {{nom}}
+|-
+| [[76th Writers Guild of America Awards|Writers Guild of America Awards]]
+| [[Writers Guild of America Award for Television: Episodic Drama|Episodic Drama]]
+| [[Terry Matalas]] (for "[[The Last Generation (Star Trek: Picard)|The Last Generation]]")
+| {{nom}}
+| style="text-align:center;" | <ref>{{Cite web |last=Pedersen |first=Erik |date=February 21, 2024 |title=Strike-Delayed Writers Guild Awards Nominations Revealed |url=https://deadline.com/2024/02/wga-awards-2024-nominations-list-1235833003/ |url-status=live |archive-url=https://web.archive.org/web/20240221203020/https://deadline.com/2024/02/wga-awards-2024-nominations-list-1235833003/ |archive-date=February 21, 2024 |access-date=February 21, 2024 |website=[[Deadline Hollywood]]}}</ref>
+|}
+
+==Tie-in media==
+===Publishing===
+In September 2019, CBS announced a novel written by frequent ''Star Trek'' author [[Una McCormack]] to be published by [[Simon & Schuster]] in February 2020. Titled ''The Last Best Hope'', the novel introduces several characters from the first season and leads directly into its events.<ref name="FirstPublishingTieIns" /> A three-issue comic book titled ''Star Trek: Picard – Countdown'' was also set to be released beginning that November by [[IDW Publishing]]. Written by Mike Johnson and ''Picard'' supervising producer Kirsten Beyer,<ref name="FirstPublishingTieIns" /> the comic is set in 2385, and depicts Admiral Picard's actions during the evacuation of Romulus.<ref name="CountdownSR" /> A second novel, ''Dark Veil'' by [[James Swallow]], was published in January 2021 and follows Riker and Troi aboard the USS ''Titan'' a year after Picard retires from Starfleet.<ref name="DarkVeil" /> ''Rogue Elements'' by [[John Jackson Miller]] was released in August 2021 and tells the backstory of Cristóbal Rios.<ref name="RogueElements" /> 
+
+Another three-issue comic by Johnson and Beyer, ''Star Trek: Picard – Stargazer'', is set between the second and third seasons. Published by IDW beginning in August 2022, it features art by Angel Hernandez and tells a story in which Picard returns to helm the USS ''Stargazer''.<ref name="StargazerComic" /> McCormack's second ''Picard'' novel, ''Second Self'', centers on Raffi Musiker between the first and second seasons.<ref name="SecondSelf" /> It was released in September 2022.<ref name="SecondSelfRelease" />
+
+===Aftershows===
+In January 2020, CBS All Access announced that ''The Next Generation'' actor [[Wil Wheaton]] would host a new season of the ''Star Trek'' [[aftershow]] ''[[The Ready Room]]'', to stream after the release of each ''Picard'' episode. Wheaton replaced Naomi Kyle, who hosted the series for [[Star Trek: Discovery#The Ready Room|its first run]] after episodes of ''Discovery''{{'s}} second season.<ref name="ReadyRoom2" /> After each episode of the first season, ''[[Deadline Hollywood]]'' released an episode of a weekly aftershow podcast titled ''Star Trek: Picard Podcast''. Hosted by ''Deadline''{{'}}s senior editor Dominic Patten and genre editor Geoff Boucher, each episode of the podcast features interviews with the series' cast and creative team.<ref name="OfficialPodcast" />
+
+===Audio drama===
+Simon & Schuster announced an audio-exclusive story, titled ''No Man's Land'', in January 2022. Written by Kirsten Beyer and Mike Johnson, the story is set after the series' first-season finale and follows the characters Raffi and Seven of Nine, with Michelle Hurd and Jeri Ryan reprising their respective roles from the series. [[Fred Tatasciore]], [[John Kassir]], and John Cutmore-Scott also star in the drama, which was released on February 22, 2022.<ref name="AudioDrama" />
+
+==Spin-offs==
+===''Star Trek: Short Treks''===
+{{main|Star Trek: Short Treks{{!}}''Star Trek: Short Treks''}}
+When the ''Discovery'' companion series ''Star Trek: Short Treks'' was being released in December 2018, [[CBS]] chief creative officer [[David Nevins (television producer)|David Nevins]] said more shorts would be released before ''Picard''.<ref name="NevinsDec2018" /> In February 2019, Kurtzman said future shorts could tie-into series other than ''Discovery''.<ref name="KurtzmanFeb2019" /> At the 2019 San Diego Comic-Con, Kurtzman announced that the second group of ''Short Treks'' would include a teaser for ''Picard'' set 15 years before the start of the series.<ref name="SDCC2019Kurtzman" /> Titled "[[Children of Mars (Star Trek: Short Treks)|Children of Mars]]", the short was released on January 9, 2020, and depicts the synthetic attack on Mars from the first season's backstory. This is told from the perspective of two school children.<ref name="ShortTreksSeason2" /><ref name="ChildrenOfMarsReview" />
+
+===Potential film continuation===
+Stewart said in November 2022 that he would like to make another ''Star Trek'' film with the cast of ''The Next Generation''.<ref name="NYCC2022Syfy" /> He reiterated this wish in February 2023, praising the ending of ''Picard'' but feeling there were questions left unanswered and saying "it might be a good idea to look at Jean-Luc Picard one more time in a different atmosphere, and then wrap him up with certainty."<ref name="FrakesFeb2023" /> That April, Paramount+ announced that the franchise was expanding into television films with ''[[Star Trek: Section 31]]''.<ref name="S31FilmAnnouncement" /> In June, Stewart said he still thought a film would be an appropriate way to end his time as Picard, but there had been "no eager response" from the studio about the idea and he had been asked to stop talking about it.<ref name="StewartJun2023" /> In his memoir ''Making It So'' which was released later that year, Stewart said he was "gently pushing" Paramount to make a ''Picard'' film and had discussed the idea with Frakes, Burton, and Spiner. He said they were all open to reprising their roles in the film and Frakes was his personal first choice to direct.<ref name="StewartSep2023" /> In January 2024, Stewart said he had just been told that a ''Star Trek'' film was being written for him to star in and he should expect to receive the script in the next week or so.<ref name="StewartJan2024" /> The next month, Matalas said he was open to making a television film that could serve as a [[backdoor pilot]] for his proposed ''Star Trek: Legacy'' spin-off series, as long as he could hire the cast and crew that he wanted.<ref name="MatalasFeb2024" /> By the end of March, Kurtzman was considering a follow-up to ''Picard'' as one of the next ''Star Trek'' television films if ''Section 31'' was successful.<ref name="VarietyMar2024" /> In August 2025, new Paramount+ executive Cindy Holland said television films made for streaming were not a priority for her.<ref name="HollandAug2025" /> Stewart died in October 2026.<ref name="StewartDeath" />
+
+===Potential series continuation===
+Goldsman and Matalas stated in January 2022 that elements of the series could be explored more in a spin-off series, with Matalas describing ''Picard''{{'s}} 25th century setting as the "present day of ''Star Trek''... what's going on in that particular world is very important to me".<ref name="SFXJan2022" /> By that May, some fans had begun championing the idea of a spin-off series featuring Ryan as Seven of Nine and Hurd as Raffi. Matalas said he was "not just supporting, [but] spearheading" the idea, which both actresses also expressed interest in.<ref name="May2022TMUpdates" /> In November, Frakes said ''Picard'' was "ripe for a continuation of some version of what we've established in the show. Not more ''Picard'', but certainly, ''Next Gen'' is alive and well." McFadden added that the ''Next Generation'' cast were excited to continue in their roles after the third season.<ref name="DoGNov2022" /> In January 2023, Kurtzman said it was possible for the series to continue beyond its third season.<ref name="TCAJan2023" /> The next month, Matalas said the third season of ''Picard'' would feel like "the final voyage" of the ''Next Generation''{{'s}} main cast, but a "Next, Next Generation" series could continue the story and include "legacy characters" from ''The Next Generation'', ''Voyager'', and ''Deep Space Nine''. He said a spin-off series was not in development but he would love to be involved if it ever was, and suggested the possible title ''Star Trek: Legacy''.<ref name="MatalasS3Trailer" />
+
+In March 2023, Ryan shared a fan petition calling for a ''Star Trek: Legacy'' series to be made, similar to an earlier fan petition that led to the development of ''[[Star Trek: Strange New Worlds]]''. However, the spin-off was considered unlikely to be ordered in the near future due to Paramount+'s recent cost-cutting measures and the fact that multiple ''Star Trek'' series were already in development.<ref name="BurtonMar2023" /> Matalas confirmed in April that this was the situation, but he had still been discussing his ideas for the spin-off with Kurtzman who added, "We've heard the fans loud and clear. There's obviously more story to tell. So, we'll see."<ref name="Apr2023TMUpdates" /> After ''Picard'' ended, Matalas confirmed that he envisioned ''Star Trek: Legacy'' as following the crew of the [[USS Enterprise (NCC-1701-G)|USS ''Enterprise''-G]] who would be led by Captain Seven of Nine and include Raffi, Speleer's Jack Crusher, [[Ashlei Sharpe Chestnut]]'s Sidney La Forge, and [[Mica Burton]]'s Alandra La Forge.<ref name="MatalasApr2023Collider" /> Stewart said he was open to making guest appearances as Picard alongside Speleers.<ref name="StewartApr2023Variety" /> Matalas said Worf's son [[Alexander Rozhenko]] from ''The Next Generation'' and ''Deep Space Nine'' would appear in the potential spin-off series,<ref name="MatalasAlexander" /> and he wanted [[Todd Stashwick]], who portrayed Captain Liam Shaw in the third season of ''Picard'', to return despite his character's death. He said Stashwick's return would be as "a Shaw character".<ref name="MatalasApr2023Shaw" />
+
+Goldsman stated in June 2023 that fan appetite for ''Star Trek: Legacy'' was undeniable and he had signed the petition asking Paramount to make the series;<ref name="GoldsmanJun2023" /> the petition was approaching 60,000 signatures at that point, nearly doubling the amount received by the ''Strange New Worlds'' petition.<ref name="GoldsmanJun2023TM" /> By October, fans had started a letter-writing campaign, "Letters 4 Legacy", that called for the spin-off to be made.<ref name="Letters4Legacy" /> In January 2024, Hurd expressed her hope that work could begin on the series following ''Section 31'' and ''[[Star Trek: Starfleet Academy]]''.<ref name="StashwickHurdFeb2024" /><ref name="HurdJan2024" /> Kurtzman said at the start of April that he would have green-lighted ''Star Trek: Legacy'' by then if he could, but the decision was "beyond [his] paygrade".<ref name="KurtzmanApr2024DoG" /> In August 2025, Matalas said he had written 30 pages for the pilot during a moment of inspiration, and said his plans involved the [[Klingon Empire]]. He explained that his plan to bring back Stashwick was for an Emergency Engineering Hologram aboard the ''Enterprise'' that is based on Shaw and is "pissed off" that the ship has been renamed from the ''Titan''. By that time, the petition for the spin-off to be made had passed 65,000 signatures and the ongoing Letters 4 Legacy campaign had seen thousands of fan letters be sent to Paramount asking for the series.<ref name="MatalasAug2025" />
+
+In February 2026, [[IDW Publishing]] was revealed to be relaunching its flagship [[Star Trek (IDW Publishing)|''Star Trek'' comic book]] that October as part of celebrations for the 60th anniversary of ''Star Trek'', with [[Christopher Cantwell (writer)|Christopher Cantwell]] writing and art by Dennis Menheere. The new story follows Captain Seven and the ''Enterprise''-G following the events of ''Picard'' as they investigate a mysterious power outside the known regions of space. James Whitbrook at ''[[Gizmodo]]'' said the comic was capitalizing on fan demand for further stories about those characters during this time period. A separate new comic, ''Star Trek: Zero Point'' by [[Charlie Jane Anders]], follows Raffi as she captains her own ship at the same time as Seven leads the ''Enterprise''-G in the main comic. ''Zero Point'' is about the Federation using a new predictive [[AI]] to stop potential threats before they happen.<ref name="IDWFeb2026" />
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist|refs=
+
+<!-- PREMISE -->
+
+<ref name="20YearsLater">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=January 3, 2019 |title=Alex Kurtzman Talks Canon And Patrick Stewart's Influence On Star Trek Picard Show |url=https://trekmovie.com/2019/01/03/alex-kurtzman-talks-canon-and-patrick-stewarts-influence-on-star-trek-picard-show/ |url-status=live |archive-url=https://web.archive.org/web/20190324091108/https://trekmovie.com/2019/01/03/alex-kurtzman-talks-canon-and-patrick-stewarts-influence-on-star-trek-picard-show/ |archive-date=March 24, 2019 |access-date=March 24, 2019 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="AfterRomulus">{{Cite web |last1=Couch |first1=Aaron |last2=Goldberg |first2=Lesley |date=January 8, 2019 |title='Star Trek' Boss: Picard Leads "Radically Altered" Life in CBS All Access Series |url=https://www.hollywoodreporter.com/live-feed/star-trek-patrick-stewarts-picard-series-reveals-new-details-1174452 |url-status=live |archive-url=https://web.archive.org/web/20190109034808/https://www.hollywoodreporter.com/live-feed/star-trek-patrick-stewarts-picard-series-reveals-new-details-1174452 |archive-date=January 9, 2019 |access-date=March 24, 2019 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="Frakes">{{Cite web |last=Pascale |first=Anthony |date=April 15, 2019 |title=Interview: Jonathan Frakes Talks "Ambitious" Picard Show And 'Star Trek: Discovery' Growing Its Beard |url=https://trekmovie.com/2019/04/15/interview-jonathan-frakes-talks-ambitious-picard-show-and-star-trek-discovery-growing-its-beard/ |url-status=live |archive-url=https://web.archive.org/web/20190416092348/https://trekmovie.com/2019/04/15/interview-jonathan-frakes-talks-ambitious-picard-show-and-star-trek-discovery-growing-its-beard/ |archive-date=April 16, 2019 |access-date=April 16, 2019 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="Season2Synopsis">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=January 21, 2022 |title=New 'Star Trek: Picard' Season 2 Trailer Reveals First Look At Some Familiar Faces |url=https://trekmovie.com/2022/01/21/new-star-trek-picard-season-2-trailer-reveals-first-look-at-some-familiar-faces/ |url-status=live |archive-url=https://web.archive.org/web/20220122032510/https://trekmovie.com/2022/01/21/new-star-trek-picard-season-2-trailer-reveals-first-look-at-some-familiar-faces/ |archive-date=January 22, 2022 |access-date=January 22, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="201TrekCoreSynopsis">{{Cite web |last=<!-- TrekCore Staff --> |date=February 28, 2022 |title=New Star Trek: Picard Photos — "The Star Gazer" |url=https://blog.trekcore.com/2022/02/new-star-trek-picard-photos-the-star-gazer/ |url-status=live |archive-url=https://web.archive.org/web/20220228190521/https://blog.trekcore.com/2022/02/new-star-trek-picard-photos-the-star-gazer/ |archive-date=February 28, 2022 |access-date=March 1, 2022 |website=TrekCore.com}}</ref>
+
+<ref name="310PopverseSummary">{{Cite web |last=Catig |first=Gary |date=April 24, 2023 |title=Star Trek: Picard season 3 ending explained |url=https://www.thepopverse.com/star-trek-picard-season-3-finale-ending-explained-paramount-plus |url-status=live |archive-url=https://web.archive.org/web/20230425121841/https://www.thepopverse.com/star-trek-picard-season-3-finale-ending-explained-paramount-plus |archive-date=April 25, 2023 |access-date=April 1, 2024 |website=Popverse}}</ref>
+
+<!-- CAST AND CHARACTERS -->
+
+<ref name="DeadlinePodcastEp3">{{Cite AV media |url=https://deadline.com/2020/02/star-trek-picard-podcast-episode-3-the-end-is-the-beginning-1202852909/ |title=Breaking The Jean-Luc Legend & Time To "Engage": The Star Trek: Picard Podcast |date=February 6, 2020 |last=Boucher |first=Geoff |access-date=March 8, 2020 |last2=Patten |first2=Dominic |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="DeadlinePodcastEp4">{{Cite AV media |url=https://deadline.com/2020/02/star-trek-picard-podcast-episode-4-absolute-candor-1202859350/ |title=Star Trek: Picard Podcast: Jeri Ryan And Jonathan Del Arco Return To Federation Space & Action |date=February 13, 2020 |last=Boucher |first=Geoff |access-date=March 8, 2020 |last2=Patten |first2=Dominic |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="RaffiFirstOfficer">{{Cite web |last=Orquiola |first=John |date=February 2, 2020 |title=Star Trek: Raffi Musiker's History With Picard & TNG Crew Explained |url=https://screenrant.com/star-trek-picard-raffi-musiker-michelle-hurd-history/ |url-status=live |archive-url=https://web.archive.org/web/20200203122513/https://screenrant.com/star-trek-picard-raffi-musiker-michelle-hurd-history/ |archive-date=February 3, 2020 |access-date=July 3, 2020 |website=[[Screen Rant]]}}</ref>
+
+<ref name="ElnorAbandoned">{{Cite web |last=Collura |first=Scott |date=February 15, 2020 |title=Waiting for Picard: Elnor Actor Evan Evagora on Being Abandoned by Jean-Luc – IGN |url=https://www.ign.com/articles/picard-elnor-evan-evagora-romulan-sword |url-status=live |archive-url=https://web.archive.org/web/20200215223614/https://www.ign.com/articles/picard-elnor-evan-evagora-romulan-sword |archive-date=February 15, 2020 |access-date=July 13, 2021 |website=[[IGN]]}}</ref>
+
+<ref name="PicardSynthDebate">{{Cite web |last=Pascale |first=Anthony |date=April 2, 2020 |title='Star Trek: Picard' Finale Sparks Philosophical Fan Debate — Is Picard Still Picard? |url=https://trekmovie.com/2020/04/02/star-trek-picard-finale-sparks-philosophical-fan-debate-is-picard-still-picard/ |url-status=live |archive-url=https://web.archive.org/web/20200406124403/https://trekmovie.com/2020/04/02/star-trek-picard-finale-sparks-philosophical-fan-debate-is-picard-still-picard/ |archive-date=April 6, 2020 |access-date=January 22, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="SpinerNewCharacter">{{Cite web |last=Britt |first=Ryan |date=October 13, 2021 |title=Exclusive: Brent Spiner plays a brand new Star Trek character in 'Picard' Season 2 |url=https://www.inverse.com/entertainment/brent-spiner-picard-season-2 |url-status=live |archive-url=https://web.archive.org/web/20211013112511/https://www.inverse.com/entertainment/brent-spiner-picard-season-2 |archive-date=October 13, 2021 |access-date=February 27, 2022 |website=[[Inverse (website)|Inverse]]}}</ref>
+
+<ref name="201DoGEasterEggs">{{Cite web |last=Britt |first=Ryan |date=March 3, 2022 |title=Star Trek: Picard Season 2 Episode 1 Easter Eggs and References |url=https://www.denofgeek.com/tv/star-trek-picard-season-2-episode-1-easter-eggs-references/ |url-status=live |archive-url=https://web.archive.org/web/20220303151015/https://www.denofgeek.com/tv/star-trek-picard-season-2-episode-1-easter-eggs-references/ |archive-date=March 3, 2022 |access-date=March 4, 2022 |website=[[Den of Geek]]}}</ref>
+
+<ref name="201SRRetcon">{{Cite web |last=Orquiola |first=John |date=March 3, 2022 |title=Star Trek Retcons Completely Change Jean-Luc Picard's Origin |url=https://screenrant.com/star-trek-picard-jean-luc-origin-changes-meaning/ |url-status=live |archive-url=https://web.archive.org/web/20220304084028/https://screenrant.com/star-trek-picard-jean-luc-origin-changes-meaning/ |archive-date=March 4, 2022 |access-date=March 4, 2022 |website=[[Screen Rant]]}}</ref>
+
+<ref name="Soongs">{{Cite web |last=Orquiola |first=John |date=March 31, 2022 |title=Picard's New Brent Spiner Character Solves A Season 1 Data Mystery |url=https://screenrant.com/star-trek-picard-adam-soong-brent-spiner-data/ |url-status=live |archive-url=https://web.archive.org/web/20220331161514/https://screenrant.com/star-trek-picard-adam-soong-brent-spiner-data/ |archive-date=March 31, 2022 |access-date=April 1, 2022 |website=[[Screen Rant]]}}</ref>
+
+<ref name="205TrekMovieReview">{{Cite web |last=Pascale |first=Anthony |date=March 31, 2022 |title=Review: 'Star Trek: Picard' Mixes Things Up In "Fly Me To The Moon" |url=https://trekmovie.com/2022/03/31/review-star-trek-picard-mixes-things-up-in-fly-me-to-the-moon/ |url-status=live |archive-url=https://web.archive.org/web/20220331154423/https://trekmovie.com/2022/03/31/review-star-trek-picard-mixes-things-up-in-fly-me-to-the-moon/ |archive-date=March 31, 2022 |access-date=April 1, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="NYCC2022Collider">{{Cite web |last=Coley |first=Samantha |date=October 8, 2022 |title=New 'Star Trek: Picard' Season 3 Trailer Reveals the Return of Moriarty and Lore |url=https://collider.com/star-trek-picard-season-3-trailer-moriarty-lore-next-generation-cast/ |url-status=live |archive-url=https://web.archive.org/web/20221008213545/https://collider.com/star-trek-picard-season-3-trailer-moriarty-lore-next-generation-cast/ |archive-date=October 8, 2022 |access-date=October 9, 2022 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="SpinerAllSoongs">{{Cite web |last=McClure |first=Brandon |date=April 5, 2022 |title=Every Character Brent Spiner Has Played In Star Trek, Ranked |url=https://screenrant.com/every-character-brent-spiner-played-star-trek-ranked/ |url-status=live |archive-url=https://web.archive.org/web/20220406001246/https://screenrant.com/every-character-brent-spiner-played-star-trek-ranked/ |archive-date=April 6, 2022 |access-date=January 10, 2023 |website=[[Screen Rant]]}}</ref>
+
+<ref name="NoPillS3">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=May 3, 2022 |title='Star Trek: Picard' Cast Member Confirms They Will Not Be Back For Season 3 |url=https://trekmovie.com/2022/05/03/star-trek-picard-cast-member-confirms-exit-ahead-of-season-3/ |url-status=live |archive-url=https://web.archive.org/web/20220504030853/https://trekmovie.com/2022/05/03/star-trek-picard-cast-member-confirms-exit-ahead-of-season-3/ |archive-date=May 4, 2022 |access-date=January 30, 2023 |website=[[TrekMovie.com]]}}</ref>
+
+<!-- DEVELOPMENT -->
+
+<ref name="KurtzmanDeal">{{Cite web |last=Otterson |first=Joe |date=June 19, 2018 |title=Alex Kurtzman Sets Five-Year CBS TV Studios Pact, Will Oversee Expanded 'Star Trek' Universe |url=https://variety.com/2018/tv/news/star-trek-tv-shows-cbs-discovery-alex-kurtzman-1202842335/ |url-status=live |archive-url=https://web.archive.org/web/20180712051151/https://variety.com/2018/tv/news/star-trek-tv-shows-cbs-discovery-alex-kurtzman-1202842335/ |archive-date=July 12, 2018 |access-date=July 21, 2018 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="KurtzmanDeal2">{{Cite web |last=Andreeva |first=Nellie |date=June 19, 2018 |title=Alex Kurtzman To Shepherd 'Star Trek' Franchise Expansion Under New 5-Year Overall Deal With CBS TV Studios |url=https://deadline.com/2018/06/alex-kurtzman-star-trek-franchise-expansion-overall-deal-cbs-tv-studios-1202413294/ |url-status=live |archive-url=https://web.archive.org/web/20180619214254/https://deadline.com/2018/06/alex-kurtzman-star-trek-franchise-expansion-overall-deal-cbs-tv-studios-1202413294/ |archive-date=June 19, 2018 |access-date=August 5, 2018 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="KurtzmanDeal3">{{Cite web |last=Goldberg |first=Lesley |date=June 19, 2018 |title=Alex Kurtzman Inks $25M Overall Deal Extension With CBS TV Studios, Will Expand 'Star Trek' TV Franchise |url=https://www.hollywoodreporter.com/live-feed/alex-kurtzman-inks-25m-deal-extension-cbs-tv-studios-will-expand-star-trek-tv-franchise-1104232 |url-status=live |archive-url=https://web.archive.org/web/20180619181503/https://www.hollywoodreporter.com/live-feed/alex-kurtzman-inks-25m-deal-extension-cbs-tv-studios-will-expand-star-trek-tv-franchise-1104232 |archive-date=June 19, 2018 |access-date=March 24, 2019 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="Announcement">{{Cite web |last=Andreeva |first=Nellie |date=August 4, 2018 |title=Patrick Stewart To Star In New 'Star Trek' Series As Jean-Luc Picard On CBS All Access |url=https://deadline.com/2018/08/patrick-stewart-star-new-star-trek-series-jean-luc-picard-cbs-all-access-1202440156/ |url-status=live |archive-url=https://web.archive.org/web/20180804210828/https://deadline.com/2018/08/patrick-stewart-star-new-star-trek-series-jean-luc-picard-cbs-all-access-1202440156/ |archive-date=August 4, 2018 |access-date=August 4, 2018 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="WritersBegun">{{Cite web |last=Evans |first=Greg |date=September 24, 2018 |title=Patrick Stewart Tweets Photo Of 'Star Trek' Writers: 'Journey Has Begun' |url=https://deadline.com/2018/09/patrick-stewart-tweet-photo-star-trek-writers-journey-begun-1202470042/ |url-status=live |archive-url=https://web.archive.org/web/20180924190727/https://deadline.com/2018/09/patrick-stewart-tweet-photo-star-trek-writers-journey-begun-1202470042/ |archive-date=September 24, 2018 |access-date=September 24, 2018 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="KurtzmanKadinOct2018">{{Cite web |last=Ulster |first=Laurie |date=October 6, 2018 |title=Exclusive: Star Trek Executive Producers Reveal Picard Series Production Details |url=https://trekmovie.com/2018/10/06/exclusive-star-trek-executive-producers-reveal-picard-series-production-details/ |url-status=live |archive-url=https://web.archive.org/web/20190127035617/https://trekmovie.com/2018/10/06/exclusive-star-trek-executive-producers-reveal-picard-series-production-details/ |archive-date=January 27, 2019 |access-date=March 24, 2019 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="KurtzmanDec2018">{{Cite magazine |last=Hibberd |first=James |date=December 10, 2018 |title=Star Trek producer explains how Picard spin-off will be 'extremely different' |url=https://ew.com/tv/2018/12/10/star-trek-picard-series-different/ |url-status=live |archive-url=https://web.archive.org/web/20181211013048/https://ew.com/tv/2018/12/10/star-trek-picard-series-different/ |archive-date=December 11, 2018 |access-date=March 24, 2019 |magazine=[[Entertainment Weekly]]}}</ref>
+
+<ref name="NevinsDec2018">{{Cite web |last=O'Connell |first=Michael |date=December 4, 2018 |title=David Nevins Touts More 'Star Trek,' Streaming Stats and Backend's Endurance |url=https://www.hollywoodreporter.com/news/david-nevins-talks-patrick-stewarts-star-trek-streaming-stats-inheriting-cbs-corp-creative-1166112 |url-status=live |archive-url=https://web.archive.org/web/20181205003500/https://www.hollywoodreporter.com/news/david-nevins-talks-patrick-stewarts-star-trek-streaming-stats-inheriting-cbs-corp-creative-1166112 |archive-date=December 5, 2018 |access-date=March 23, 2019 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="Stewart10">{{Cite web |last=Alter |first=Ethan |date=January 31, 2019 |title=Patrick Stewart teases return of Jean-Luc Picard, says new 'Star Trek' series 'is a 10-hour movie' |url=https://www.yahoo.com/entertainment/patrick-stewart-reveals-hes-beaming-back-jean-luc-picard-new-star-trek-152042346.html |url-status=live |archive-url=https://web.archive.org/web/20190131050138/https://www.yahoo.com/entertainment/patrick-stewart-reveals-hes-beaming-back-jean-luc-picard-new-star-trek-152042346.html |archive-date=January 31, 2019 |access-date=March 24, 2019 |website=[[Yahoo!]]}}</ref>
+
+<ref name="Stewart3Years">{{Cite news |last=<!-- TrekMovie.com Staff --> |date=February 4, 2019 |title=Patrick Stewart Says Star Trek Picard Series Is Set Up To Run Three Seasons |url=https://trekmovie.com/2019/02/04/patrick-stewart-says-star-trek-picard-series-is-set-up-to-run-three-seasons/ |url-status=live |archive-url=https://web.archive.org/web/20190210044513/https://trekmovie.com/2019/02/04/patrick-stewart-says-star-trek-picard-series-is-set-up-to-run-three-seasons/ |archive-date=February 10, 2019 |access-date=March 24, 2019 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="KurtzmanIWJan2019">{{Cite web |last=Miller |first=Liz Shannon |date=January 31, 2019 |title=The Future of 'Star Trek': How the Picard and Michelle Yeoh Spin-Offs Will Relate to 'Discovery' |url=https://www.indiewire.com/2019/01/star-trek-future-picard-series-michelle-yeoh-spinoff-1202040241/ |url-status=live |archive-url=https://web.archive.org/web/20190203124627/https://www.indiewire.com/2019/01/star-trek-future-picard-series-michelle-yeoh-spinoff-1202040241/ |archive-date=February 3, 2019 |access-date=March 24, 2019 |website=[[IndieWire]]}}</ref>
+
+<ref name="LATimesMay2019">{{Cite web |last=Ordoña |first=Michael |date=May 9, 2019 |title='Star Trek' was canceled 50 years ago. Now, the franchise is flying warp speed ahead |url=https://www.latimes.com/entertainment/tv/la-ca-st-star-trek-franchise-expanding-2019040509-story.html |url-status=live |archive-url=https://web.archive.org/web/20190509135632/https://www.latimes.com/entertainment/tv/la-ca-st-star-trek-franchise-expanding-2019040509-story.html |archive-date=May 9, 2019 |access-date=May 11, 2019 |website=[[Los Angeles Times]]}}</ref>
+
+<ref name="Title">{{Cite web |last=Baysinger |first=Tim |date=May 15, 2019 |title=CBS All Access Finally Names Its Upcoming 'Star Trek' Series With Patrick Stewart |url=https://www.thewrap.com/cbs-all-access-finally-names-its-upcoming-star-trek-series-with-patrick-stewart/ |url-status=live |archive-url=https://web.archive.org/web/20190515234632/http://www.thewrap.com/cbs-all-access-finally-names-its-upcoming-star-trek-series-with-patrick-stewart/ |archive-date=May 15, 2019 |access-date=May 17, 2019 |website=[[TheWrap]]}}</ref>
+
+<ref name="UhuraShortTrek">{{Cite web |last=Reilly |first=Ken |date=January 16, 2020 |title=Exclusive: The Star Trek: Picard Story Almost Began With… Uhura? Producers Talk Trek Connections |url=http://blog.trekcore.com/2020/01/star-trek-picard-connections-nichelle-nichols-uhura-idea/ |url-status=live |archive-url=https://web.archive.org/web/20200120002213/http://blog.trekcore.com/2020/01/star-trek-picard-connections-nichelle-nichols-uhura-idea/ |archive-date=January 20, 2020 |access-date=January 20, 2020 |website=TrekCore.com}}</ref>
+
+<ref name="NYCCShortTrek">{{Cite web |last=Honorof |first=Marshall |date=October 7, 2019 |title=Patrick Stewart Almost Turned Down 'Star Trek: Picard' |url=https://www.space.com/star-trek-picard-patrick-stewart-nycc.html |url-status=live |archive-url=https://web.archive.org/web/20191007152928/https://www.space.com/star-trek-picard-patrick-stewart-nycc.html |archive-date=October 7, 2019 |access-date=January 20, 2020 |website=[[CTV Sci-Fi Channel|Space]]}}</ref>
+
+<ref name="ChabonShowrunner">{{Cite web |last=Andreeva |first=Nellie |date=June 27, 2019 |title='Star Trek: Picard': Michael Chabon Named Showrunner Of CBS All Access Series |url=https://deadline.com/2019/06/michael-chabon-showrunner-star-trek-picard-cbs-all-access-series-1202638580/ |url-status=live |archive-url=https://web.archive.org/web/20190627163748/https://deadline.com/2019/06/michael-chabon-showrunner-star-trek-picard-cbs-all-access-series-1202638580/ |archive-date=June 27, 2019 |access-date=January 20, 2020 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="EPsTCOct2019">{{Cite web |last=Reilly |first=Ken |date=October 7, 2019 |title=Exclusive: Alex Kurtzman and Heather Kadin on that Nickelodeon Star Trek Show, If We'll See a Discovery Movie, Picard Season 2 (!), and Much More |url=http://blog.trekcore.com/2019/10/exclusive-interview-star-trek-producers-alex-kurtzman-heather-kadin-picard-discovery-nickelodeon/ |url-status=live |archive-url=https://web.archive.org/web/20191015161425/http://blog.trekcore.com/2019/10/exclusive-interview-star-trek-producers-alex-kurtzman-heather-kadin-picard-discovery-nickelodeon/ |archive-date=October 15, 2019 |access-date=January 20, 2020 |website=TrekCore.com}}</ref>
+
+<ref name="ChabonDeal">{{Cite web |last=Andreeva |first=Nellie |date=December 10, 2020 |title='The Amazing Adventures of Kavalier & Clay' Limited Series Set At Showtime As Part Of Michael Chabon & Ayelet Waldman CBS TV Studios Overall Deal |url=https://deadline.com/2019/12/the-amazing-adventures-of-kavalier-clay-limited-series-showtime-michael-chabon-ayelet-waldman-cbs-tv-studios-overall-deal-1202805144/ |url-status=live |archive-url=https://web.archive.org/web/20191210170728/https://deadline.com/2019/12/the-amazing-adventures-of-kavalier-clay-limited-series-showtime-michael-chabon-ayelet-waldman-cbs-tv-studios-overall-deal-1202805144/ |archive-date=December 10, 2019 |access-date=January 20, 2020 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="OfficialS2Order">{{Cite web |last=Goldberg |first=Lesley |date=January 12, 2020 |title='Star Trek: Picard' Renewed for Season 2 at CBS All Access |url=https://www.hollywoodreporter.com/live-feed/star-trek-picard-renewed-season-2-at-cbs-all-access-1268720 |url-status=live |archive-url=https://web.archive.org/web/20200113034411/https://www.hollywoodreporter.com/live-feed/star-trek-picard-renewed-season-2-at-cbs-all-access-1268720 |archive-date=January 13, 2020 |access-date=January 20, 2020 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="Prodigy">{{Cite web |last=Flint |first=Joe |date=January 22, 2020 |title=CBS Bets Big on 'Star Trek: Picard' to Boost Streaming Business |url=https://www.wsj.com/articles/cbs-bets-big-on-star-trek-picard-to-boost-streaming-business-11579689000 |url-status=live |archive-url=https://web.archive.org/web/20200122115648/https://www.wsj.com/articles/cbs-bets-big-on-star-trek-picard-to-boost-streaming-business-11579689000 |archive-date=January 22, 2020 |access-date=January 25, 2020 |website=[[The Wall Street Journal]]}}</ref>
+
+<ref name="ChabonVarietyS1">{{Cite web |last=Vary |first=Adam B. |date=March 25, 2020 |title='Star Trek: Picard' Is Divisive — and Showrunner Michael Chabon Doesn't Mind at All |url=https://variety.com/2020/tv/features/michael-chabon-star-trek-picard-1203544717/ |url-status=live |archive-url=https://web.archive.org/web/20200326091025/https://variety.com/2020/tv/features/michael-chabon-star-trek-picard-1203544717/ |archive-date=March 26, 2020 |access-date=March 26, 2020 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="GoldsmanColliderMay2020">{{Cite web |last=Reimann |first=Tom |date=May 18, 2020 |title=When Will 'Picard' Season 2 Start Filming? EP Akiva Goldsman Weighs In |url=https://collider.com/picard-season-2-filming-details-akiva-goldsman-interview/ |url-status=live |archive-url=https://web.archive.org/web/20200518221255/https://collider.com/picard-season-2-filming-details-akiva-goldsman-interview/ |archive-date=May 18, 2020 |access-date=May 19, 2020 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="ParamountPlus">{{Cite web |last=Graham |first=Megan |date=September 15, 2020 |title=CBS All Access streaming service is getting a new name: Paramount+ |url=https://www.cnbc.com/2020/09/15/cbs-all-access-rebranded-as-paramount-plus-.html |url-status=live |archive-url=https://web.archive.org/web/20200917034639/https://www.cnbc.com/2020/09/15/cbs-all-access-rebranded-as-paramount-plus-.html |archive-date=September 17, 2020 |access-date=September 17, 2020 |website=[[CNBC]]}}</ref>
+
+<ref name="S2Teaser2022">{{Cite web |last=Del Rosario |first=Alexandra |date=April 5, 2021 |title='Star Trek: Picard' Season 2 Teaser: Patrick Stewart Ponders The Final Frontier, Hints At A Familiar Character's Return |url=https://deadline.com/video/star-trek-picard-season-2-patrick-stewart-hints-character-return/ |url-status=live |archive-url=https://web.archive.org/web/20210405215627/https://deadline.com/video/star-trek-picard-season-2-patrick-stewart-hints-character-return/ |archive-date=April 5, 2021 |access-date=April 5, 2021 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="Season3Official">{{Cite web |last=Goldberg |first=Lesley |date=September 9, 2021 |title='Star Trek: Picard' Officially Renewed for Season 3 at Paramount+ |url=https://www.hollywoodreporter.com/tv/tv-news/star-trek-picard-renewed-season-3-1235010131/ |url-status=live |archive-url=https://web.archive.org/web/20210909080019/https://www.hollywoodreporter.com/tv/tv-news/star-trek-picard-renewed-season-3-1235010131/ |archive-date=September 9, 2021 |access-date=September 10, 2021 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="GoldsmanEndingFeb2022">{{Cite web |last=Pascale |first=Anthony |date=February 19, 2022 |title=Interview: Akiva Goldsman On 'Picard' Going Beyond Season 3, And His Star Trek Anthology Series Idea |url=https://trekmovie.com/2022/02/19/interview-akiva-goldsman-on-picard-going-beyond-season-3-and-his-star-trek-anthology-series-idea/ |url-status=live |archive-url=https://web.archive.org/web/20220220120215/https://trekmovie.com/2022/02/19/interview-akiva-goldsman-on-picard-going-beyond-season-3-and-his-star-trek-anthology-series-idea/ |archive-date=February 20, 2022 |access-date=February 20, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<!-- WRITING -->
+
+<ref name="StewartVariety">{{Cite web |last=Holloway |first=Daniel |title='Star Trek: Picard': Patrick Stewart on Why He Returned to the Final Frontier |url=https://variety.com/2020/tv/features/patrick-stewart-star-trek-picard-cbs-all-access-1203459573/ |url-status=live |archive-url=https://web.archive.org/web/20200108165358/https://variety.com/2020/tv/features/patrick-stewart-star-trek-picard-cbs-all-access-1203459573/ |archive-date=January 8, 2020 |access-date=January 26, 2020 |website=[[Variety (magazine)|Variety]]|date=January 8, 2020 }}</ref>
+
+<ref name="ReadyRoomEp2">{{Cite AV media |url=https://www.facebook.com/watch/?v=2689846584464706 |title=Star Trek: Picard – Episode 2 "Maps And Legends" Recap – The Ready Room |date=January 31, 2020 |access-date=February 2, 2020 |website=[[Facebook]]}}</ref>
+
+<ref name="GoldsmanStarTrekDay">{{Cite web |last=Pascale |first=Anthony |date=September 14, 2021 |title=Interview: Akiva Goldsman On Q, The Borg Queen, And What Season 2 Of 'Star Trek: Picard' Is All About |url=https://trekmovie.com/2021/09/14/interview-akiva-goldsman-on-q-the-borg-queen-and-what-season-2-of-star-trek-picard-is-all-about/ |url-status=live |archive-url=https://web.archive.org/web/20210914160518/https://trekmovie.com/2021/09/14/interview-akiva-goldsman-on-q-the-borg-queen-and-what-season-2-of-star-trek-picard-is-all-about/ |archive-date=September 14, 2021 |access-date=September 19, 2021 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="MatalasPreviewsS2S3">{{Cite web |last=Pascale |first=Anthony |date=March 3, 2022 |title=Interview: 'Star Trek: Picard' Showrunner Terry Matalas Previews Season 2 And Teases Season 3 |url=https://trekmovie.com/2022/03/03/interview-star-trek-picard-showrunner-terry-matalas-previews-season-2-and-teases-season-3/ |url-status=live |archive-url=https://web.archive.org/web/20220306022845/https://trekmovie.com/2022/03/03/interview-star-trek-picard-showrunner-terry-matalas-previews-season-2-and-teases-season-3/ |archive-date=March 6, 2022 |access-date=March 6, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="GoldsmanApr2021">{{Cite web |last=Hibberd |first=James |date=April 12, 2021 |title='Star Trek' Showrunner Discusses 'Strange New Worlds' Plan, Evolving Q for 'Picard' |url=https://www.hollywoodreporter.com/heat-vision/star-trek-producer-reveals-strange-new-worlds-plan-evolving-q-for-picard |url-status=live |archive-url=https://web.archive.org/web/20210412180517/https://www.hollywoodreporter.com/heat-vision/star-trek-producer-reveals-strange-new-worlds-plan-evolving-q-for-picard |archive-date=April 12, 2021 |access-date=April 13, 2021 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="StewartEPsRSMar2022">{{Cite magazine |last=Greene |first=Andy |date=March 2, 2022 |title='It's Been Intense': Patrick Stewart on New Season of 'Star Trek: Picard,' Reuniting with Q |url=https://www.rollingstone.com/tv/tv-features/picard-season-2-patrick-stewart-1314503/ |url-status=live |url-access=limited |archive-url=https://web.archive.org/web/20220305152056/https://www.rollingstone.com/tv/tv-features/picard-season-2-patrick-stewart-1314503/ |archive-date=March 5, 2022 |access-date=March 6, 2022 |magazine=[[Rolling Stone]]}}</ref>
+
+<ref name="MatalasJun2022TM">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=June 18, 2022 |title=Terry Matalas Talks TNG Reunion On 'Star Trek: Picard' Season 3, More Legacy Characters, And Possible Spinoff |url=https://trekmovie.com/2022/06/18/terry-matalas-talks-tng-reunion-on-star-trek-picard-backdoor-pilot-potential-and-other-legacy-characters/ |url-status=live |archive-url=https://web.archive.org/web/20220618171251/https://trekmovie.com/2022/06/18/terry-matalas-talks-tng-reunion-on-star-trek-picard-backdoor-pilot-potential-and-other-legacy-characters/ |archive-date=June 18, 2022 |access-date=June 25, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<!-- CASTING -->
+
+<ref name="CabreraHurd">{{Cite web |last=Andreeva |first=Nellie |date=March 4, 2019 |title=Santiago Cabrera & Michelle Hurd To Co-Star In 'Star Trek' Jean-Luc Picard Series On CBS All Access |url=https://deadline.com/2019/03/santiago-cabrera-michelle-hurdcast-star-trek-jean-luc-picard-series-cbs-all-access-1202569185/ |url-status=live |archive-url=https://web.archive.org/web/20190305122544/https://deadline.com/2019/03/santiago-cabrera-michelle-hurdcast-star-trek-jean-luc-picard-series-cbs-all-access-1202569185/ |archive-date=March 5, 2019 |access-date=March 24, 2019 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="Evagora">{{Cite web |last=Boucher |first=Jeff |date=March 13, 2019 |title='Star Trek': Evan Evagora Joins Picard Show As Series Regular |url=https://deadline.com/2019/03/star-trek-evan-evagora-joins-picard-show-as-series-regular-1202575021/ |url-status=live |archive-url=https://web.archive.org/web/20190320224639/https://deadline.com/2019/03/star-trek-evan-evagora-joins-picard-show-as-series-regular-1202575021/ |archive-date=March 20, 2019 |access-date=March 20, 2019 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="Apr2019Trio">{{Cite web |last=Thorne |first=Will |date=April 17, 2019 |title='Star Trek' Jean-Luc Picard Series Adds Three to Cast |url=https://variety.com/2019/tv/news/star-trek-jean-luc-picard-series-adds-three-to-cast-1203191521/ |url-status=live |archive-url=https://web.archive.org/web/20190417181802/https://variety.com/2019/tv/news/star-trek-jean-luc-picard-series-adds-three-to-cast-1203191521/ |archive-date=April 17, 2019 |access-date=April 17, 2019 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="SDCC2019">{{Cite web |last=Pascale |first=Anthony |date=July 22, 2019 |title=SDCC19: 'Picard' Panel Reveals How It Is A New Kind Of Star Trek Show |url=https://trekmovie.com/2019/07/22/sdcc19-picard-panel-reveals-how-it-is-a-new-kind-of-star-trek-show/ |url-status=live |archive-url=https://web.archive.org/web/20190722213357/https://trekmovie.com/2019/07/22/sdcc19-picard-panel-reveals-how-it-is-a-new-kind-of-star-trek-show/ |archive-date=July 22, 2019 |access-date=January 20, 2020 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="Goldberg">{{Cite web |last=Evans |first=Greg |date=January 22, 2020 |title=Patrick Stewart Invites Whoopi Goldberg Back To 'Star Trek' Universe For 'Picard' Season 2 |url=https://deadline.com/2020/01/patrick-stewart-whoopi-goldberg-picard-star-the-view-1202838294/ |url-status=live |archive-url=https://web.archive.org/web/20200123010511/https://deadline.com/2020/01/patrick-stewart-whoopi-goldberg-picard-star-the-view-1202838294/ |archive-date=January 23, 2020 |access-date=January 26, 2020 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="TCAJan2020">{{Cite web |last=Patten |first=Dominic |date=January 12, 2020 |title='Star Trek: Picard' Engages To Be Tale For Our Time; More 'Next Gen' Alum Could Be Aboard, Patrick Stewart Says – TCA |url=https://deadline.com/2020/01/star-trek-picard-panel-tca-patrick-stewart-akiva-goldsman-alex-kurtzman-politics-1202828414/ |url-status=live |archive-url=https://web.archive.org/web/20200113012507/https://deadline.com/2020/01/star-trek-picard-panel-tca-patrick-stewart-akiva-goldsman-alex-kurtzman-politics-1202828414/ |archive-date=January 13, 2020 |access-date=January 26, 2020 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="WorfDesign">{{Cite web |last=Nemetz |first=Dave |date=January 12, 2020 |title=Star Trek: Picard EP: If Worf Appears, He Won't Look Like a Discovery Klingon |url=https://www.tvline.com/news/star-trek-picard-worf-michael-dorn-klingons-spoilers-season-1-1144529/ |url-status=live |archive-url=https://web.archive.org/web/20200113034526/https://tvline.com/2020/01/12/star-trek-picard-worf-michael-dorn-klingons-spoilers-season-1/ |archive-date=January 13, 2020 |access-date=January 26, 2020 |website=[[TVLine]]}}</ref>
+
+<ref name="AlmostNoReturners">{{Cite web |last=Nemetz |first=Dave |date=January 22, 2020 |title=Star Trek: Picard Team on Avoiding TNG Nostalgia Overload, Why We Won't See Worf and Geordi in Season 1 |url=https://www.tvline.com/previews/star-trek-picard-spoilers-season-1-next-generation-worf-geordi-laforge-1147505/ |url-status=live |archive-url=https://web.archive.org/web/20200126023556/https://tvline.com/2020/01/22/star-trek-picard-spoilers-season-1-next-generation-worf-geordi-laforge/ |archive-date=January 26, 2020 |access-date=January 26, 2020 |website=[[TVLine]]}}</ref>
+
+<ref name="TVLinePremiere">{{Cite web |last=Nemetz |first=Dave |date=January 23, 2020 |title=Star Trek: Picard EPs Shed Light on the Series Premiere's WTF Final Scene |url=https://www.tvline.com/news/star-trek-picard-premiere-ending-explained-borg-cube-soji-1149789/ |url-status=live |archive-url=https://web.archive.org/web/20200126023651/https://tvline.com/2020/01/23/star-trek-picard-premiere-ending-explained-borg-cube-soji/ |archive-date=January 26, 2020 |access-date=January 26, 2020 |website=[[TVLine]]}}</ref>
+
+<ref name="SutraSoong">{{Cite web |last=Britt |first=Ryan |date=March 19, 2020 |title=Star Trek: Picard Expands Data's Family With a Huge Canon Twist |url=https://www.syfy.com/syfywire/star-trek-picard-data-family-canon |url-status=live |archive-url=https://web.archive.org/web/20200320105108/https://www.syfy.com/syfywire/star-trek-picard-data-family-canon |archive-date=March 20, 2020 |access-date=March 20, 2020 |website=[[SyFy Wire]]}}</ref>
+
+<ref name="Season2Cast">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=June 10, 2020 |title=Patrick Stewart Is Ready To Take More Risks For 'Star Trek: Picard' Season 2 |url=https://trekmovie.com/2020/06/10/patrick-stewart-is-ready-to-take-more-risks-for-star-trek-picard-season-2/ |url-status=live |archive-url=https://web.archive.org/web/20200613233900/https://trekmovie.com/2020/06/10/patrick-stewart-is-ready-to-take-more-risks-for-star-trek-picard-season-2/ |archive-date=June 13, 2020 |access-date=June 14, 2020 |website=[[TrekMovie.com]] |quote=The main cast is all expected to be back, with the exception of Harry Treadaway (Narek).}}</ref>
+
+<ref name="NoMcNeill">{{Cite web |last=Lovett |first=Jamie |date=July 21, 2021 |title=Star Trek: Picard Almost Brought Back Another Voyager Star |url=https://comicbook.com/startrek/news/star-trek-picard-voyager-tom-parris-robert-duncan-mcneill-return/ |url-status=live |archive-url=https://web.archive.org/web/20210721131537/https://comicbook.com/startrek/news/star-trek-picard-voyager-tom-parris-robert-duncan-mcneill-return/ |archive-date=July 21, 2021 |access-date=August 9, 2021 |website=[[ComicBook.com]]}}</ref>
+
+<ref name="TNGCast">{{Cite web |last=Vary |first=Adam B. |date=April 5, 2022 |title='Star Trek: Picard' Beams Up 'The Next Generation' Main Cast for Season 3 |url=https://variety.com/2022/tv/news/star-trek-picard-next-generation-reunion-season-3-1235225324/ |url-status=live |archive-url=https://web.archive.org/web/20220405204728/https://variety.com/2022/tv/news/star-trek-picard-next-generation-reunion-season-3-1235225324/ |archive-date=April 5, 2022 |access-date=April 6, 2022 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="Wheaton">{{Cite web |last=Joest |first=Mick |date=May 5, 2022 |title=Star Trek: Picard's [Spoiler] Talks 'Giant Secret' Behind Character's Shocking Finale Return, Plus A Message For Critics |url=https://www.cinemablend.com/interviews/star-trek-picards-spoiler-talks-giant-secret-behind-characters-shocking-finale-return-plus-a-message-for-critics |url-status=live |archive-url=https://web.archive.org/web/20220505132500/https://www.cinemablend.com/interviews/star-trek-picards-spoiler-talks-giant-secret-behind-characters-shocking-finale-return-plus-a-message-for-critics |archive-date=May 5, 2022 |access-date=May 6, 2022 |website=[[CinemaBlend]]}}</ref>
+
+<ref name="NotReturningS3">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=May 6, 2022 |title=Updated: More 'Star Trek: Picard' Cast Members Confirm They Are Not Coming Back For Season 3 |url=https://trekmovie.com/2022/05/06/another-star-trek-picard-cast-member-confirmed-not-be-back-for-season-3/ |url-status=live |archive-url=https://web.archive.org/web/20220507020426/https://trekmovie.com/2022/05/06/another-star-trek-picard-cast-member-confirmed-not-be-back-for-season-3/ |archive-date=May 7, 2022 |access-date=May 7, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="SpeleersStashwick">{{Cite web |last=Tinoco |first=Armando |date=January 30, 2023 |title='Star Trek: Picard' Season 3 Trailer Drops With Explosions & Crash Landings, Confirms Ed Speleers & Todd Stashwick Castings |url=https://deadline.com/2023/01/star-trek-picard-season-3-trailer-explosions-crash-landings-confirms-ed-speleers-todd-stashwick-castings-1235243899/ |url-status=live |archive-url=https://web.archive.org/web/20230130021137/https://deadline.com/2023/01/star-trek-picard-season-3-trailer-explosions-crash-landings-confirms-ed-speleers-todd-stashwick-castings-1235243899/ |archive-date=January 30, 2023 |access-date=January 30, 2023 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="SpeleersSon">{{Cite web |last=Vary |first=Adam B. |date=February 23, 2023 |title=Ed Speleers Talks Joining the 'Picard' Family, His Future With 'Star Trek' and His 'Liberating' Role on 'You' |url=https://variety.com/2023/tv/news/ed-speleers-star-trek-picard-jack-crusher-1235532808/ |url-status=live |archive-url=https://web.archive.org/web/20230223155223/https://variety.com/2023/tv/news/ed-speleers-star-trek-picard-jack-crusher-1235532808/ |archive-date=February 23, 2023 |access-date=February 24, 2023 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<!-- DESIGN -->
+
+<ref name="Cherniawsky">{{Cite tweet |number=1067182674287214598 |user=DiscussingFilm |title=Production Designer Todd Cherniawsky ('Star Trek Discovery', 'Star Wars: The Last Jedi') and Costume Designer Christopher Hargadon ('Hannibal', 'The X-Files') have joined the crew for Patrick Stewart's 'Star Trek – Picard' TV Series Spinoff. (Exclusive) |author=DiscussingFilm |date=November 27, 2018 |access-date=February 2, 2020}}</ref>
+
+<ref name="ClarkCostumes">{{Cite web |last=<!-- TrekCore Staff --> |date=October 25, 2019 |title=New Admiral Picard Uniform from Star Trek: Picard Production Unveiled at Destination Star Trek Convention |url=http://blog.trekcore.com/2019/10/star-trek-picard-admiral-uniform-unveiled/ |url-status=live |archive-url=https://web.archive.org/web/20191030112508/http://blog.trekcore.com/2019/10/star-trek-picard-admiral-uniform-unveiled/ |archive-date=October 30, 2019 |access-date=February 2, 2020 |website=TrekCore.com}}</ref>
+
+<ref name="PrologueIW">{{Cite web |last=Greene |first=Steve |date=August 27, 2019 |title='Star Trek: Discovery': The Vibrant Opening Credits That Give Space Its Own Renaissance |url=https://www.indiewire.com/2019/08/star-trek-discovery-season-2-credits-sequence-1202168989/ |url-status=live |archive-url=https://web.archive.org/web/20190827212129/https://www.indiewire.com/2019/08/star-trek-discovery-season-2-credits-sequence-1202168989/ |archive-date=August 27, 2019 |access-date=September 16, 2019 |website=[[IndieWire]]}}</ref>
+
+<!-- FILMING -->
+
+<ref name="TaxCredits">{{Cite web |last=Patten |first=Dominic |date=December 10, 2018 |title=Patrick Stewart's 'Star Trek' Series, 'Mayans M.C.' & 'Why Women Kill' Score Tax Credits From California |url=https://deadline.com/2018/12/patrick-stewart-star-trek-picard-series-mayans-m-c-orville-why-women-kill-california-film-tax-credits-1202516860/ |url-status=live |archive-url=https://web.archive.org/web/20181210180450/https://deadline.com/2018/12/patrick-stewart-star-trek-picard-series-mayans-m-c-orville-why-women-kill-california-film-tax-credits-1202516860/ |archive-date=December 10, 2018 |access-date=December 10, 2018 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="FilmingDetails">{{Cite web |last=Pascale |first=Anthony |date=March 4, 2019 |title=More Production Details For Star Trek Picard Series Emerge, Including Possible Title |url=https://trekmovie.com/2019/03/04/more-production-details-for-star-trek-picard-series-emerge-including-possible-title/ |url-status=live |archive-url=https://web.archive.org/web/20190305032303/https://trekmovie.com/2019/03/04/more-production-details-for-star-trek-picard-series-emerge-including-possible-title/ |archive-date=March 5, 2019 |access-date=March 24, 2019 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="ChabonGoldsmanTHR110">{{Cite web |last=Pirrello |first=Phil |date=March 26, 2020 |title=How 'Star Trek: Picard' Pulled Off Game-Changing Finale Scene |url=https://www.hollywoodreporter.com/live-feed/star-trek-picard-showrunner-explains-game-changing-finale-1286756 |url-status=live |archive-url=https://web.archive.org/web/20200326165438/https://www.hollywoodreporter.com/live-feed/star-trek-picard-showrunner-explains-game-changing-finale-1286756 |archive-date=March 26, 2020 |access-date=March 27, 2020 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="VasquezRocks">{{Cite web |last=Thoman |first=Lauren |title=Easter eggs you missed in Star Trek: Picard |url=https://www.looper.com/184912/easter-eggs-you-missed-in-star-trek-picard/ |url-status=live |archive-url=https://web.archive.org/web/20200124133055/https://www.looper.com/184912/easter-eggs-you-missed-in-star-trek-picard/ |archive-date=January 24, 2020 |access-date=March 8, 2020 |website=[[Looper (website)|Looper]]|date=January 23, 2020 }}</ref>
+
+<ref name="SunstoneWinery">{{Cite web |last=O'Donnell |first=Ben |date=January 24, 2020 |title=Make It So: How a Not-So-French Vineyard Got Cast as Star Trek's 'Château Picard' |url=https://www.winespectator.com/articles/make-it-so-how-a-not-so-french-vineyard-got-cast-as-star-trek-s-chateau-picard-unfiltered |url-status=live |archive-url=https://web.archive.org/web/20200128095019/https://www.winespectator.com/articles/make-it-so-how-a-not-so-french-vineyard-got-cast-as-star-trek-s-chateau-picard-unfiltered |archive-date=January 28, 2020 |access-date=January 28, 2020 |website=[[Wine Spectator]]}}</ref>
+
+<ref name="RyanS2">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=May 26, 2020 |title=Watch: Jeri Ryan Talks Plans For 'Star Trek: Picard' Season 2 During 'Voyager' Reunion Panel |url=https://trekmovie.com/2020/05/26/watch-jeri-ryan-talks-star-trek-picard-season-2-during-voyager-reunion-panel/ |url-status=live |archive-url=https://web.archive.org/web/20200528020218/https://trekmovie.com/2020/05/26/watch-jeri-ryan-talks-star-trek-picard-season-2-during-voyager-reunion-panel/ |archive-date=May 28, 2020 |access-date=May 28, 2020 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="FilmingS2&3">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=April 30, 2021 |title=John de Lancie Reveals He Is Shooting Two Seasons' Worth Of A "Very Different Q" For 'Star Trek: Picard' |url=https://trekmovie.com/2021/04/30/john-de-lancie-reveals-he-is-shooting-two-seasons-worth-of-a-very-different-q-for-star-trek-picard/ |url-status=live |archive-url=https://web.archive.org/web/20210501120731/https://trekmovie.com/2021/04/30/john-de-lancie-reveals-he-is-shooting-two-seasons-worth-of-a-very-different-q-for-star-trek-picard/ |archive-date=May 1, 2021 |access-date=May 1, 2021 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="FilmingS2Ends">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=September 3, 2021 |title='Star Trek: Picard' Wraps Production On Season 2, Moving On To Season 3 |url=https://trekmovie.com/2021/09/03/star-trek-picard-wraps-production-on-season-2-moving-on-to-season-3/ |url-status=live |archive-url=https://web.archive.org/web/20210903231308/https://trekmovie.com/2021/09/03/star-trek-picard-wraps-production-on-season-2-moving-on-to-season-3/ |archive-date=September 3, 2021 |access-date=September 5, 2021 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="S1FilmingStart">{{Cite web |last=Lovett |first=Jamie |date=April 22, 2019 |title='Star Trek': Picard Series Begins Filming |url=https://comicbook.com/startrek/2019/04/22/star-trek-picard-series-begins-production-filming/ |url-status=live |archive-url=https://web.archive.org/web/20190422180128/https://comicbook.com/startrek/2019/04/22/star-trek-picard-series-begins-production-filming/ |archive-date=April 22, 2019 |access-date=April 22, 2019 |website=[[ComicBook.com]]}}</ref>
+
+<ref name="ChabonS1FilmingDone">{{Cite web |last=Chabon |first=Michael |date=September 1, 2019 |title=That's a shooting wrap on Season One of #startrekpicard. There have been so many incredible moments, so many life and career high points, but for a 45-plus-year #startrek fan, visiting the sacred Gorn-haunted grounds of #Arena was a peak. |url=https://www.instagram.com/p/B111A_hgOBi/ |url-access=limited |archive-url=https://ghostarchive.org/iarchive/s/instagram/B111A_hgOBi |archive-date=December 24, 2021 |access-date=January 26, 2020 |website=[[Instagram]]}}{{cbignore}}</ref>
+
+<ref name="FilmingS2Begins">{{Cite web |last=Stowe |first=Dusty |date=February 17, 2021 |title=Star Trek: Picard Showrunner Confirms Season 2 Has Begun Filming |url=https://screenrant.com/star-trek-picard-season-2-filming-confirmed/ |url-status=live |archive-url=https://web.archive.org/web/20210217004427/https://screenrant.com/star-trek-picard-season-2-filming-confirmed/ |archive-date=February 17, 2021 |access-date=February 20, 2021 |website=[[Screen Rant]]}}</ref>
+
+<ref name="ShutdownJan2022">{{Cite web |last=Goldberg |first=Lesley |date=January 6, 2022 |title='Star Trek: Picard' Production Paused After More Than 50 Test Positive for COVID-19 (Exclusive) |url=https://www.hollywoodreporter.com/tv/tv-news/star-trek-picard-positive-covid-production-omicron-1235070987/ |url-status=live |archive-url=https://web.archive.org/web/20220106223216/https://www.hollywoodreporter.com/tv/tv-news/star-trek-picard-positive-covid-production-omicron-1235070987/ |archive-date=January 6, 2022 |access-date=January 6, 2022 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="FilmingS3Ends">{{Cite web |last=Weiss |first=Josh |date=March 8, 2022 |title='Star Trek: Picard' rises above COVID delays as production wraps on third and final season |url=https://www.syfy.com/syfy-wire/star-trek-picard-wraps-third-and-final-season |url-status=live |archive-url=https://web.archive.org/web/20220308215623/https://www.syfy.com/syfy-wire/star-trek-picard-wraps-third-and-final-season |archive-date=March 8, 2022 |access-date=March 9, 2022 |website=[[Syfy Wire]]}}</ref>
+
+<ref name="VisitStarfleet">{{Cite web |last=Kaplan |first=Avery |date=March 23, 2022 |title=Visit Starfleet IRL: Star Trek: Picard Filming Locations |url=https://www.geekgirlauthority.com/star-trek-picard-filming-locations/ |url-status=usurped |archive-url=https://web.archive.org/web/20220326053547/https://www.geekgirlauthority.com/star-trek-picard-filming-locations/ |archive-date=March 26, 2022 |access-date=April 30, 2022 |website=Geek Girl Authority}}</ref>
+
+<ref name="StewartFilmingMay2022">{{Cite web |last=Parker |first=Ryan |date=May 5, 2022 |title='Picard' Star Patrick Stewart Shares Season 2 Regret and Explains Why He Sounds Slightly Different in Final Episodes |url=https://www.hollywoodreporter.com/tv/tv-features/star-trek-picard-patrick-stewart-interview-season-2-regret-1235140271/ |url-status=live |archive-url=https://web.archive.org/web/20220505130127/https://www.hollywoodreporter.com/tv/tv-features/star-trek-picard-patrick-stewart-interview-season-2-regret-1235140271/ |archive-date=May 5, 2022 |access-date=May 8, 2022 |website=[[The Hollywood Reporter]]}}</ref>
+
+<!-- VISUAL EFFECTS -->
+
+<ref name="PicardBoldVFX">{{Cite AV media |url=https://intl.startrek.com/videos/the-bold-vfx-of-star-trek-picard |title=The Bold VFX of Star Trek: Picard |access-date=March 8, 2020 |website=[[StarTrek.com]]}}</ref>
+
+<ref name="DNEG">{{Cite web |title=Star Trek: Picard |url=https://www.dneg.com/show/star-trek-picard/ |url-status=live |archive-url=https://web.archive.org/web/20200308013740/https://www.dneg.com/show/star-trek-picard/ |archive-date=March 8, 2020 |access-date=March 8, 2020 |website=[[DNEG]]}}</ref>
+
+<ref name="Pixomondo">{{Cite web |last=[[Pixomondo]] |date=October 9, 2019 |title=The trailer for Picard dropped over the weekend. Check it out below. Pixomondo is excited to continue our association with the Star Trek on CBS All Access franchise with this one. |url=https://www.facebook.com/PIXOMONDO/posts/the-trailer-for-picard-dropped-over-the-weekend-check-it-out-below-pixomondo-is-/2453679131382696/ |url-status=live |archive-url=https://web.archive.org/web/20200328104004/https://www.facebook.com/PIXOMONDO/posts/the-trailer-for-picard-dropped-over-the-weekend-check-it-out-below-pixomondo-is-/2453679131382696/ |archive-date=March 28, 2020 |access-date=March 28, 2020 |website=[[Facebook]]}}</ref>
+
+<ref name="CraftyApes">{{Cite web |last=Arenstam |first=Julia |date=March 4, 2020 |title=Digital effects company Crafty Apes expanding to Celtic Studios |url=https://www.businessreport.com/article/film-company-crafty-apes-expanding-to-baton-rouge |url-status=live |archive-url=https://web.archive.org/web/20200305054542/https://www.businessreport.com/article/film-company-crafty-apes-expanding-to-baton-rouge |archive-date=March 5, 2020 |access-date=March 28, 2020 |website=Business Report}}</ref>
+
+<ref name="PixomondoFXGuide">{{Cite web |last=Seymour |first=Mike |date=July 6, 2020 |title=Picard, A Cube and the Tale of Two Enterprises |url=https://www.fxguide.com/fxfeatured/picard-a-cube-and-the-tale-of-two-enterprises/ |url-status=live |archive-url=https://web.archive.org/web/20200707141530/https://www.fxguide.com/fxfeatured/picard-a-cube-and-the-tale-of-two-enterprises/ |archive-date=July 7, 2020 |access-date=July 12, 2020 |website=[[fxguide]]}}</ref>
+
+<ref name="ZimmermanVFXVoice">{{Cite web |last=Martin |first=Kevin H. |date=July 1, 2020 |title=Star Trek: Picard Warps the Gamut From Subtle to Spectacular |url=https://www.vfxvoice.com/star-trek-picard-warps-the-gamut-from-subtle-to-spectacular/ |url-status=live |archive-url=https://web.archive.org/web/20200708073529/https://www.vfxvoice.com/star-trek-picard-warps-the-gamut-from-subtle-to-spectacular/ |archive-date=July 8, 2020 |access-date=July 12, 2020 |website=[[VFX Voice]]}}</ref>
+
+<!-- MUSIC -->
+
+<ref name="RussoPicard">{{Cite web |last=<!-- filmmusicreporter --> |date=July 23, 2019 |title=Jeff Russo to Score CBS All Access' 'Star Trek: Picard' |url=https://filmmusicreporter.com/2019/07/23/jeff-russo-to-score-cbs-all-access-star-trek-picard/ |url-status=live |archive-url=https://web.archive.org/web/20190723215213/https://filmmusicreporter.com/2019/07/23/jeff-russo-to-score-cbs-all-access-star-trek-picard/ |archive-date=July 23, 2019 |access-date=January 19, 2020 |website=Film Music Reporter}}</ref>
+
+<ref name="PicardSoundtrack1">{{Cite web |last=<!-- filmmusicreporter --> |date=February 1, 2020 |title='Star Trek: Picard' Season 1 – Chapter 1 Soundtrack Details |url=http://filmmusicreporter.com/2020/02/01/star-trek-picard-season-1-chapter-1-soundtrack-details/ |url-status=live |archive-url=https://web.archive.org/web/20200203083300/http://filmmusicreporter.com/2020/02/01/star-trek-picard-season-1-chapter-1-soundtrack-details/ |archive-date=February 3, 2020 |access-date=February 6, 2020 |website=Film Music Reporter}}</ref>
+
+<ref name="RussoJan2020">{{Cite web |last=Schweiger |first=Daniel |date=January 24, 2020 |title=Interview with Jeff Russo |url=http://www.filmmusicmag.com/?p=20220 |url-status=live |archive-url=https://web.archive.org/web/20200328020946/http://www.filmmusicmag.com/?p=20220 |archive-date=March 28, 2020 |access-date=March 28, 2020 |website=Film Music Magazine}}</ref>
+
+<ref name="RussoMainTitle">{{Cite AV media |url=https://intl.startrek.com/videos/scoring-star-trek-picards-main-title |title=Scoring Star Trek: Picard's Main Title |access-date=March 28, 2020 |website=[[StarTrek.com]]}}</ref>
+
+<ref name="PicardSoundtrackS1Complete">{{Cite web |last=<!-- TrekCore.com Staff --> |date=March 26, 2020 |title=Complete Picard Season 1 Soundtrack Coming April 3 |url=http://blog.trekcore.com/2020/03/complete-star-trek-picard-season-1-soundtrack-coming-april-3/ |url-status=live |archive-url=https://web.archive.org/web/20200328112137/http://blog.trekcore.com/2020/03/complete-star-trek-picard-season-1-soundtrack-coming-april-3/ |archive-date=March 28, 2020 |access-date=March 28, 2020 |website=TrekCore.com}}</ref>
+
+<ref name="PicardSoundtrackS1Complete2">{{Cite web |last=<!-- filmmusicreporter --> |date=April 2, 2020 |title='Star Trek: Picard' Season 1 Soundtrack Album Details |url=http://filmmusicreporter.com/2020/04/02/star-trek-picard-season-1-soundtrack-album-details/ |url-status=live |archive-url=https://web.archive.org/web/20200402212115/http://filmmusicreporter.com/2020/04/02/star-trek-picard-season-1-soundtrack-album-details/ |archive-date=April 2, 2020 |access-date=April 3, 2020 |website=Film Music Reporter}}</ref>
+
+<ref name="SoundtrackS2">{{Cite web |last=<!-- TrekCore Staff --> |date=April 28, 2022 |title=Star Trek: Picard Season 2 Soundtrack Arrives This Week |url=https://blog.trekcore.com/2022/04/star-trek-picard-season-2-soundtrack-arrives-this-week/ |url-status=live |archive-url=https://web.archive.org/web/20220430014054/https://blog.trekcore.com/2022/04/star-trek-picard-season-2-soundtrack-arrives-this-week/ |archive-date=April 30, 2022 |access-date=April 30, 2022 |website=TrekCore.com}}</ref>
+
+<ref name="HuxleyApr2022">{{Cite web |last=Pesola |first=Eric |date=April 11, 2022 |title=Elements of "Star Trek: The Motion Picture" Are Coming to "Picard: Season 3" |url=https://heavy.com/entertainment/star-trek/blaster-beam-in-picard-season-three/ |url-status=live |archive-url=https://web.archive.org/web/20220412025149/https://heavy.com/entertainment/star-trek/blaster-beam-in-picard-season-three/ |archive-date=April 12, 2022 |access-date=June 27, 2022 |website=[[Heavy (website)|Heavy]]}}</ref>
+
+<ref name="BartonAug2022TM">{{Cite web |last=Pascale |first=Anthony |date=August 3, 2022 |title=See 'Star Trek: Picard' Season 3 Orchestra Pay Homage To Jerry Goldsmith, With Score From New Composer |url=https://trekmovie.com/2022/08/03/see-star-trek-picard-season-3-orchestra-pay-homage-to-jerry-goldsmith-with-score-from-new-composers/ |url-status=live |archive-url=https://web.archive.org/web/20220805225022/https://trekmovie.com/2022/08/03/see-star-trek-picard-season-3-orchestra-pay-homage-to-jerry-goldsmith-with-score-from-new-composers/ |archive-date=August 5, 2022 |access-date=August 6, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<!-- RELEASE -->
+
+<ref name="Amazon">{{Cite web |last=White |first=Peter |date=May 13, 2019 |title=Amazon Beams Up Global Rights To CBS All Access' Jean-Luc Picard 'Star Trek' Series |url=https://deadline.com/2019/05/amazon-star-trek-jean-luc-picard-1202613248/ |url-status=live |archive-url=https://web.archive.org/web/20190513132627/https://deadline.com/2019/05/amazon-star-trek-jean-luc-picard-1202613248/ |archive-date=May 13, 2019 |access-date=May 17, 2019 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="BellMedia">{{Cite web |last=White |first=Peter |date=May 14, 2019 |title=Canada's Bell Media Acquires Rights To CBS All Access' Patrick Stewart-Fronted 'Star Trek' Spin-Off – LA Screenings |url=https://deadline.com/2019/05/bell-media-star-trek-picard-canada-1202614644/ |url-status=live |archive-url=https://web.archive.org/web/20190514172016/https://deadline.com/2019/05/bell-media-star-trek-picard-canada-1202614644/ |archive-date=May 14, 2019 |access-date=May 17, 2019 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="ParamountPlus2">{{Cite web |last=Prosser |first=Keegan |date=January 25, 2021 |title=Paramount+ Promo Unites Star Trek, Dora, Beavis & Butt-Head and More |url=https://www.cbr.com/paramount-plus-promo-video/ |url-status=live |archive-url=https://web.archive.org/web/20210126132921/https://www.cbr.com/paramount-plus-promo-video/ |archive-date=January 26, 2021 |access-date=February 20, 2021 |website=[[Comic Book Resources]]}}</ref>
+
+<ref name="S3InternationalRelease">{{Cite web |last=Goldbart |first=Max |date=February 8, 2023 |title=Paramount+ & Prime Video Strike International 'Star Trek' Deal |url=https://deadline.com/2023/02/star-trek-paramount-prime-video-1235253070/ |url-status=live |archive-url=https://web.archive.org/web/20230208145250/https://deadline.com/2023/02/star-trek-paramount-prime-video-1235253070/ |archive-date=February 8, 2023 |access-date=February 8, 2023 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="NoCrave">{{Cite web |last=Pascale |first=Anthony |date=July 3, 2023 |title=Star Trek Shows Exiting Crave Streaming In Canada, Will Continue Broadcasting On CTV Sci-Fi |url=https://trekmovie.com/2023/07/03/star-trek-shows-exiting-crave-streaming-in-canada-will-continue-broadcasting-on-ctv-sci-fi/ |url-status=live |archive-url=https://web.archive.org/web/20230703185746/https://trekmovie.com/2023/07/03/star-trek-shows-exiting-crave-streaming-in-canada-will-continue-broadcasting-on-ctv-sci-fi/ |archive-date=July 3, 2023 |access-date=July 30, 2023 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="NoCrave2">{{Cite web |last=Vlessing |first=Etan |date=August 1, 2023 |title='Star Trek' Series Headed to Paramount+ in Canada |url=https://www.hollywoodreporter.com/business/business-news/star-trek-series-paramount-canada-1235548107/ |url-status=live |archive-url=https://web.archive.org/web/20230801133601/https://www.hollywoodreporter.com/business/business-news/star-trek-series-paramount-canada-1235548107/ |archive-date=August 1, 2023 |access-date=August 13, 2023 |website=[[The Hollywood Reporter]]}}</ref>
+
+<ref name="StarTrekDay">{{Cite web |last=Petski |first=Denise |date=September 8, 2022 |title='Star Trek: Picard' Sets Premiere Date For Third & Final Season, Unveils Teaser |url=https://deadline.com/2022/09/star-trek-picard-premiere-date-third-season-teaser-trailer-1235111519/ |url-status=live |archive-url=https://web.archive.org/web/20220908220946/https://deadline.com/2022/09/star-trek-picard-premiere-date-third-season-teaser-trailer-1235111519/ |archive-date=September 8, 2022 |access-date=September 8, 2022 |website=[[Deadline Hollywood]]}}</ref>
+
+<!-- VIEWERSHIP -->
+
+<ref name="CBSViewershipJan2020">{{Cite web |last=Perez |first=Sarah |date=January 28, 2020 |title='Star Trek: Picard' breaks streaming records on CBS All Access |url=https://techcrunch.com/2020/01/27/star-trek-picard-breaks-streaming-records-on-cbs-all-access/ |url-status=live |archive-url=https://web.archive.org/web/20200129040446/https://techcrunch.com/2020/01/27/star-trek-picard-breaks-streaming-records-on-cbs-all-access/ |archive-date=January 29, 2020 |access-date=February 1, 2020 |website=[[TechCrunch]]}}</ref>
+
+<!-- TIE-IN MEDIA -->
+
+<ref name="ReadyRoom2">{{Cite web |last=<!-- TrekNews.net Staff --> |date=January 12, 2020 |title=Wil Wheaton to Host 'Star Trek: Picard' After-Show 'The Ready Room' |url=http://www.treknews.net/2020/01/12/wil-wheaton-host-star-trek-picard-after-show-ready-room/ |url-status=live |archive-url=https://web.archive.org/web/20200127083207/https://treknews.net/2020/01/12/wil-wheaton-host-star-trek-picard-after-show-ready-room/ |archive-date=January 27, 2020 |access-date=January 17, 2020 |website=TrekNews.net}}</ref>
+
+<ref name="OfficialPodcast">{{Cite web |last1=Patten |first1=Dominic |last2=Boucher |first2=Geoff |date=January 23, 2020 |title='Star Trek: Picard' Podcast: Patrick Stewart & EPs Pull Back The Curtain On The Captain's Return |url=https://deadline.com/2020/01/patrick-stewart-return-star-trek-picard-podcast-episode-1-1202839023/ |url-status=live |archive-url=https://web.archive.org/web/20200127083340/https://deadline.com/2020/01/patrick-stewart-return-star-trek-picard-podcast-episode-1-1202839023/ |archive-date=January 27, 2020 |access-date=January 27, 2020 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="FirstPublishingTieIns">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=August 1, 2019 |title='Star Trek: Picard' To Be Preceded By Book And Comic Prequels |url=https://trekmovie.com/2019/08/01/star-trek-picard-to-be-preceded-by-book-and-comic-prequels/ |url-status=live |archive-url=https://web.archive.org/web/20190802115633/https://trekmovie.com/2019/08/01/star-trek-picard-to-be-preceded-by-book-and-comic-prequels/ |archive-date=August 2, 2019 |access-date=January 27, 2020 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="CountdownSR">{{Cite web |last=Bacon |first=Thomas |date=December 1, 2019 |title=It's Official: Star Trek's Tie-In Comics Now Matter |url=https://screenrant.com/star-trek-comic-books-canon-picard/ |url-status=live |archive-url=https://web.archive.org/web/20200127092336/https://screenrant.com/star-trek-comic-books-canon-picard/ |archive-date=January 27, 2020 |access-date=January 4, 2020 |website=[[Screen Rant]]}}</ref>
+
+<ref name="DarkVeil">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=October 24, 2020 |title=Next 'Star Trek: Picard' Novel Is A Prequel Set On USS Titan With Riker And Troi |url=https://trekmovie.com/2020/10/24/next-star-trek-picard-novel-is-a-prequel-set-on-uss-titan-with-riker-and-troi/ |url-status=live |archive-url=https://web.archive.org/web/20201024200336/https://trekmovie.com/2020/10/24/next-star-trek-picard-novel-is-a-prequel-set-on-uss-titan-with-riker-and-troi/ |archive-date=October 24, 2020 |access-date=October 25, 2020 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="AudioDrama">{{Cite web |last=<!-- StarTrek.com Staff --> |date=January 12, 2022 |title=An Original Star Trek: Picard Audio Drama Announced Starring Two Fan Favorites |url=https://www.startrek.com/news/an-original-star-trek-picard-audio-drama-announced-starring-two-fan-favorites |url-status=live |archive-url=https://web.archive.org/web/20220113052234/https://www.startrek.com/news/an-original-star-trek-picard-audio-drama-announced-starring-two-fan-favorites |archive-date=January 13, 2022 |access-date=January 13, 2022 |website=[[StarTrek.com]]}}</ref>
+
+<ref name="RogueElements">{{Cite web |last=House |first=Dénes |date=September 11, 2021 |title=Book Review: 'Star Trek: Picard: Rogue Elements' Is A Crazy, Fun Sci-Fi Adventure |url=https://trekmovie.com/2021/09/11/book-review-star-trek-picard-rogue-elements-is-a-crazy-fun-sci-fi-adventure/ |url-status=live |archive-url=https://web.archive.org/web/20210911180559/https://trekmovie.com/2021/09/11/book-review-star-trek-picard-rogue-elements-is-a-crazy-fun-sci-fi-adventure/ |archive-date=September 11, 2021 |access-date=January 22, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="StargazerComic">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=May 20, 2022 |title='Stargazer' Comic Mini-Series To Bridge The Gap Between Seasons 2 And 3 Of 'Star Trek: Picard' |url=https://trekmovie.com/2022/05/20/stargazer-comic-mini-series-to-bridge-the-gap-between-seasons-2-and-3-of-star-trek-picard/ |url-status=live |archive-url=https://web.archive.org/web/20220520224904/https://trekmovie.com/2022/05/20/stargazer-comic-mini-series-to-bridge-the-gap-between-seasons-2-and-3-of-star-trek-picard/ |archive-date=May 20, 2022 |access-date=June 25, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="SecondSelf">{{Cite web |last=Lovett |first=Jamie |date=July 6, 2021 |title=Star Trek: Picard's Story Continues In Second Self |url=https://comicbook.com/startrek/news/star-trek-picard-second-self/ |url-status=live |archive-url=https://web.archive.org/web/20210706130225/https://comicbook.com/startrek/news/star-trek-picard-second-self/ |archive-date=July 6, 2021 |access-date=July 6, 2022 |website=[[ComicBook.com]]}}</ref>
+
+<ref name="SecondSelfRelease">{{Cite web |last=Perry |first=Alex |date=December 31, 2022 |title=Book Review: "Second Self" — Star Trek: Picard |url=https://blog.trekcore.com/2022/12/book-review-second-self-star-trek-picard/ |url-status=live |archive-url=https://web.archive.org/web/20221231052227/https://blog.trekcore.com/2022/12/book-review-second-self-star-trek-picard/ |archive-date=December 31, 2022 |access-date=January 10, 2023 |website=TrekCore.com}}</ref>
+
+<!-- SPIN-OFFS -->
+
+<ref name="KurtzmanFeb2019">{{Cite web |last=Lovett |first=Jamie |date=February 3, 2019 |title=Star Trek: Alex Kurtzman on the Future of 'Short Treks' |url=https://comicbook.com/startrek/2019/02/03/star-trek-short-treks-future-episodes/ |url-status=live |archive-url=https://web.archive.org/web/20190204011924/https://comicbook.com/startrek/2019/02/03/star-trek-short-treks-future-episodes/ |archive-date=February 4, 2019 |access-date=March 23, 2019 |website=[[ComicBook.com]]}}</ref>
+
+<ref name="SDCC2019Kurtzman">{{Cite web |last=Pascale |first=Anthony |date=July 21, 2019 |title=SDCC19: 'Short Treks' Season Two Detailed, Possible Pike/Spock Enterprise Series Teased |url=https://trekmovie.com/2019/07/21/sdcc19-short-treks-season-two-detailed-possible-pike-spock-enterprise-series-teased/ |url-status=live |archive-url=https://web.archive.org/web/20190722012106/https://trekmovie.com/2019/07/21/sdcc19-short-treks-season-two-detailed-possible-pike-spock-enterprise-series-teased/ |archive-date=July 22, 2019 |access-date=October 6, 2019 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="ShortTreksSeason2">{{Cite web |last=Boucher |first=Geoff |date=October 5, 2019 |title='Star Trek: Discovery': Season 3 Teaser, 'Short Treks' Announced At New York Comic Con |url=https://deadline.com/video/star-trek-discovery-season-3-teaser-short-treks-announced-at-new-york-comic-con/ |url-status=live |archive-url=https://web.archive.org/web/20191005224402/https://deadline.com/video/star-trek-discovery-season-3-teaser-short-treks-announced-at-new-york-comic-con/ |archive-date=October 5, 2019 |access-date=October 6, 2019 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="ChildrenOfMarsReview">{{Cite web |last=House |first=Denes |date=January 10, 2020 |title=Review: 'Star Trek: Short Treks' – "Children of Mars" |url=https://trekmovie.com/2020/01/10/review-star-trek-short-treks-children-of-mars/ |url-status=live |archive-url=https://web.archive.org/web/20200113085107/https://trekmovie.com/2020/01/10/review-star-trek-short-treks-children-of-mars/ |archive-date=January 13, 2020 |access-date=January 27, 2020 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="SFXJan2022">{{Cite web |last=Pascale |first=Anthony |date=January 29, 2022 |title='Star Trek: Picard' Showrunners Talk 'Game-Changing' Season 3… And What's Next |url=https://trekmovie.com/2022/01/29/star-trek-picard-showrunners-talk-game-changing-season-3-and-whats-next/ |url-status=live |archive-url=https://web.archive.org/web/20220129210536/https://trekmovie.com/2022/01/29/star-trek-picard-showrunners-talk-game-changing-season-3-and-whats-next/ |archive-date=January 29, 2022 |access-date=January 31, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="May2022TMUpdates">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=May 18, 2022 |title='Star Trek: Picard' Season 3 Showrunner Reveals More Details; Hypes Seven/Raffi Spin-off Idea |url=https://trekmovie.com/2022/05/18/star-trek-picard-season-3-showrunner-reveals-more-details-hypes-seven-raffi-spin-off-idea/ |url-status=live |archive-url=https://web.archive.org/web/20220518202352/https://trekmovie.com/2022/05/18/star-trek-picard-season-3-showrunner-reveals-more-details-hypes-seven-raffi-spin-off-idea/ |archive-date=May 18, 2022 |access-date=June 25, 2022 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="DoGNov2022">{{Cite web |last=Saavedra |first=John |date=November 28, 2022 |title=Star Trek: Picard Season 3 Is Much More Than a Next Generation Reunion |url=https://www.denofgeek.com/tv/star-trek-picard-season-3-next-generation-reunion/ |url-status=live |archive-url=https://web.archive.org/web/20221128140022/https://www.denofgeek.com/tv/star-trek-picard-season-3-next-generation-reunion/ |archive-date=November 28, 2022 |access-date=January 10, 2023 |website=[[Den of Geek]]}}</ref>
+
+<ref name="TCAJan2023">{{Cite web |last=White |first=Peter |date=January 9, 2023 |title='Star Trek: Picard': Patrick Stewart Leaves Door Open To Return As Paramount+ Series Heads Into Final Season |url=https://deadline.com/2023/01/star-trek-picard-patrick-stewart-leaves-door-open-return-paramount-1235215279/ |url-status=live |archive-url=https://archive.today/20230110031409/https://deadline.com/2023/01/star-trek-picard-patrick-stewart-leaves-door-open-return-paramount-1235215279/ |archive-date=January 10, 2023 |access-date=January 10, 2023 |website=[[Deadline Hollywood]]}}</ref>
+
+<ref name="NYCC2022Syfy">{{Cite web |last=Silliman |first=Brian |date=October 8, 2022 |title='Star Trek' brings first looks, reunion surprises & more for 'Picard,' 'Discovery' at NYCC 2022 |url=https://www.syfy.com/syfy-wire/picard-prodigy-discovery-ruled-the-star-trek-nycc-panel |url-status=live |archive-url=https://web.archive.org/web/20221008223908/https://www.syfy.com/syfy-wire/picard-prodigy-discovery-ruled-the-star-trek-nycc-panel |archive-date=October 8, 2022 |access-date=February 1, 2023 |website=[[Syfy Wire]]}}</ref>
+
+<ref name="MatalasS3Trailer">{{Cite web |last=Pascale |first=Anthony |date=February 1, 2023 |title=Exclusive: Terry Matalas Breaks Down Final 'Star Trek: Picard' Season 3 Trailer |url=https://trekmovie.com/2023/02/01/exclusive-terry-matalas-breaks-down-final-star-trek-picard-season-3-trailer/ |url-status=live |archive-url=https://web.archive.org/web/20230201200741/https://trekmovie.com/2023/02/01/exclusive-terry-matalas-breaks-down-final-star-trek-picard-season-3-trailer/ |archive-date=February 1, 2023 |access-date=February 1, 2023 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="FrakesFeb2023">{{Cite web |last=Vineyard |first=Jennifer |date=February 23, 2023 |title=What Patrick Stewart Leaves Behind |url=https://www.emmys.com/news/features/star-trek-picard |url-status=live |archive-url=https://web.archive.org/web/20230223153344/https://www.emmys.com/news/features/star-trek-picard |archive-date=February 23, 2023 |access-date=April 1, 2024 |website=[[National Academy of Television Arts and Sciences|Television Academy]]}}</ref>
+
+<ref name="S31FilmAnnouncement">{{Cite web |last=Otterson |first=Joe |date=April 18, 2023 |title= Paramount+ Greenlights 'Star Trek: Section 31' Film Starring Michelle Yeoh |url=https://variety.com/2023/tv/news/paramount-plus-star-trek-section-31-film-michelle-yeoh-1235586743/ |url-status=live |archive-url=https://web.archive.org/web/20230418184547/https://variety.com/2023/tv/news/paramount-plus-star-trek-section-31-film-michelle-yeoh-1235586743/ |archive-date=April 18, 2023 |access-date=April 18, 2023 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="StewartJun2023">{{Cite web |last=Blauvelt |first=Christian |date=June 15, 2023 |title=Patrick Stewart and LeVar Burton Agree 'Star Trek: Picard' Season 3 Was Perfect — but They Pitch One Last Hurrah |url=https://www.indiewire.com/video/patrick-stewart-levar-burton-interview-picard-movie-1234873220/ |url-status=live |archive-url=https://web.archive.org/web/20230615221904/https://www.indiewire.com/video/patrick-stewart-levar-burton-interview-picard-movie-1234873220/ |archive-date=June 15, 2023 |access-date=April 1, 2024 |website=[[IndieWire]]}}</ref>
+
+<ref name="StewartSep2023">{{Cite magazine |last=Stewart |first=Patrick |author-link=Patrick Stewart |date=September 28, 2023 |title=Patrick Stewart: How 'Picard' Was Really Supposed to End |url=https://time.com/6318023/patrick-stewart-making-it-so-excerpt-picard/ |url-status=live |archive-url=https://web.archive.org/web/20230928135236/https://time.com/6318023/patrick-stewart-making-it-so-excerpt-picard/ |archive-date=September 28, 2023 |access-date=April 1, 2024 |magazine=[[TIME]]}}</ref>
+
+<ref name="StewartJan2024">{{Cite web |last=Pascale |first=Anthony |date=January 5, 2024 |title=Patrick Stewart Reveals New Star Trek Movie Script Featuring Jean-Luc Picard Is In The Works |url=https://trekmovie.com/2024/01/05/patrick-stewart-reveals-new-star-trek-movie-script-featuring-jean-luc-picard-is-in-the-works/ |url-status=live |archive-url=https://web.archive.org/web/20240105204932/https://trekmovie.com/2024/01/05/patrick-stewart-reveals-new-star-trek-movie-script-featuring-jean-luc-picard-is-in-the-works/ |archive-date=January 5, 2024 |access-date=April 1, 2024 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="MatalasFeb2024">{{Cite web |last=Pascale |first=Anthony |date=February 10, 2024 |title=Interview: Terry Matalas On 'Picard' Moments And 'Star Trek: Legacy' Hopes – "There's So Many Stories To Tell" |url=https://trekmovie.com/2024/02/10/interview-terry-matalas-on-picard-moments-and-star-trek-legacy-hope-theres-so-many-stories-to-tell/ |url-status=live |archive-url=https://web.archive.org/web/20240214041850/https://trekmovie.com/2024/02/10/interview-terry-matalas-on-picard-moments-and-star-trek-legacy-hope-theres-so-many-stories-to-tell/ |archive-date=February 14, 2024 |access-date=April 1, 2024 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="VarietyMar2024">{{Cite web |last=Vary |first=Adam B. |date=March 27, 2024 |title=The Future of 'Star Trek': From 'Starfleet Academy' to New Movies and Michelle Yeoh, How the 58-Year-Old Franchise Is Planning for the Next Generation of Fans |url=https://variety.com/2024/tv/features/star-trek-future-starfleet-academy-section-31-michelle-yeoh-1235952301/ |url-status=live |archive-url=https://web.archive.org/web/20240327161333/https://variety.com/2024/tv/features/star-trek-future-starfleet-academy-section-31-michelle-yeoh-1235952301/ |archive-date=March 27, 2024 |access-date=March 27, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="BurtonMar2023">{{Cite web |last=Pascale |first=Anthony |date=March 23, 2023 |title='Picard' Stars Back "Star Trek: Legacy" Spin-Off Idea |url=https://trekmovie.com/2023/03/23/picard-stars-back-star-trek-legacy-spinoff-idea/ |url-status=live |archive-url=https://web.archive.org/web/20230324094349/https://trekmovie.com/2023/03/23/picard-stars-back-star-trek-legacy-spinoff-idea/ |archive-date=March 24, 2023 |access-date=April 1, 2024 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="Apr2023TMUpdates">{{Cite web |last=<!-- TrekMovie.com Staff --> |date=April 24, 2023 |title=Terry Matalas Gives 'Star Trek: Legacy' Update; Alex Kurtzman Hears Fans "Loud And Clear" |url=https://trekmovie.com/2023/04/24/terry-matalas-gives-star-trek-legacy-update-alex-kurtzman-hears-fans-loud-and-clear/ |url-status=live |archive-url=https://web.archive.org/web/20230424153939/https://trekmovie.com/2023/04/24/terry-matalas-gives-star-trek-legacy-update-alex-kurtzman-hears-fans-loud-and-clear/ |archive-date=April 24, 2023 |access-date=April 1, 2024 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="MatalasApr2023Collider">{{Cite web |last=Lovitt |first=Maggie |date=April 21, 2023 |title=A 'Star Trek: Picard' Spin-Off Could Be Like "James Bond in Starfleet" |url=https://collider.com/star-trek-picard-spin-off-legacy-terry-matalas-ed-speleers-comments/ |url-status=live |archive-url=https://web.archive.org/web/20230422073107/https://collider.com/star-trek-picard-spin-off-legacy-terry-matalas-ed-speleers-comments/ |archive-date=April 22, 2023 |access-date=April 1, 2024 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="StewartApr2023Variety">{{Cite web |last=Vary |first=Adam B. |date=April 20, 2023 |title=Patrick Stewart Explains Why Watching the 'Picard' Finale Was 'So Emotional,' Teases 'Star Trek' Return |url=https://variety.com/2023/tv/news/star-trek-picard-finale-patrick-stewart-1235590295/ |url-status=live |archive-url=https://web.archive.org/web/20230420211549/https://variety.com/2023/tv/news/star-trek-picard-finale-patrick-stewart-1235590295/ |archive-date=April 20, 2023 |access-date=April 1, 2024 |website=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="MatalasApr2023Shaw">{{Cite web |last1=Scott |first1=Darren |last2=Edwards |first2=Molly |date=April 20, 2023 |title=Picard showrunner Terry Matalas opens up on his sequel idea Star Trek: Legacy |url=https://www.gamesradar.com/picard-showrunner-star-trek-legacy/ |url-status=live |archive-url=https://web.archive.org/web/20230420100819/https://www.gamesradar.com/picard-showrunner-star-trek-legacy/ |archive-date=April 20, 2023 |access-date=April 1, 2024 |website=[[GamesRadar+]]}}</ref>
+
+<ref name="MatalasAlexander">{{Cite web |last=Donaldson |first=Mark |date=April 3, 2023 |title=Star Trek: Legacy Would Bring Back Picard's Missing TNG Character, Promises Showrunner |url=https://screenrant.com/star-trek-legacy-worf-son-alexander-future/ |url-status=live |archive-url=https://web.archive.org/web/20230404062123/https://screenrant.com/star-trek-legacy-worf-son-alexander-future/ |archive-date=April 4, 2023 |access-date=April 1, 2024 |website=[[Screen Rant]]}}</ref>
+
+<ref name="GoldsmanJun2023">{{Cite web |last=Joest |first=Mick |date=June 14, 2023 |title=Star Trek's Akiva Goldsman On Whether He Can Get A Picard Spinoff Greenlit Like He Did With Strange New Worlds |url=https://www.cinemablend.com/interviews/star-treks-akiva-goldsman-on-whether-he-can-get-a-picard-spinoff-greenlit-like-he-did-with-strange-new-worlds |url-status=live |archive-url=https://web.archive.org/web/20230614030722/https://www.cinemablend.com/interviews/star-treks-akiva-goldsman-on-whether-he-can-get-a-picard-spinoff-greenlit-like-he-did-with-strange-new-worlds |archive-date=June 14, 2023 |access-date=April 1, 2024 |website=[[CinemaBlend]]}}</ref>
+
+<ref name="GoldsmanJun2023TM">{{Cite web |last=Pascale |first=Anthony |date=June 14, 2023 |title=Akiva Goldsman Says Appetite For 'Star Trek: Legacy' Spinoff From 'Picard' Is "Undeniable" |url=https://trekmovie.com/2023/06/14/akiva-goldsman-says-appetite-for-star-trek-legacy-spinoff-from-picard-is-undeniable/ |url-status=live |archive-url=https://web.archive.org/web/20230614183928/https://trekmovie.com/2023/06/14/akiva-goldsman-says-appetite-for-star-trek-legacy-spinoff-from-picard-is-undeniable/ |archive-date=June 14, 2023 |access-date=April 1, 2024 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="Letters4Legacy">{{Cite web |last=London |first=Rob |date=October 14, 2023 |title=Star Trek Fans Rally for 'Legacy' Spin-Off as 'Prodigy' Is Saved |url=https://collider.com/star-trek-picard-legacy-spinoff-letter-writing-campaign/ |url-status=live |archive-url=https://web.archive.org/web/20231015141233/https://collider.com/star-trek-picard-legacy-spinoff-letter-writing-campaign/ |archive-date=October 15, 2023 |access-date=April 1, 2024 |website=[[Collider (website)|Collider]]}}</ref>
+
+<ref name="HurdJan2024">{{Cite web |last=Jacobs |first=Meredith |date=January 20, 2024 |title=Michelle Hurd Talks 'Star Trek: Legacy' Hopes & Ponders 'SVU' Return |url=https://www.tvinsider.com/1119318/michelle-hurd-star-trek-legacy-raffi-law-order-svu-jeffries-return/ |url-status=live |archive-url=https://web.archive.org/web/20240120231049/https://www.tvinsider.com/1119318/michelle-hurd-star-trek-legacy-raffi-law-order-svu-jeffries-return/ |archive-date=January 20, 2024 |access-date=April 1, 2024 |website=[[TV Insider]]}}</ref>
+
+<ref name="StashwickHurdFeb2024">{{Cite web |last=Pascale |first=Anthony |date=February 18, 2024 |title=Interview: Michelle Hurd And Todd Stashwick Talk 'Star Trek: Legacy' Dreams And 'Picard' Memes |url=https://trekmovie.com/2024/02/18/interview-michelle-hurd-and-todd-stashwick-talk-star-trek-legacy-dreams-and-picard-memes/ |url-status=live |archive-url=https://web.archive.org/web/20240226072053/https://trekmovie.com/2024/02/18/interview-michelle-hurd-and-todd-stashwick-talk-star-trek-legacy-dreams-and-picard-memes/ |archive-date=February 26, 2024 |access-date=April 1, 2024 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="KurtzmanApr2024DoG">{{Cite web |last1=George |first1=Joe |last2=Britt |first2=Ryan |date=April 1, 2024 |title=Star Trek After Discovery: Alex Kurtzman on Legacy and the Future of the 32nd Century |url=https://www.denofgeek.com/tv/star-trek-discovery-alex-kurtzman-legacy-32nd-century/ |url-status=live |archive-url=https://web.archive.org/web/20240401130012/https://www.denofgeek.com/tv/star-trek-discovery-alex-kurtzman-legacy-32nd-century/ |archive-date=April 1, 2024 |access-date=April 2, 2024 |website=[[Den of Geek]]}}</ref>
+
+<ref name="MatalasAug2025">{{Cite web |last=Pascale |first=Anthony |date=August 10, 2025 |title=Terry Matalas Talks Writing 'Star Trek: Legacy' Pilot, Reveals How Todd Stashwick's Shaw Returns |url=https://trekmovie.com/2025/08/10/terry-matalas-talks-writing-star-trek-legacy-pilot-reveals-how-todd-stashwick-would-return-as-shaw/ |url-status=live |archive-url=https://web.archive.org/web/20250811074340/https://trekmovie.com/2025/08/10/terry-matalas-talks-writing-star-trek-legacy-pilot-reveals-how-todd-stashwick-would-return-as-shaw/ |archive-date=August 11, 2025 |access-date=August 11, 2025 |website=[[TrekMovie.com]]}}</ref>
+
+<ref name="IDWFeb2026">{{Cite web |last=Whitbrook |first=James |date=February 18, 2026 |title=The Future of 'Star Trek' Comics Is Ready for a New Next Generation (Exclusive) |url=https://gizmodo.com/star-trek-idw-comics-2026-seven-of-nine-legacy-2000723368 |url-status=live |archive-url=https://web.archive.org/web/20260218152048/https://gizmodo.com/star-trek-idw-comics-2026-seven-of-nine-legacy-2000723368 |archive-date=February 18, 2026 |access-date=February 22, 2026 |website=[[Gizmodo]]}}</ref>
+
+<ref name="HollandAug2025">{{Cite web |last=Chitwood |first=Adam |date=August 13, 2025 |title=Paramount+'s New Streaming Chief Says They'll Invest Heavily in Series: 'Streaming Movies Are Not a Priority' |url=https://www.thewrap.com/paramount-plus-content-investment-increase-no-streaming-movies/ |url-status=live |archive-url=https://web.archive.org/web/20250813222657/https://www.thewrap.com/paramount-plus-content-investment-increase-no-streaming-movies/ |archive-date=August 13, 2025 |access-date=October 29, 2026 |website=[[TheWrap]]}}</ref>
+
+<ref name="StewartDeath">{{Cite web |last=Evans |first=Greg |date=October 29, 2026 |title=Patrick Stewart Dead: 'Star Trek' & 'X-Men' Actor Was 86 |url=https://deadline.com/2026/10/patrick-stewart-dead-1237208580/ |url-status=live |archive-url=https://web.archive.org/web/20261029211929/https://deadline.com/2026/10/patrick-stewart-dead-1237208580/ |archive-date=October 29, 2026 |access-date=October 29, 2026 |website=[[Deadline Hollywood]]}}</ref>
+
+}}
+
+==External links==
+{{sister project links|d=Q62573305|n=no|b=no|v=no|voy=no|wikt=no|s=no|m=no|mw=no|species=no|c=Category:Star Trek: Picard|display=''Star Trek: Picard''}}
+* {{Official website}}
+* {{IMDb title}}
+* {{Memory Alpha|Star Trek: Picard|''Star Trek: Picard''}}
+
+{{Star Trek: Picard}}
+{{Star Trek}}
+{{Star Trek: The Next Generation}}
+{{Akiva Goldsman}}
+{{Alex Kurtzman}}
+{{Michael Chabon}}
+{{Saturn Award for Best Science Fiction Television Series}}
+{{Paramount+}}
+
+[[Category:Star Trek: Picard| ]]
+[[Category:2020 American television series debuts]]
+[[Category:2020 English-language television series debuts]]
+[[Category:2020s American LGBTQ-related drama television series]]
+[[Category:2020s American science fiction television series]]
+[[Category:2023 American television series endings]]
+[[Category:2023 English-language television series endings]]
+[[Category:American sequel television series]]
+[[Category:American television spinoffs]]
+[[Category:Paramount+ original programming]]
+[[Category:Star Trek television series|Picard]]
+[[Category:Star Trek: The Next Generation]]
+[[Category:Television shows adapted into comics]]
+[[Category:Television shows adapted into novels]]
+[[Category:Television series by CBS Studios]]
+[[Category:Television series by Roddenberry Entertainment]]
+[[Category:Television series created by Akiva Goldsman]]
+[[Category:Television series created by Alex Kurtzman]]
+[[Category:Television series set in 2024]]
+[[Category:Television series set in the 24th century]]
+[[Category:Television series set in the 25th century]]
+[[Category:Television shows based on works by Gene Roddenberry]]
+[[Category:Television shows shot in Los Angeles]]
+[[Category:Television shows set in France]]
+[[Category:Television shows set in Los Angeles]]
+[[Category:Television shows set in San Francisco]]
+[[Category:Works by Michael Chabon]]

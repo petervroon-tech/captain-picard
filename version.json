@@ -1,9 +1,10 @@
 {
-  "version": "2.2.0",
-  "build": 9,
-  "git_hash": "9bda02b57461101f2e651357344777d6e0bfd7f5",
-  "timestamp": "2026-12-12T21:40:51Z",
+  "version": "2.3.0",
+  "build": 10,
+  "git_hash": "695713014f6852ef88a4ad934f5b9439a841302d",
+  "timestamp": "2026-12-13T07:28:56Z",
   "features": [
+    "Alle 203 Star Trek-afleveringen met Picard (TNG S1-S7, Picard S1-S3 en DS9 Emissary) in eigen tabblad en per seizoen te filteren",
     "Alleen gratis content: API-sleutelveld verwijderd, alle 37 vrije YouTube-video's direct zichtbaar in de YouTube-tab",
     "Crew-tab: 13 castleden van TNG met foto en interview-links, plus de 15 nieuwste officiële Star Trek-video's op YouTube",
     "Fix: foto's op kaarten laadden niet (lazy-loading van losse afbeelding)",
