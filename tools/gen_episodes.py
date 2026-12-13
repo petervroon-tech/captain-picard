@@ -85,7 +85,7 @@ for show, season, page in SEASONS:
         if not raw_t:
             continue
         m_w = re.search(r"\[\[([^\]|#]+)", raw_t)
-        wiki = m_w.group(1).strip() if m_w else clean(raw_t)
+        wiki = m_w.group(1).strip() if m_w else page
         title = clean(raw_t)
         ep_num = f.get("EpisodeNumber2") or f.get("EpisodeNumber2_1") or f.get("EpisodeNumber") or ""
         if f.get("EpisodeNumber2_2"):

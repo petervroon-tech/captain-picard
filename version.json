@@ -1,9 +1,10 @@
 {
-  "version": "2.3.2",
-  "build": 12,
-  "git_hash": "29634c0694351f6be924dd91c585f77a776e7abc",
-  "timestamp": "2026-12-13T07:36:14Z",
+  "version": "2.3.3",
+  "build": 13,
+  "git_hash": "ba519b6741366876ff0c28b75cdc88ac1f1a3817",
+  "timestamp": "2026-12-13T07:40:41Z",
   "features": [
+    "Fix Star Trek: Picard-afleveringen: juiste Wikipedia-koppeling en uitgebreide Star Trek: Picard-fotopool",
     "Overal foto's: rol-portret in de Rol-tegel, portret in In memoriam & Info, en fallback-foto voor elk crewlid",
     "Foto's op alle 203 Star Trek-afleveringen (eigen Wikipedia-foto per aflevering met Picard/Stewart-fallback)",
     "Alle 203 Star Trek-afleveringen met Picard (TNG S1-S7, Picard S1-S3 en DS9 Emissary) in eigen tabblad en per seizoen te filteren",

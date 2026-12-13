@@ -38,7 +38,7 @@ async function thumbBatch(titles){
 }
 async function loadPool(){
   try {
-    const im = await (await fetch("https://en.wikipedia.org/w/api.php?format=json&origin=*&action=query&redirects=1&generator=images&titles=Patrick%20Stewart&gimlimit=50&prop=imageinfo&iiprop=url|mime&iiurlwidth=600")).json();
+    const im = await (await fetch("https://en.wikipedia.org/w/api.php?format=json&origin=*&action=query&redirects=1&generator=images&titles=Patrick%20Stewart%7CJean-Luc%20Picard%7CStar%20Trek%3A%20Picard&gimlimit=50&prop=imageinfo&iiprop=url|mime&iiurlwidth=600")).json();
     POOL = Object.values((im.query && im.query.pages) || {}).map(p => p.imageinfo && p.imageinfo[0]).filter(x => x && x.mime === "image/jpeg" && !/logo|icon|flag|commons-|symbol|edit-/i.test(x.url)).map(x => ({s:x.thumburl || x.url, p:x.descriptionurl}));
   } catch(e){}
 }
